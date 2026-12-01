@@ -1,45 +1,91 @@
 import Link from "next/link";
 import Image from "next/image";
-import {getImageProps} from "next/image";
-import {services,articles,testimonials} from "@/lib/content";
-import styles from "./testimonials.module.css";
-import featureStyles from "./search-band.module.css";
 
 export const metadata = { alternates: { canonical: "/" } };
 
-const desktopHeroImage=getImageProps({
-  src:"/assets/hero.webp",
-  width:1672,
-  height:941,
-  alt:"",
-  sizes:"100vw",
-  quality:75
-});
-const mobileHeroImage=getImageProps({
-  src:"/assets/hero-mobile.webp",
-  width:1024,
-  height:1536,
-  alt:"",
-  sizes:"100vw",
-  quality:75
-});
+const services = [
+  { n: "01", title: "ChatGPT Ads Strategy & Setup", text: "Plan a campaign around your offer, audience, objective and budget. Prepare campaign structure, ad messaging and a practical pre-launch checklist.", href: "/chatgpt-ads", tag: "PRIMARY SERVICE" },
+  { n: "02", title: "ChatGPT Business Hub Setup", text: "Research your existing business listing, assess eligibility, prepare accurate profile information and guide the claiming and verification process.", href: "/business-hub", tag: "BUSINESS PROFILE" },
+  { n: "03", title: "GEO & AI Search Visibility", text: "Understand how your brand appears across AI search experiences and get evidence-based recommendations for clearer, more useful website content.", href: "/services", tag: "SUPPORTING SERVICE" }
+];
 
-export default function HomePage(){return <div className="home-page">
-<link rel="preload" as="image" href={desktopHeroImage.props.src} imageSrcSet={desktopHeroImage.props.srcSet} imageSizes="100vw" media="(min-width: 641px)" fetchPriority="high"/>
-<link rel="preload" as="image" href={mobileHeroImage.props.src} imageSrcSet={mobileHeroImage.props.srcSet} imageSizes="100vw" media="(max-width: 640px)" fetchPriority="high"/>
-<section className="hero hero-responsive">
-  <picture className="hero-background">
-    <source media="(max-width: 640px)" srcSet={mobileHeroImage.props.srcSet} sizes={mobileHeroImage.props.sizes}/>
-    <Image src="/assets/hero.webp" alt="Rehmat Ali reviewing information on a tablet" width={1672} height={941} sizes="100vw" quality={75} fetchPriority="high" loading="eager" decoding="async"/>
-  </picture>
-  <div className="hero-copy"><p className="eyebrow"><span className="eyebrow-dot"/> GEO · AEO · AI SEARCH</p><h1>Make your business easier to understand in <em>AI search.</em></h1><p className="hero-lead">I review your website, customer questions and how selected AI search engines understand your brand — and turn insights into growth.</p><div className="hero-actions"><Link className="button button-orange" href="/geo-audit">GEO Audit <span aria-hidden="true">↗</span></Link><a className="hero-overview" href="https://www.fiverr.com/s/3AeD2ZY" target="_blank" rel="noopener noreferrer"><span className="hero-play" aria-hidden="true">↗</span>Order on Fiverr</a></div></div>
-</section>
-<section className={featureStyles.featureBand}><div className={featureStyles.inner}><div className={featureStyles.copy}><p className={featureStyles.kicker}>SEARCH IS CHANGING <span aria-hidden="true">✳</span></p><h2 className={featureStyles.heading}>MAKE YOUR BRAND <em>UNDERSTOOD</em></h2><p className={featureStyles.tagline}><span aria-hidden="true">✳</span> ANSWER WITH CLARITY</p></div><div className={featureStyles.visual}><Image src="/assets/ai-search-visual.svg" alt="Illustration of a search question, a useful answer and supporting website sources" width={860} height={600} loading="lazy" decoding="async"/></div></div></section>
-<section className="intro-strip wrap"><p className="eyebrow">A practical starting point</p><h2>Start with a website that explains your work clearly—and backs it up with <em>useful information.</em></h2><p>I check whether important pages are accessible, services are easy to distinguish, customer questions receive useful answers and key claims have supporting evidence. Those fundamentals help people first and give search systems clearer information to work with.</p></section>
-<section className="services-home section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">What I can help with</p><h2>Strategy built for<br/><em>how search evolves.</em></h2></div><Link className="text-link" href="/services">Explore all services ↗</Link></div><div className="home-service-grid">{services.slice(0,6).map(([name,desc],i)=><Link href={i===0?"/geo-audit":"/services"} className="home-service" key={name}><span>0{i+1}</span><h3>{name}</h3><p>{desc}</p><b>↗</b></Link>)}</div></div></section>
-<section className="process-section section-pad"><div className="wrap"><p className="eyebrow">A considered process</p><h2>From uncertainty to<br/><em>a clearer next step.</em></h2><div className="process-grid">{[["01","Audit","Understand the current website, content and discoverability foundations."],["02","Research","Explore customer questions, entities and the competitive context."],["03","Strategy","Prioritize the most useful opportunities and define what to measure."],["04","Implementation","Improve pages, structure and content with a clear rationale."],["05","Measurement","Review documented observations and refine the approach over time."]].map(([n,t,d])=><article key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p></article>)}</div></div></section>
-<section className="case-home section-pad"><div className="wrap case-home-inner"><div><p className="eyebrow">Transparent by design</p><h2>Real thinking.<br/><em>Honest evidence.</em></h2><p>Explore a clearly labelled demonstration of how a GEO audit can be structured. No invented client results, performance claims or testimonials.</p><Link className="button button-dark" href="/case-studies">View demonstration ↗</Link></div><div className="case-visual"><div className="case-sheet"><small>DEMONSTRATION / 001</small><b>Discovery<br/>framework</b><div className="case-line"/><span>ACCESSIBILITY · ENTITIES · CONTENT · MEASUREMENT</span></div><div className="case-orange"/></div></div></section>
-<section className={styles.testimonials}><div className={styles.inner}><div className={styles.heading}><p className="eyebrow">Client feedback</p><h2>What clients say about working with me.</h2></div><div className={styles.grid}>{testimonials.map(review=><article className={styles.card} key={review.name}><div className={styles.stars} aria-label={`${review.rating} out of 5 stars`}>{Array.from({length:review.rating},(_,index)=><span key={index}>★</span>)}</div><blockquote>{review.quote}</blockquote><p className={styles.name}>{review.name}</p><div className={styles.meta}>{review.location&&<span className={styles.location}>📍 {review.location}</span>}{review.source&&<span className={styles.sourceBadge}>via {review.source}</span>}</div></article>)}</div></div></section>
-<section className="insights-home section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">Ideas worth understanding</p><h2>Learn the language<br/>of <em>AI search.</em></h2></div><Link className="text-link" href="/blog">Visit the journal ↗</Link></div><div className="article-grid home-articles">{articles.slice(0,3).map(([slug,title,category,intro])=><article className="article-card" key={slug}><div className="article-meta"><span>{category}</span><span>GUIDE</span></div><h2><Link href={"/blog/"+slug}>{title}</Link></h2><p>{intro}</p><Link className="text-link" href={"/blog/"+slug}>Read article ↗</Link></article>)}</div></div></section>
-<section className="faq-section section-pad"><div className="wrap faq-layout"><div><p className="eyebrow">Good questions</p><h2>What businesses<br/>should know.</h2></div><div className="faq-list"><details open><summary><h2>Can GEO guarantee my business will appear in ChatGPT, Gemini or Google AI Overviews?</h2></summary><p>No. Results vary by query, platform and time. Optimization can make your information clearer and more useful, but no consultant can guarantee a mention, citation or recommendation.</p></details><details><summary><h2>Does GEO replace SEO?</h2></summary><p>No. They overlap. Accessible pages, useful content and clear business information support ordinary search as well as many AI search experiences. GEO adds a focus on how a business is represented in generated answers.</p></details><details><summary><h2>What does a GEO audit include?</h2></summary><p>Depending on scope, it can review key-page accessibility, business and service clarity, content usefulness, and dated observations from an agreed set of AI-search prompts.</p></details><details><summary><h2>How do you measure AI visibility?</h2></summary><p>Use a repeatable set of customer questions and record each platform, test date, brand mention, cited page and answer context. Report the sample and its limits rather than presenting a small test as a universal score.</p></details><details><summary><h2>Does Google require special markup to appear in AI Overviews?</h2></summary><p>Google says there are no additional technical requirements or special structured data for its AI features. Pages still need to meet normal Search eligibility requirements, and inclusion is not guaranteed. <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noreferrer">Read Google’s guidance</a>.</p></details></div></div></section>
-<section className="final-cta"><div className="wrap"><p className="eyebrow">Your next step starts here</p><h2>Make your expertise<br/>easier to <em>discover.</em></h2><Link className="button button-dark" href="/geo-audit">Start with a GEO audit ↗</Link></div><div className="cta-orb"/></section></div>}
+const insights = [
+  ["ChatGPT Ads", "What businesses should prepare before launching ChatGPT Ads", "A practical checklist covering campaign goals, audience intent, creative, budgets and measurement."],
+  ["Business Hub", "What claiming a business in ChatGPT actually changes", "Understand profile ownership, verification, product information and the insights available after approval."],
+  ["Advertising", "How to write ad copy for conversational discovery", "Move beyond generic promotional language and connect your offer to the questions customers are already asking."],
+  ["Business Hub", "Business Hub eligibility: what to check before you apply", "A clear look at business type, location, website and the verification options OpenAI may offer."],
+  ["Measurement", "What should a ChatGPT Ads campaign report include?", "Separate impressions, clicks, conversions and assisted outcomes so a campaign report stays useful."],
+  ["GEO & AEO", "Where GEO fits alongside ChatGPT Ads and Business Hub", "Paid advertising, business information and organic AI discovery solve different problems—and can support one another."]
+];
+
+export default function HomePage() {
+  return <div className="new-home">
+    <section className="new-hero">
+      <div className="new-hero-copy">
+        <p className="eyebrow"><span className="eyebrow-dot"/> CHATGPT ADS · BUSINESS HUB · AI DISCOVERY</p>
+        <h1>Build your business presence for the <em>ChatGPT era.</em></h1>
+        <p className="new-hero-lead">I help businesses prepare for ChatGPT advertising and business discovery with campaign strategy, Business Hub setup guidance and practical AI visibility support.</p>
+        <div className="new-hero-actions">
+          <Link className="button button-orange" href="/chatgpt-ads">Explore ChatGPT Ads <span>↗</span></Link>
+          <Link className="button button-outline" href="/business-hub">Business Hub setup</Link>
+        </div>
+        <div className="new-hero-proof"><span>INDEPENDENT SPECIALIST</span><i/> <span>REMOTE · WORLDWIDE</span><i/> <span>LAHORE, PAKISTAN</span></div>
+      </div>
+      <div className="new-hero-visual">
+        <div className="new-hero-orbit"></div>
+        <div className="new-hero-image"><Image src="/assets/hero.webp" alt="Rehmat Ali, independent ChatGPT Ads and Business Hub specialist" width={1672} height={941} priority sizes="(max-width: 760px) 90vw, 44vw"/></div>
+        <div className="new-float-card new-float-top"><small>CAMPAIGN PLANNING</small><b>Intent → Message → Action</b></div>
+        <div className="new-float-card new-float-bottom"><small>BUSINESS HUB</small><b>Claim · Verify · Manage</b></div>
+      </div>
+    </section>
+
+    <section className="new-stat-band">
+      <div><strong>$1B</strong><span>ChatGPT Ads annualized revenue run rate reported by OpenAI in August 2026</span></div>
+      <div><strong>1.2B+</strong><span>People using ChatGPT each week, according to OpenAI in October 2026</span></div>
+      <div><strong>89</strong><span>Countries included in OpenAI's October 2026 Ads expansion announcement</span></div>
+      <p>Figures are attributed to OpenAI announcements, not campaign performance promises.</p>
+    </section>
+
+    <section className="new-intro wrap">
+      <p className="eyebrow">A new channel needs a clear plan</p>
+      <div><h2>Make the shift from curiosity to a <em>business-ready plan.</em></h2><p>ChatGPT is becoming a place where people explore options, compare products and make decisions. I help businesses understand the available tools, prepare the right information and approach advertising with a clear strategy—not inflated promises.</p></div>
+    </section>
+
+    <section className="new-services section-pad">
+      <div className="wrap">
+        <div className="section-heading"><div><p className="eyebrow">What I do</p><h2>Three ways to build<br/>your <em>AI presence.</em></h2></div><Link className="text-link" href="/services">View all services ↗</Link></div>
+        <div className="new-service-grid">{services.map(s=><Link className="new-service-card" href={s.href} key={s.n}><span className="new-service-tag">{s.tag}</span><span className="new-service-number">{s.n}</span><h3>{s.title}</h3><p>{s.text}</p><b>Explore service ↗</b></Link>)}</div>
+      </div>
+    </section>
+
+    <section className="new-feature">
+      <div className="wrap new-feature-inner">
+        <div><p className="eyebrow">01 / ChatGPT advertising</p><h2>Reach people while they’re <em>exploring decisions.</em></h2><p>From campaign objectives and audience research to ad copy, structure and measurement preparation, get a considered plan for your ChatGPT Ads activity.</p><Link className="button button-orange" href="/chatgpt-ads">Explore Ads services ↗</Link></div>
+        <div className="new-feature-panel"><div className="mock-window"><div className="mock-window-top"><i/><i/><i/><span>CAMPAIGN WORKSPACE</span></div><small>CAMPAIGN PLAN / 001</small><h3>From customer intent<br/>to a clear ad message.</h3><div className="mock-row"><span>Objective</span><b>Clicks / Conversions</b></div><div className="mock-row"><span>Audience</span><b>Intent-led research</b></div><div className="mock-row"><span>Creative</span><b>Headline + description</b></div><div className="mock-row"><span>Measurement</span><b>Tracking checklist</b></div></div></div>
+      </div>
+    </section>
+
+    <section className="new-hub-section section-pad">
+      <div className="wrap new-hub-grid">
+        <div className="new-hub-art"><div className="hub-ring"></div><div className="hub-profile"><span>BUSINESS PROFILE</span><b>Your business,<br/>clearly represented.</b><i>Details · Products · Insights</i></div><div className="hub-chip">CLAIM → VERIFY → MANAGE</div></div>
+        <div><p className="eyebrow">02 / ChatGPT Business Hub</p><h2>Help ChatGPT understand <em>what your business offers.</em></h2><p>Business Hub lets eligible businesses claim and manage a business listing, provide business and product information, and review aggregated insights such as mentions and website clicks. I help prepare the process and check the details before you submit.</p><ul className="new-check-list"><li>Existing listing research</li><li>Eligibility and verification guidance</li><li>Business description and category review</li><li>Website, contact and product information check</li></ul><Link className="button button-dark" href="/business-hub">Explore Business Hub setup ↗</Link></div>
+      </div>
+    </section>
+
+    <section className="new-process section-pad"><div className="wrap"><p className="eyebrow">A practical, transparent workflow</p><h2>Clear steps. <em>No false promises.</em></h2><div className="new-process-grid">{[["01","Understand","Review your business, offer, audience and current access."],["02","Research","Check platform availability, eligibility and the current business information."],["03","Prepare","Develop the campaign plan or profile details and required checklist."],["04","Review","Check the setup against the agreed scope before you submit or launch."],["05","Report","Receive a clear summary, open items and recommended next steps."]].map(([n,t,d])=><article key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p></article>)}</div></div></section>
+
+    <section className="new-insights section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">Insights & practical guides</p><h2>Useful answers for<br/><em>what comes next.</em></h2></div><Link className="text-link" href="/insights">Explore all insights ↗</Link></div><div className="new-insight-grid">{insights.slice(0,3).map(([cat,title,desc],i)=><article key={title}><span>{cat} · 0{i+1}</span><h3>{title}</h3><p>{desc}</p><Link href="/insights">Read the guide ↗</Link></article>)}</div></div></section>
+
+    <section className="new-about-strip"><div className="wrap"><div><p className="eyebrow">Your point of contact</p><h2>Hi, I’m <em>Rehmat Ali.</em></h2></div><p>I’m an independent digital specialist based in Lahore, Pakistan. I work with businesses remotely on ChatGPT Ads planning, Business Hub setup guidance and AI search visibility. My approach is practical: understand the platform, confirm what is available to your business, and make the next step clear.</p><Link className="text-link" href="/about">More about Rehmat ↗</Link></div></section>
+
+    <section className="new-faq section-pad"><div className="wrap faq-layout"><div><p className="eyebrow">Before you get started</p><h2>Questions worth<br/>asking first.</h2></div><div className="faq-list">
+      <details><summary><h2>Can you guarantee ChatGPT Ads approval or campaign results?</h2></summary><p>No. Platform access, ad review, delivery, performance and business verification are controlled by the relevant platform. I can help with preparation, strategy and setup within the access available, but cannot guarantee approval, reach, clicks, leads or sales.</p></details>
+      <details><summary><h2>Can you claim any business in ChatGPT Business Hub?</h2></summary><p>No. The business must be eligible and you must own it or be authorized to represent it. OpenAI determines the verification methods and final approval. I can research the listing and guide the preparation process.</p></details>
+      <details><summary><h2>Is ChatGPT Ads available in Pakistan?</h2></summary><p>OpenAI announced an expansion to Pakistan on October 21, 2026. Access may depend on the advertiser account, purchasing route and platform availability. We confirm the current options before planning a campaign.</p></details>
+      <details><summary><h2>Do I need a website for Business Hub?</h2></summary><p>Requirements vary by business type and verification route. A website can help establish business identity and is required for some features. We check the current OpenAI requirements for your business rather than assuming one rule applies to everyone.</p></details>
+      <details><summary><h2>Do you still offer GEO and AEO?</h2></summary><p>Yes. GEO and AEO remain available as a supporting service for businesses that also want to improve how their website and brand information are understood across AI-powered search experiences.</p></details>
+    </div></div></section>
+
+    <section className="new-final-cta"><div className="wrap"><p className="eyebrow">Have a project in mind?</p><h2>Let’s prepare your business for <em>what’s next.</em></h2><p>Tell me about your business, your market and what you want to achieve. We’ll check fit and eligibility before you order.</p><a className="button button-dark" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Discuss your project on Fiverr ↗</a><small>Independent service provider. Not affiliated with or endorsed by OpenAI.</small></div></section>
+  </div>;
+}
