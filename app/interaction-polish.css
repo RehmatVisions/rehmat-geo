@@ -548,3 +548,76 @@
     transition: none;
   }
 }
+
+
+/* ============================================================
+   REBUILT HOMEPAGE — AOS-style reveal + restrained interactions
+   ============================================================ */
+.new-home [data-scroll-reveal="pending"] {
+  backface-visibility: hidden;
+}
+
+.new-home .new-service-card,
+.new-home .fiverr-gig-grid article,
+.new-home .new-insight-grid article,
+.new-home .new-process-grid article {
+  transition: transform 420ms cubic-bezier(.2,.75,.25,1),
+    box-shadow 420ms ease, border-color 300ms ease;
+}
+
+.new-home .new-service-card:hover,
+.new-home .new-insight-grid article:hover,
+.new-home .new-process-grid article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 48px rgba(52,39,25,.11);
+}
+
+.new-home .fiverr-gig-grid article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 55px rgba(37,31,25,.16);
+}
+
+.new-home .button {
+  transition: transform 260ms cubic-bezier(.2,.75,.25,1),
+    box-shadow 260ms ease, background-color 260ms ease;
+}
+
+.new-home .button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(75,48,30,.18);
+}
+
+.new-home .new-hero-image img {
+  transition: transform 900ms cubic-bezier(.2,.75,.25,1);
+}
+
+.new-home .new-hero-image:hover img {
+  transform: scale(1.035);
+}
+
+.new-home .new-float-card {
+  animation: float-card 5.5s ease-in-out infinite;
+}
+
+.new-home .new-float-bottom {
+  animation-delay: -2.6s;
+}
+
+@keyframes float-card {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .new-home .new-float-card {
+    animation: none !important;
+  }
+  .new-home .new-hero-image img,
+  .new-home .new-service-card,
+  .new-home .fiverr-gig-grid article,
+  .new-home .new-insight-grid article,
+  .new-home .new-process-grid article,
+  .new-home .button {
+    transition: none !important;
+  }
+}
