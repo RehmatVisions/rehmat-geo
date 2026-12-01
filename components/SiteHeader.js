@@ -8,6 +8,7 @@ const links=[
   ['ChatGPT Ads','/chatgpt-ads'],
   ['Business Hub','/business-hub'],
   ['Services','/services'],
+  ['Portfolio','/portfolio'],
   ['Insights','/insights'],
   ['About','/about']
 ];
