@@ -8,6 +8,31 @@ import { usePathname } from 'next/navigation';
    Each entry: [cssSelector, aosVariant, staggered?]
    ---------------------------------------------------------------- */
 const RULES = [
+  // Rebuilt Rehmat GEO homepage
+  ['.new-hero-copy .eyebrow', 'fade-right', false],
+  ['.new-hero-copy h1', 'fade-up', false],
+  ['.new-hero-copy .new-hero-lead', 'fade-up', false],
+  ['.new-hero-copy .new-hero-actions', 'scale-up', false],
+  ['.hero-specialty-row, .hero-location-note', 'fade-up-sm', false],
+  ['.new-hero-visual', 'scale-up', false],
+  ['.new-stat-band > div', 'fade-up', true],
+  ['.new-intro > .eyebrow, .new-intro > div', 'fade-up', false],
+  ['.new-services .section-heading', 'fade-up', false],
+  ['.new-service-card', 'fade-up', true],
+  ['.new-fiverr-gigs .section-heading', 'fade-up', false],
+  ['.fiverr-gig-grid article', 'fade-up', true],
+  ['.new-feature-inner > div', 'fade-up', false],
+  ['.new-hub-grid > div', 'fade-up', false],
+  ['.new-process .wrap > .eyebrow, .new-process .wrap > h2', 'fade-up', false],
+  ['.new-process-grid article', 'fade-up', true],
+  ['.new-home-portfolio-inner > div', 'fade-up', false],
+  ['.new-insights .section-heading', 'fade-up', false],
+  ['.new-insight-grid article', 'fade-up', true],
+  ['.new-about-strip .wrap > *', 'fade-up', false],
+  ['.new-faq .faq-layout > div:first-child', 'fade-right', false],
+  ['.new-faq .faq-list details', 'fade-up', true],
+  ['.new-final-cta .wrap > *', 'fade-up', false],
+
   // Hero — excluded (handled by CSS keyframes)
 
   // Feature band
