@@ -24,16 +24,16 @@ export default function HomePage() {
       <div className="new-hero-copy">
         <p className="eyebrow"><span className="eyebrow-dot"/> CHATGPT ADS · BUSINESS HUB · AI DISCOVERY</p>
         <h1>Build your business presence for the <em>ChatGPT era.</em></h1>
-        <p className="new-hero-lead">I help businesses prepare for ChatGPT advertising and business discovery with campaign strategy, Business Hub setup guidance and practical AI visibility support.</p>
+        <p className="new-hero-lead">I’m Rehmat Ali, an independent ChatGPT Ads and OpenAI advertising setup specialist. I help businesses plan ChatGPT Ads campaigns, prepare ad messaging and audience research, and navigate eligible ChatGPT Business Hub profile setup. Based in Lahore, Pakistan, I work remotely with businesses worldwide.</p>
         <div className="new-hero-actions">
-          <Link className="button button-orange" href="/chatgpt-ads">Explore ChatGPT Ads <span>↗</span></Link>
-          <Link className="button button-outline" href="/business-hub">Business Hub setup</Link>
+          <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Hire me for ChatGPT Ads ↗</a>
+          <a className="button button-outline" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Business Hub setup on Fiverr ↗</a>
         </div>
         <div className="new-hero-proof"><span>INDEPENDENT SPECIALIST</span><i/> <span>REMOTE · WORLDWIDE</span><i/> <span>LAHORE, PAKISTAN</span></div>
       </div>
       <div className="new-hero-visual">
         <div className="new-hero-orbit"></div>
-        <div className="new-hero-image"><Image src="/assets/hero.webp" alt="Rehmat Ali, independent ChatGPT Ads and Business Hub specialist" width={1672} height={941} priority sizes="(max-width: 760px) 90vw, 44vw"/></div>
+        <div className="new-hero-image"><Image src="/assets/rehmat-ali-profile.webp" alt="Rehmat Ali, ChatGPT Ads and OpenAI Business Hub setup specialist, working at his desk" width={1152} height={1536} priority sizes="(max-width: 760px) 90vw, 40vw"/></div>
         <div className="new-float-card new-float-top"><small>CAMPAIGN PLANNING</small><b>Intent → Message → Action</b></div>
         <div className="new-float-card new-float-bottom"><small>BUSINESS HUB</small><b>Claim · Verify · Manage</b></div>
       </div>
@@ -48,19 +48,21 @@ export default function HomePage() {
 
     <section className="new-intro wrap">
       <p className="eyebrow">A new channel needs a clear plan</p>
-      <div><h2>Make the shift from curiosity to a <em>business-ready plan.</em></h2><p>ChatGPT is becoming a place where people explore options, compare products and make decisions. I help businesses understand the available tools, prepare the right information and approach advertising with a clear strategy—not inflated promises.</p></div>
+      <div><h2>Make the shift from curiosity to a <em>business-ready plan.</em></h2><p>ChatGPT is becoming a place where people explore options, compare products and make decisions. I help business owners understand the available OpenAI tools, research audience intent, shape campaign messaging, prepare business profile information and identify the next practical steps. My work focuses on accurate setup and useful strategy—not inflated promises.</p></div>
     </section>
 
     <section className="new-services section-pad">
       <div className="wrap">
         <div className="section-heading"><div><p className="eyebrow">What I do</p><h2>Three ways to build<br/>your <em>AI presence.</em></h2></div><Link className="text-link" href="/services">View all services ↗</Link></div>
-        <div className="new-service-grid">{services.map(s=><Link className="new-service-card" href={s.href} key={s.n}><span className="new-service-tag">{s.tag}</span><span className="new-service-number">{s.n}</span><h3>{s.title}</h3><p>{s.text}</p><b>Explore service ↗</b></Link>)}</div>
+        <div className="new-service-grid">{services.map(s=><article className="new-service-card" key={s.n}><span className="new-service-tag">{s.tag}</span><span className="new-service-number">{s.n}</span><h3>{s.title}</h3><p>{s.text}</p><Link className="text-link" href={s.href}>Explore service details ↗</Link></article>)}</div>
       </div>
     </section>
 
+    <section className="new-fiverr-gigs section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">Work with me on Fiverr</p><h2>Choose the service<br/>your business <em>needs.</em></h2></div><p className="fiverr-intro">Review the gig details, send your requirements and message me directly through Fiverr before ordering.</p></div><div className="fiverr-gig-grid"><article><span className="gig-index">01 / PAID AI ADVERTISING</span><p className="eyebrow">ChatGPT Ads · OpenAI Ads</p><h3>Set up ChatGPT Ads and OpenAI Ads campaigns for your business</h3><p>Campaign strategy, audience and intent research, ad copy planning, campaign structure, budget recommendations, conversion tracking assistance and performance reporting.</p><ul><li>Campaign goals and audience research</li><li>Ad messaging and creative planning</li><li>Structure, budget and measurement guidance</li></ul><a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">View ChatGPT Ads gig ↗</a></article><article><span className="gig-index">02 / BUSINESS DISCOVERY</span><p className="eyebrow">OpenAI · ChatGPT Business Hub</p><h3>Claim and set up your ChatGPT Business Hub profile</h3><p>Existing listing research, eligibility assessment, claiming assistance, business description, category review, website and contact checks, verification guidance and a final checklist.</p><ul><li>Business listing and eligibility research</li><li>Profile details and description preparation</li><li>Verification guidance and setup checklist</li></ul><a className="button button-dark" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">View Business Hub gig ↗</a></article></div><p className="fiverr-note">Platform access, eligibility, verification and ad approval are controlled by OpenAI. Ad spend is separate from the service fee.</p></div></section>
+
     <section className="new-feature">
       <div className="wrap new-feature-inner">
-        <div><p className="eyebrow">01 / ChatGPT advertising</p><h2>Reach people while they’re <em>exploring decisions.</em></h2><p>From campaign objectives and audience research to ad copy, structure and measurement preparation, get a considered plan for your ChatGPT Ads activity.</p><Link className="button button-orange" href="/chatgpt-ads">Explore Ads services ↗</Link></div>
+        <div><p className="eyebrow">01 / ChatGPT advertising</p><h2>Reach people while they’re <em>exploring decisions.</em></h2><p>From campaign objectives and audience research to ad copy, structure and measurement preparation, get a considered plan for your ChatGPT Ads activity.</p><a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Discuss your Ads campaign on Fiverr ↗</a></div>
         <div className="new-feature-panel"><div className="mock-window"><div className="mock-window-top"><i/><i/><i/><span>CAMPAIGN WORKSPACE</span></div><small>CAMPAIGN PLAN / 001</small><h3>From customer intent<br/>to a clear ad message.</h3><div className="mock-row"><span>Objective</span><b>Clicks / Conversions</b></div><div className="mock-row"><span>Audience</span><b>Intent-led research</b></div><div className="mock-row"><span>Creative</span><b>Headline + description</b></div><div className="mock-row"><span>Measurement</span><b>Tracking checklist</b></div></div></div>
       </div>
     </section>
@@ -68,7 +70,7 @@ export default function HomePage() {
     <section className="new-hub-section section-pad">
       <div className="wrap new-hub-grid">
         <div className="new-hub-art"><div className="hub-ring"></div><div className="hub-profile"><span>BUSINESS PROFILE</span><b>Your business,<br/>clearly represented.</b><i>Details · Products · Insights</i></div><div className="hub-chip">CLAIM → VERIFY → MANAGE</div></div>
-        <div><p className="eyebrow">02 / ChatGPT Business Hub</p><h2>Help ChatGPT understand <em>what your business offers.</em></h2><p>Business Hub lets eligible businesses claim and manage a business listing, provide business and product information, and review aggregated insights such as mentions and website clicks. I help prepare the process and check the details before you submit.</p><ul className="new-check-list"><li>Existing listing research</li><li>Eligibility and verification guidance</li><li>Business description and category review</li><li>Website, contact and product information check</li></ul><Link className="button button-dark" href="/business-hub">Explore Business Hub setup ↗</Link></div>
+        <div><p className="eyebrow">02 / ChatGPT Business Hub</p><h2>Help ChatGPT understand <em>what your business offers.</em></h2><p>Business Hub lets eligible businesses claim and manage a business listing, provide business and product information, and review aggregated insights such as mentions and website clicks. I help prepare the process and check the details before you submit.</p><ul className="new-check-list"><li>Existing listing research</li><li>Eligibility and verification guidance</li><li>Business description and category review</li><li>Website, contact and product information check</li></ul><a className="button button-dark" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Discuss Business Hub setup on Fiverr ↗</a></div>
       </div>
     </section>
 
@@ -78,7 +80,7 @@ export default function HomePage() {
 
     <section className="new-insights section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">Insights & practical guides</p><h2>Useful answers for<br/><em>what comes next.</em></h2></div><Link className="text-link" href="/insights">Explore all insights ↗</Link></div><div className="new-insight-grid">{insights.slice(0,3).map(([cat,title,desc],i)=><article key={title}><span>{cat} · 0{i+1}</span><h3>{title}</h3><p>{desc}</p><Link href="/insights">Read the guide ↗</Link></article>)}</div></div></section>
 
-    <section className="new-about-strip"><div className="wrap"><div><p className="eyebrow">Your point of contact</p><h2>Hi, I’m <em>Rehmat Ali.</em></h2></div><p>I’m an independent digital specialist based in Lahore, Pakistan. I work with businesses remotely on ChatGPT Ads planning, Business Hub setup guidance and AI search visibility. My approach is practical: understand the platform, confirm what is available to your business, and make the next step clear.</p><Link className="text-link" href="/about">More about Rehmat ↗</Link></div></section>
+    <section className="new-about-strip"><div className="wrap"><div><p className="eyebrow">Your point of contact</p><h2>Hi, I’m <em>Rehmat Ali.</em></h2></div><p>I’m Rehmat Ali, an independent ChatGPT Ads and OpenAI Business Hub setup specialist based in Lahore, Pakistan. I support businesses with campaign planning, audience research, ad messaging, business listing research and profile preparation. I work remotely with international clients and keep every recommendation grounded in the platform access and eligibility available to each business.</p><Link className="text-link" href="/about">More about Rehmat ↗</Link></div></section>
 
     <section className="new-faq section-pad"><div className="wrap faq-layout"><div><p className="eyebrow">Before you get started</p><h2>Questions worth<br/>asking first.</h2></div><div className="faq-list">
       <details><summary><h2>Can you guarantee ChatGPT Ads approval or campaign results?</h2></summary><p>No. Platform access, ad review, delivery, performance and business verification are controlled by the relevant platform. I can help with preparation, strategy and setup within the access available, but cannot guarantee approval, reach, clicks, leads or sales.</p></details>
@@ -88,6 +90,6 @@ export default function HomePage() {
       <details><summary><h2>Do you still offer GEO and AEO?</h2></summary><p>Yes. GEO and AEO remain available as a supporting service for businesses that also want to improve how their website and brand information are understood across AI-powered search experiences.</p></details>
     </div></div></section>
 
-    <section className="new-final-cta"><div className="wrap"><p className="eyebrow">Have a project in mind?</p><h2>Let’s prepare your business for <em>what’s next.</em></h2><p>Tell me about your business, your market and what you want to achieve. We’ll check fit and eligibility before you order.</p><a className="button button-dark" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Discuss your project on Fiverr ↗</a><small>Independent service provider. Not affiliated with or endorsed by OpenAI.</small></div></section>
+    <section className="new-final-cta"><div className="wrap"><p className="eyebrow">Have a project in mind?</p><h2>Let’s prepare your business for <em>what’s next.</em></h2><p>Tell me about your business, your market and what you want to achieve. We’ll check fit and eligibility before you order.</p><div className="new-final-actions"><a className="button button-dark" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">ChatGPT Ads gig ↗</a><a className="button button-outline" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Business Hub gig ↗</a></div><small>Independent service provider. Not affiliated with or endorsed by OpenAI.</small></div></section>
   </div>;
 }
