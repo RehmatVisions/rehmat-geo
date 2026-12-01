@@ -1,4 +1,3 @@
-import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 export const metadata={title:"ChatGPT Business Hub Claiming & Setup Assistance",description:"Business Hub eligibility assessment, existing listing research, profile preparation, business information review and verification guidance.",alternates:{canonical:"/business-hub"}};
 const steps=[
