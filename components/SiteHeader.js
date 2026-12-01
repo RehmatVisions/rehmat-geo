@@ -43,12 +43,12 @@ export default function SiteHeader(){
     <div className="site-header-inner">
       <Link href="/" className="new-wordmark" aria-label="Rehmat GEO home"><span>REHMAT</span><b>GEO.</b><small>ADS · BUSINESS · DISCOVERY</small></Link>
       <nav className="desktop-nav" aria-label="Primary navigation">{links.map(([name,href])=><Link key={href} href={href} aria-current={active(href)?'page':undefined}>{name}</Link>)}</nav>
-      <a className="button button-orange header-cta" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Let’s Talk ↗</a>
+      <a className="button button-orange header-cta" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">ChatGPT Ads on Fiverr ↗</a>
       <div className="mobile-nav" ref={mobileMenuRef}>
         <button ref={mobileMenuButtonRef} className="mobile-menu-toggle" type="button" aria-label={isMobileMenuOpen?'Close navigation menu':'Open navigation menu'} aria-expanded={isMobileMenuOpen} aria-controls="mobile-site-navigation" onClick={()=>setIsMobileMenuOpen(v=>!v)}><span className="menu-icon" aria-hidden="true"><span></span><span></span></span></button>
         <nav id="mobile-site-navigation" className={`mobile-menu${isMobileMenuOpen?' mobile-menu-open':''}`} aria-label="Mobile navigation" aria-hidden={!isMobileMenuOpen} inert={!isMobileMenuOpen}>
           {links.map(([name,href])=><Link key={href} href={href} onClick={close}>{name}</Link>)}
-          <a className="button button-orange" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer" onClick={close}>Let’s Talk ↗</a>
+          <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer" onClick={close}>ChatGPT Ads on Fiverr ↗</a>
         </nav>
       </div>
     </div>
