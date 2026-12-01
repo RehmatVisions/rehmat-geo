@@ -4,8 +4,8 @@ import "./interaction-polish.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import ScrollReveal from "@/components/ScrollReveal";
-const SITE_URL = "https://geo-by-rehmat.vercel.app";
 
+const SITE_URL = "https://geo-by-rehmat.vercel.app";
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
@@ -14,28 +14,18 @@ const structuredData = {
       "@id": `${SITE_URL}/#person`,
       name: "Rehmat Ali",
       url: SITE_URL,
-      jobTitle: "GEO and AEO Consultant",
-      description: "Lahore-based consultant focused on Generative Engine Optimization, Answer Engine Optimization and AI search visibility research.",
-      sameAs: ["https://www.fiverr.com/s/7j12Wa1"],
-      knowsAbout: [
-        "Generative Engine Optimization",
-        "Answer Engine Optimization",
-        "AI search visibility",
-        "Technical SEO",
-        "Content strategy"
-      ],
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Lahore",
-        addressCountry: "PK"
-      }
+      jobTitle: "ChatGPT Ads and Business Hub Setup Specialist",
+      description: "Independent digital specialist helping businesses with ChatGPT Ads campaign planning, Business Hub setup guidance, and GEO/AEO strategy.",
+      sameAs: ["https://www.fiverr.com/s/odQQpm8", "https://www.fiverr.com/s/7j12Wa1"],
+      knowsAbout: ["ChatGPT Ads", "AI advertising strategy", "Business Hub setup", "Campaign planning", "Audience research", "Generative Engine Optimization", "Answer Engine Optimization"],
+      address: {"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"}
     },
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: "Rehmat Geo",
-      publisher: { "@id": `${SITE_URL}/#person` },
+      name: "Rehmat AI",
+      publisher: {"@id": `${SITE_URL}/#person`},
       inLanguage: "en"
     }
   ]
@@ -43,62 +33,22 @@ const structuredData = {
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Rehmat Ali | GEO, AEO & AI Search Consultant", template: "%s | Rehmat Ali" },
-  description: "Lahore-based GEO and AEO consultant. Website audits, AI visibility research and practical content recommendations for businesses.",
-  other: {
-    "google-site-verification": "O8ep_k2HdbdWHR0ORg5Wq5IwwjT8SRD47aEED3CERao"
-  },
-  openGraph: {
-    type: "website",
-    siteName: "Rehmat Geo",
-    title: "Rehmat Ali | GEO, AEO & AI Search Consultant",
-    description: "Lahore-based GEO and AEO consultant. Website audits, AI visibility research and practical content recommendations for businesses.",
-    url: SITE_URL,
-    images: [{ url: "/assets/hero.webp", width: 1672, height: 941, alt: "Rehmat Geo — GEO, AEO and AI search consulting" }]
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Rehmat Ali | GEO, AEO & AI Search Consultant",
-    description: "Website audits, AI visibility research and practical GEO/AEO recommendations.",
-    images: ["/assets/hero.webp"]
-  },
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "32x32", type: "image/x-icon" },
-      { url: "/assets/icon-192.webp", sizes: "192x192", type: "image/webp" }
-    ],
-    apple: [
-      { url: "/apple-icon.webp", sizes: "180x180", type: "image/webp" }
-    ]
-  }
+  title: {default:"Rehmat AI | ChatGPT Ads & Business Hub Setup",template:"%s | Rehmat AI"},
+  description:"Independent ChatGPT Ads and Business Hub setup specialist. Campaign strategy, ad copy, business eligibility checks, profile preparation and GEO/AEO support.",
+  keywords:["ChatGPT Ads specialist","OpenAI Ads campaign setup","ChatGPT Business Hub setup","business claiming assistance","AI advertising strategy","GEO","AEO"],
+  other: {"google-site-verification":"O8ep_k2HdbdWHR0ORg5Wq5IwwjT8SRD47aEED3CERao"},
+  openGraph:{type:"website",siteName:"Rehmat AI",title:"Rehmat AI | ChatGPT Ads & Business Hub Setup",description:"Campaign planning, Business Hub setup guidance and AI discovery support for businesses.",url:SITE_URL,images:[{url:"/assets/hero.webp",width:1672,height:941,alt:"Rehmat Ali — ChatGPT Ads and Business Hub specialist"}]},
+  twitter:{card:"summary_large_image",title:"Rehmat AI | ChatGPT Ads & Business Hub Setup",description:"Campaign planning, Business Hub setup guidance and AI discovery support.",images:["/assets/hero.webp"]},
+  icons:{icon:[{url:"/favicon.ico",sizes:"32x32",type:"image/x-icon"},{url:"/assets/icon-192.webp",sizes:"192x192",type:"image/webp"}],apple:[{url:"/apple-icon.webp",sizes:"180x180",type:"image/webp"}]}
 };
-export default function RootLayout({ children }) {
-  return (
-    <html lang="en">
-      <head>
-        {/* Performance: preconnect to font origins */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        {/* Fonts: display=swap prevents invisible text during load */}
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap"
-        />
-        {/* Performance hints */}
 
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta httpEquiv="x-dns-prefetch-control" content="on" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
-        />
-      </head>
-      <body>
-        <SiteHeader />
-        <main>{children}</main>
-        <ScrollReveal />
-        <SiteFooter />
-      </body>
-    </html>
-  );
+export default function RootLayout({children}){
+  return <html lang="en"><head>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta httpEquiv="x-dns-prefetch-control" content="on"/>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structuredData).replace(/</g,"\\u003c")}}/>
+  </head><body><SiteHeader/><main>{children}</main><ScrollReveal/><SiteFooter/></body></html>;
 }
