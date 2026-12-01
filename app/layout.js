@@ -15,8 +15,8 @@ const structuredData = {
       name: "Rehmat Ali",
       url: SITE_URL,
       jobTitle: "ChatGPT Ads and Business Hub Setup Specialist",
-      description: "Independent digital specialist helping businesses with ChatGPT Ads campaign planning, Business Hub setup guidance, and GEO/AEO strategy.",
-      sameAs: ["https://www.fiverr.com/s/odQQpm8", "https://www.fiverr.com/s/7j12Wa1"],
+      description: "Independent ChatGPT Ads and OpenAI Business Hub setup specialist helping businesses with campaign strategy, audience research, ad copy planning, business listing research and profile preparation.",
+      sameAs: ["https://www.fiverr.com/s/lr33KBb", "https://www.fiverr.com/s/lr33KWb"],
       knowsAbout: ["ChatGPT Ads", "AI advertising strategy", "Business Hub setup", "Campaign planning", "Audience research", "Generative Engine Optimization", "Answer Engine Optimization"],
       address: {"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"}
     },
