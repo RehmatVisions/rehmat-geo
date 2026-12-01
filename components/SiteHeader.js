@@ -40,7 +40,7 @@ export default function SiteHeader(){
   const active=href=>pathname===href||pathname.startsWith(href+'/');
   return <header ref={headerRef} className={`site-header new-site-header${isScrolled?' site-header-scrolled':''}`}>
     <div className="site-header-inner">
-      <Link href="/" className="new-wordmark" aria-label="Rehmat AI home"><span>REHMAT</span><b>AI.</b><small>ADS · BUSINESS · DISCOVERY</small></Link>
+      <Link href="/" className="new-wordmark" aria-label="Rehmat GEO home"><span>REHMAT</span><b>GEO.</b><small>ADS · BUSINESS · DISCOVERY</small></Link>
       <nav className="desktop-nav" aria-label="Primary navigation">{links.map(([name,href])=><Link key={href} href={href} aria-current={active(href)?'page':undefined}>{name}</Link>)}</nav>
       <a className="button button-orange header-cta" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Let’s Talk ↗</a>
       <div className="mobile-nav" ref={mobileMenuRef}>
