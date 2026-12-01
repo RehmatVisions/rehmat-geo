@@ -1,27 +1,3 @@
-import PageIntro from '@/components/PageIntro';
-export const metadata={
-  title:'Contact',
-  description:'Message Rehmat Ali on Fiverr to discuss an AI visibility audit, GEO or AEO project.',
-  alternates:{canonical:'/contact'}
-};
-export default function Contact(){
-  return <>
-    <PageIntro
-      eyebrow="Contact Rehmat Ali"
-      title="Message me on Fiverr."
-      description="Share your website, business name, main services, target audience and up to three competitors to start an AI visibility discussion."
-    />
-    <section className="content-section two-col">
-      <div>
-        <p className="eyebrow">Choose how to reach me</p>
-        <h2>Ask a question or place your order through Fiverr.</h2>
-        <p className="muted">Message me through my Fiverr profile to discuss your website and goals. For package details and delivery terms, use the gig page.</p>
-      </div>
-      <div className="contact-panel">
-        <p><span>Fiverr profile</span><a href="https://www.fiverr.com/s/7j12Wa1" target="_blank" rel="noopener noreferrer">Message Rehmat Ali on Fiverr ↗</a></p>
-        <p><span>Location</span><b>Lahore, Pakistan · Remote collaboration</b></p>
-        <a className="button button-orange" href="https://www.fiverr.com/s/3AeD2ZY" target="_blank" rel="noopener noreferrer">View the Fiverr gig ↗</a>
-      </div>
-    </section>
-  </>;
-}
+import PageIntro from "@/components/PageIntro";
+export const metadata={title:"Contact Rehmat Ali | Rehmat AI",description:"Discuss ChatGPT Ads campaign planning, Business Hub setup assistance or GEO/AEO support with Rehmat Ali.",alternates:{canonical:"/contact"}};
+export default function Contact(){return <><PageIntro eyebrow="Contact Rehmat Ali" title="Let’s talk about your business goals." description="Share your website, business type, target market and what you want to achieve. We’ll discuss fit, platform access and eligibility before you place an order."/><section className="content-section two-col"><div><p className="eyebrow">Start a conversation</p><h2>Get clarity before you commit.</h2><p className="muted">For the fastest response, message me through Fiverr. Include whether you need ChatGPT Ads planning, Business Hub setup guidance or GEO/AEO support.</p></div><div className="contact-panel"><p><span>Fiverr profile</span><a href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Discuss your project with Rehmat ↗</a></p><p><span>Location</span><b>Lahore, Pakistan · Remote worldwide</b></p><p><span>Primary services</span><b>ChatGPT Ads · Business Hub · GEO/AEO</b></p><a className="button button-orange" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Contact on Fiverr ↗</a><small>Never send passwords, OTPs or identity documents in a chat.</small></div></section></>}
