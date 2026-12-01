@@ -16,7 +16,10 @@ const structuredData = {
       url: SITE_URL,
       jobTitle: "ChatGPT Ads and Business Hub Setup Specialist",
       description: "Rehmat Ali is an independent ChatGPT Ads and OpenAI advertising setup specialist. Get campaign planning, audience research, ad copy strategy and ChatGPT Business Hub profile setup guidance through Fiverr.",
-      makesOffer: [\n        {"@type":"Offer","name":"ChatGPT Ads and OpenAI Ads campaign setup","url":"https://www.fiverr.com/s/lr33KBb","itemOffered":{"@type":"Service","name":"ChatGPT Ads campaign strategy and setup"}},\n        {"@type":"Offer","name":"ChatGPT Business Hub profile setup","url":"https://www.fiverr.com/s/lr33KWb","itemOffered":{"@type":"Service","name":"ChatGPT Business Hub listing and profile setup guidance"}}\n      ],
+      makesOffer: [
+        {"@type":"Offer","name":"ChatGPT Ads and OpenAI Ads campaign setup","url":"https://www.fiverr.com/s/lr33KBb","itemOffered":{"@type":"Service","name":"ChatGPT Ads campaign strategy and setup"}},
+        {"@type":"Offer","name":"ChatGPT Business Hub profile setup","url":"https://www.fiverr.com/s/lr33KWb","itemOffered":{"@type":"Service","name":"ChatGPT Business Hub listing and profile setup guidance"}}
+      ],
       knowsAbout: ["ChatGPT Ads", "AI advertising strategy", "Business Hub setup", "Campaign planning", "Audience research", "Generative Engine Optimization", "Answer Engine Optimization"],
       address: {"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"}
     },
