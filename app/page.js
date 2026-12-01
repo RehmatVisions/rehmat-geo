@@ -20,22 +20,24 @@ const insights = [
 
 export default function HomePage() {
   return <div className="new-home">
-    <section className="new-hero">
+    <section className="new-hero new-hero-rebuilt">
       <div className="new-hero-copy">
-        <p className="eyebrow"><span className="eyebrow-dot"/> CHATGPT ADS · BUSINESS HUB · AI DISCOVERY</p>
-        <h1>ChatGPT Ads & OpenAI advertising setup for <em>business growth.</em></h1>
-        <p className="new-hero-lead">I’m Rehmat Ali, an independent ChatGPT Ads specialist helping businesses plan and prepare OpenAI advertising campaigns. I also help eligible businesses research, claim and set up their ChatGPT Business Hub profiles. My work covers campaign strategy, audience and intent research, ad copy planning, campaign structure, budget recommendations, profile information and verification guidance. Based in Lahore, Pakistan, I work remotely with clients worldwide.</p>
+        <p className="eyebrow"><span className="eyebrow-dot"/> INDEPENDENT CHATGPT ADS & BUSINESS HUB SPECIALIST</p>
+        <h1>Turn ChatGPT into your <em>next growth channel.</em></h1>
+        <p className="new-hero-lead">I help businesses prepare for the next era of customer discovery — with ChatGPT Ads campaign strategy and ChatGPT Business Hub setup support. From audience intent and ad messaging to business profile research and verification guidance, get a clear, practical plan before you launch.</p>
         <div className="new-hero-actions">
-          <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Hire me for ChatGPT Ads ↗</a>
-          <a className="button button-outline" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Business Hub setup on Fiverr ↗</a>
+          <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Plan my ChatGPT Ads ↗</a>
+          <a className="button button-outline" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Set up my Business Hub ↗</a>
         </div>
-        <div className="new-hero-proof"><span>INDEPENDENT SPECIALIST</span><i/> <span>REMOTE · WORLDWIDE</span><i/> <span>LAHORE, PAKISTAN</span></div>
+        <div className="hero-specialty-row"><span>01&nbsp; CHATGPT ADS</span><span>02&nbsp; BUSINESS HUB</span><span>03&nbsp; GEO / AEO</span></div>
+        <p className="hero-location-note">Working remotely with businesses worldwide · Based in Lahore, Pakistan</p>
       </div>
       <div className="new-hero-visual">
-        <div className="new-hero-orbit"></div>
-        <div className="new-hero-image"><Image src="/assets/rehmat-ali-profile.webp" alt="Rehmat Ali, ChatGPT Ads and OpenAI Business Hub setup specialist, working at his desk" width={1152} height={1536} priority sizes="(max-width: 760px) 90vw, 40vw"/></div>
-        <div className="new-float-card new-float-top"><small>CAMPAIGN PLANNING</small><b>Intent → Message → Action</b></div>
-        <div className="new-float-card new-float-bottom"><small>BUSINESS HUB</small><b>Claim · Verify · Manage</b></div>
+        <div className="hero-photo-backdrop"></div>
+        <div className="new-hero-image"><Image src="/assets/rehmat-hero.webp" alt="Rehmat Ali, independent ChatGPT Ads and Business Hub setup specialist" width={480} height={640} priority sizes="(max-width: 760px) 82vw, 38vw"/></div>
+        <div className="hero-photo-label"><span>YOUR AI GROWTH PARTNER</span><b>Rehmat Ali</b><small>ChatGPT Ads · Business Hub</small></div>
+        <div className="new-float-card new-float-top"><small>CAMPAIGN STRATEGY</small><b>Intent → Message → Action</b></div>
+        <div className="new-float-card new-float-bottom"><small>BUSINESS HUB</small><b>Research · Claim · Verify</b></div>
       </div>
     </section>
 
