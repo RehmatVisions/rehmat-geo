@@ -166,3 +166,60 @@ body{background:#f4f0e8;color:#201e1a}
 .fiverr-gig-grid .gig-index{margin-bottom:25px}
 .new-final-actions{justify-content:flex-start}
 }
+
+
+/* Rebuilt homepage hero: editorial, high-trust, conversion-first */
+.new-hero-rebuilt{max-width:1440px;margin:0 auto;padding:72px 6.2% 88px;min-height:700px;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:6%;position:relative;overflow:hidden}
+.new-hero-rebuilt .new-hero-copy{position:relative;z-index:2}
+.new-hero-rebuilt .eyebrow{font-size:9px;letter-spacing:1.7px;color:#8b6d59;margin-bottom:28px}
+.new-hero-rebuilt h1{max-width:720px;font-size:clamp(56px,6.5vw,88px);line-height:.99;letter-spacing:-5.4px;color:#24211d}
+.new-hero-rebuilt h1 em{color:#b96e47;font-style:normal}
+.new-hero-rebuilt .new-hero-lead{max-width:590px;font-size:15px;line-height:1.85;color:#625c54;margin:27px 0 28px}
+.new-hero-rebuilt .new-hero-actions{gap:11px}
+.new-hero-rebuilt .button{min-height:52px;padding:15px 21px;font-size:12px}
+.new-hero-rebuilt .button-orange{background:#b86e49;box-shadow:0 10px 25px #a45b3828}
+.new-hero-rebuilt .button-outline{border-color:#c9b9a9;background:#fffaf4}
+.hero-specialty-row{display:flex;gap:18px;flex-wrap:wrap;margin-top:37px;padding-top:20px;border-top:1px solid #ded3c7;max-width:580px}
+.hero-specialty-row span{font-size:9px;letter-spacing:1px;font-weight:800;color:#6e6257}
+.hero-location-note{font-size:10px;color:#8b8177;margin-top:13px}
+.new-hero-rebuilt .new-hero-visual{min-height:540px;position:relative;isolation:isolate}
+.new-hero-rebuilt .hero-photo-backdrop{position:absolute;inset:5% 4% 4% 8%;background:#e7d2bf;border-radius:48% 48% 3px 3px;transform:rotate(3deg);z-index:-1}
+.new-hero-rebuilt .new-hero-image{width:min(100%,430px);height:535px;aspect-ratio:auto;border-radius:2px 2px 120px 2px;box-shadow:0 30px 70px #38271925;border:8px solid #fffaf4}
+.new-hero-rebuilt .new-hero-image img{object-fit:cover;object-position:center 28%}
+.hero-photo-label{position:absolute;bottom:27px;left:-18px;background:#28251f;color:#fff;padding:17px 22px;min-width:205px;box-shadow:0 15px 38px #21170f38}
+.hero-photo-label span,.hero-photo-label small{display:block;font-size:8px;letter-spacing:1.5px;color:#d5a17f}
+.hero-photo-label b{display:block;font:700 22px Manrope;letter-spacing:-.7px;margin:5px 0}
+.hero-photo-label small{font-size:9px;letter-spacing:.3px;color:#e2d8ce}
+.new-hero-rebuilt .new-float-card{padding:13px 16px;border:1px solid #e2d5c8;background:#fffdf9}
+.new-hero-rebuilt .new-float-card small{font-size:8px;letter-spacing:1.3px;color:#a36c4d}
+.new-hero-rebuilt .new-float-card b{font-size:11px;color:#29251f}
+.new-hero-rebuilt .new-float-top{right:-3%;top:13%}
+.new-hero-rebuilt .new-float-bottom{right:-1%;left:auto;bottom:13%}
+@media(max-width:900px){
+ .new-hero-rebuilt{padding:60px 5% 72px;grid-template-columns:1fr  .82fr;gap:3%;min-height:620px}
+ .new-hero-rebuilt h1{font-size:clamp(48px,6.2vw,65px);letter-spacing:-3.6px}
+ .new-hero-rebuilt .new-hero-lead{font-size:13px}
+ .new-hero-rebuilt .new-hero-visual{min-height:450px}
+ .new-hero-rebuilt .new-hero-image{height:440px}
+ .new-hero-rebuilt .new-float-card{right:-2%}
+}
+@media(max-width:640px){
+ .new-hero-rebuilt{display:flex;flex-direction:column;padding:45px 6% 58px;gap:25px;min-height:0}
+ .new-hero-rebuilt h1{font-size:clamp(47px,12.4vw,61px);line-height:1.01;letter-spacing:-3.4px}
+ .new-hero-rebuilt .eyebrow{font-size:8px;line-height:1.7;margin-bottom:19px}
+ .new-hero-rebuilt .new-hero-lead{font-size:13px;line-height:1.8;margin:19px 0 22px}
+ .new-hero-rebuilt .new-hero-actions{display:grid;grid-template-columns:1fr;gap:9px}
+ .new-hero-rebuilt .button{width:100%;min-height:49px}
+ .hero-specialty-row{gap:9px 15px;margin-top:24px;padding-top:15px}
+ .hero-specialty-row span{font-size:8px}
+ .hero-location-note{font-size:9px}
+ .new-hero-rebuilt .new-hero-visual{width:100%;min-height:0;height:auto;padding:0 0 35px;display:flex;justify-content:center}
+ .new-hero-rebuilt .hero-photo-backdrop{inset:4% 5% 10% 10%}
+ .new-hero-rebuilt .new-hero-image{width:min(82%,340px);height:auto;aspect-ratio:3/4;border-radius:2px 2px 85px 2px;border-width:6px}
+ .hero-photo-label{left:0;bottom:17px;padding:13px 16px;min-width:175px}
+ .hero-photo-label b{font-size:19px}
+ .new-hero-rebuilt .new-float-top{right:-2px;top:9%}
+ .new-hero-rebuilt .new-float-bottom{right:-2px;bottom:10%}
+ .new-hero-rebuilt .new-float-card{padding:10px 11px}
+ .new-hero-rebuilt .new-float-card b{font-size:9px}
+}
