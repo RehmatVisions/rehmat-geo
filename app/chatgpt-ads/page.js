@@ -1,4 +1,3 @@
-import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 export const metadata={title:"ChatGPT Ads Strategy & Campaign Setup",description:"ChatGPT Ads campaign planning, audience and intent research, ad copy, campaign structure, budget recommendations and measurement preparation.",alternates:{canonical:"/chatgpt-ads"}};
 const deliverables=[
