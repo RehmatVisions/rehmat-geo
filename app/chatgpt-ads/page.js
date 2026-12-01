@@ -1,0 +1,25 @@
+import Link from "next/link";
+import PageIntro from "@/components/PageIntro";
+export const metadata={title:"ChatGPT Ads Strategy & Campaign Setup",description:"ChatGPT Ads campaign planning, audience and intent research, ad copy, campaign structure, budget recommendations and measurement preparation.",alternates:{canonical:"/chatgpt-ads"}};
+const deliverables=[
+["Campaign objective & brief","Clarify whether the campaign is designed for reach, clicks or conversions, then align the plan with the business goal."],
+["Audience & intent research","Map customer needs, category questions, buying signals and the audience segments most relevant to the offer."],
+["Competitor & market review","Review comparable offers, positioning and messages to identify useful differentiation."],
+["Ad copy & creative planning","Prepare headline and description variations, message angles and creative direction for the available ad format."],
+["Campaign structure & budget","Plan campaigns and ad groups, locations, budget allocation and bidding approach based on the account options available."],
+["Tracking & reporting checklist","Prepare UTM conventions, conversion tracking requirements, launch checks and a practical reporting framework."]
+];
+const faqs=[
+["Can you launch a campaign directly in my Ads Manager?","Where the client account has the required access and the platform supports the requested workflow, I can assist with setup. Otherwise I provide a complete implementation plan and guide the account owner through the platform steps."],
+["Is ChatGPT Ads available in Pakistan?","OpenAI announced an expansion that included Pakistan on October 21, 2026. Advertisers may access campaigns through Ads Manager self-service or technology partners, subject to current account and market availability."],
+["Do you guarantee ad approval or sales?","No. OpenAI controls ad review and delivery. Audience response, auction conditions, landing-page quality and other factors affect results. I do not guarantee approval, impressions, clicks, leads or revenue."],
+["What do you need from me?","Your website, product or service details, target market, campaign objective, approximate budget, customer profile and any existing ad account access or brand guidelines."]
+];
+export default function ChatGPTAds(){return <>
+<PageIntro eyebrow="Primary service · ChatGPT advertising" title="ChatGPT Ads strategy & campaign setup." description="Prepare your business for conversational advertising with audience research, campaign planning, ad copy and a structured launch checklist. Setup support depends on your account access and the options currently available to your business."/>
+<section className="content-section"><div className="new-page-intro"><p className="eyebrow">What I can help with</p><h2>From campaign idea to a <em>ready-to-review plan.</em></h2><p>ChatGPT Ads are a developing advertising channel. A useful campaign starts with a clear objective, a relevant offer and a strong understanding of the questions people bring to ChatGPT. I help turn those inputs into a practical campaign structure.</p></div><div className="new-deliverable-grid">{deliverables.map(([t,d],i)=><article key={t}><span>0{i+1}</span><h3>{t}</h3><p>{d}</p></article>)}</div></section>
+<section className="new-dark-panel"><div className="wrap new-dark-inner"><div><p className="eyebrow">The workflow</p><h2>A clear plan before <em>you spend.</em></h2></div><ol>{["Discovery call or written brief","Audience, intent and competitor research","Campaign and creative recommendations","Account setup support where available","Pre-launch checks and handover report"].map((s,i)=><li key={s}><span>0{i+1}</span>{s}</li>)}</ol></div></section>
+<section className="content-section"><div className="new-page-intro"><p className="eyebrow">Who this is for</p><h2>Businesses exploring a new <em>advertising channel.</em></h2></div><div className="new-audience-grid">{["Ecommerce & Shopify stores","Online service providers","SaaS & technology companies","Consumer product brands","Startups & growing businesses","Marketing teams & agencies"].map(x=><span key={x}>{x}</span>)}</div></section>
+<section className="new-faq-block"><div className="wrap"><p className="eyebrow">Frequently asked questions</p><div className="faq-list">{faqs.map(([q,a])=><details key={q}><summary><h2>{q}</h2></summary><p>{a}</p></details>)}</div><p className="new-source-note">Platform availability and product features can change. <a href="https://openai.com/index/chatgpt-ads-expands-26-new-countries/" target="_blank" rel="noopener noreferrer">Read OpenAI’s October 21, 2026 Ads expansion announcement ↗</a></p></div></section>
+<section className="cta-band"><p className="eyebrow">Plan your campaign</p><h2>Start with your offer, your audience and your goal.</h2><a className="button button-dark" href="https://www.fiverr.com/s/odQQpm8" target="_blank" rel="noopener noreferrer">Discuss your campaign on Fiverr ↗</a></section>
+</>}
