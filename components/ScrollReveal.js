@@ -140,10 +140,7 @@ export default function ScrollReveal() {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (
-      !('IntersectionObserver' in window) ||
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    ) return;
+    if (!('IntersectionObserver' in window)) return;
 
     const main = document.querySelector('main');
     if (!main) return;
@@ -169,6 +166,15 @@ export default function ScrollReveal() {
 
         targets.push(el);
       });
+    });
+
+    // Safety net: animate any top-level content section not covered by a specific rule.
+    main.querySelectorAll(':scope > section, :scope > div > section').forEach((el) => {
+      if (seen.has(el) || el.closest('.hero-responsive')) return;
+      seen.add(el);
+      el.dataset.aos = 'fade-up';
+      el.dataset.scrollReveal = 'pending';
+      targets.push(el);
     });
 
     const observer = new IntersectionObserver(
