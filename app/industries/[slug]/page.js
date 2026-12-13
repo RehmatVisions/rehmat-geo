@@ -78,7 +78,7 @@ export default function IndustryGuidePage({ params }) {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: guide.keyword,
-    description: detail.opening || guide.intro,
+    description: "How " + guide.name + " can use eligible ChatGPT Ads, Business Hub profile setup and an available Business Agent to support AI-era discovery and customer enquiries.",
     author: { "@type": "Person", name: "Rehmat Ali", url: SITE + "/about" },
     publisher: { "@type": "Organization", name: "Rehmat Ads", url: SITE },
     mainEntityOfPage: pageUrl,
