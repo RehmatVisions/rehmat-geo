@@ -1,4 +1,3 @@
-import { articles } from "@/lib/content";
-const SITE_URL = "https://geo-by-rehmat.vercel.app";
-const staticRoutes = ["","/about","/services","/chatgpt-ads","/business-hub","/insights","/portfolio","/case-studies","/contact","/geo-audit","/blog","/resources"];
-export default function sitemap(){const staticPages=staticRoutes.map(route=>({url:`${SITE_URL}${route}`}));const blogPages=articles.map(([slug])=>({url:`${SITE_URL}/blog/${slug}`}));return [...staticPages,...blogPages];}
+const SITE_URL="https://ads.vezelai.online";
+const staticRoutes=["","/about","/services","/chatgpt-ads","/business-hub","/insights","/portfolio","/case-studies","/contact"];
+export default function sitemap(){return staticRoutes.map(route=>({url:SITE_URL+route}));}

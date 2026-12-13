@@ -1,4 +1,4 @@
-const SITE_URL = "https://geo-by-rehmat.vercel.app";
+const SITE_URL = "https://ads.vezelai.online";
 
 export default function robots() {
   return {

@@ -14,12 +14,12 @@ export default function PageIntro({eyebrow,title,description}) {
       <p className="eyebrow"><span className="eyebrow-dot" />{eyebrow}</p>
       <h1>{title}</h1>
       <p className="intro-copy">{description}</p>
-      <div className="page-intro-note"><span>REHMAT GEO</span><i /> <span>INDEPENDENT SPECIALIST</span></div>
+      <div className="page-intro-note"><span>REHMAT ADS</span><i /> <span>INDEPENDENT SPECIALIST</span></div>
     </div>
     <div className="page-intro-visual" style={{backgroundImage:`linear-gradient(180deg,rgba(20,19,17,.02),rgba(20,19,17,.52)),url("${image}")`}}>
       <span className="page-visual-index">FIELD NOTES / 01</span>
       <div className="page-visual-caption"><small>STRATEGY · CLARITY · EXECUTION</small><b>Make every<br/>business detail<br/><em>count.</em></b></div>
-      <span className="page-visual-mark">RG.</span>
+      <span className="page-visual-mark">RA.</span>
     </div>
   </section>;
 }
