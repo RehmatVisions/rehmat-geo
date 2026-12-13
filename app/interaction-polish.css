@@ -802,3 +802,143 @@ main section {
     transition: none !important;
   }
 }
+
+
+/* ============================================================
+   REFINED MOTION SYSTEM — homepage + inner-page components
+   Keeps motion on opacity/transform; no layout animation.
+   ============================================================ */
+:root {
+  --motion-ease: cubic-bezier(.16, 1, .3, 1);
+  --motion-fast: 220ms;
+  --motion-base: 420ms;
+}
+
+[data-scroll-reveal="pending"] {
+  backface-visibility: hidden;
+}
+
+[data-scroll-reveal="pending"][data-aos="fade-up"],
+[data-scroll-reveal="pending"][data-aos="fade-left"],
+[data-scroll-reveal="pending"][data-aos="fade-right"],
+[data-scroll-reveal="pending"][data-aos="scale-up"],
+[data-scroll-reveal="pending"][data-aos="fade-up-sm"] {
+  transition-timing-function: var(--motion-ease);
+}
+
+.new-hero-rebuilt .new-hero-image img {
+  transition: transform 900ms var(--motion-ease);
+}
+
+.new-hero-rebuilt .new-float-card {
+  animation: rehmat-float-in 760ms var(--motion-ease) both;
+}
+
+.new-hero-rebuilt .new-float-top {
+  animation-delay: 420ms;
+}
+
+.new-hero-rebuilt .new-float-bottom {
+  animation-delay: 560ms;
+}
+
+@keyframes rehmat-float-in {
+  from { opacity: 0; transform: translate3d(0, 13px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes rehmat-gentle-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -5px; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .new-hero-rebuilt .new-hero-image:hover img {
+    transform: scale(1.025);
+  }
+
+  main .new-service-card[data-scroll-reveal="visible"]:hover,
+  main .fiverr-gig-grid article[data-scroll-reveal="visible"]:hover,
+  main .new-insight-grid article[data-scroll-reveal="visible"]:hover,
+  main .new-portfolio-feature[data-scroll-reveal="visible"]:hover,
+  main .new-portfolio-secondary[data-scroll-reveal="visible"]:hover,
+  main .new-ad-package-grid article[data-scroll-reveal="visible"]:hover,
+  main .new-deliverable-grid article[data-scroll-reveal="visible"]:hover,
+  main .skillsGrid article[data-scroll-reveal="visible"]:hover,
+  main .testimonials article[data-scroll-reveal="visible"]:hover {
+    transform: translate3d(0, -4px, 0);
+    box-shadow: 0 18px 42px rgba(44, 32, 20, .09);
+  }
+
+  .new-service-card,
+  .fiverr-gig-grid article,
+  .new-insight-grid article,
+  .new-portfolio-feature,
+  .new-portfolio-secondary,
+  .new-ad-package-grid article,
+  .new-deliverable-grid article,
+  .skillsGrid article,
+  .testimonials article {
+    transition:
+      transform 420ms var(--motion-ease),
+      box-shadow 420ms ease,
+      border-color 300ms ease,
+      background-color 300ms ease;
+  }
+
+  .new-service-card:hover,
+  .fiverr-gig-grid article:hover,
+  .new-insight-grid article:hover {
+    border-color: rgba(185, 110, 71, .35);
+  }
+
+  .new-hero-rebuilt .new-float-card {
+    animation: rehmat-float-in 760ms var(--motion-ease) both,
+      rehmat-gentle-float 5.5s 1.4s ease-in-out infinite;
+  }
+}
+
+.faq-list details > p,
+.faqList details > p {
+  transform-origin: top;
+}
+
+.faq-list details[open] > p,
+.faqList details[open] > p {
+  animation: rehmat-faq-open 280ms var(--motion-ease) both;
+}
+
+.faq-list summary::after,
+.faqList summary::after {
+  transition: transform 220ms var(--motion-ease), color 220ms ease;
+}
+
+.faq-list details[open] summary::after,
+.faqList details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+@keyframes rehmat-faq-open {
+  from { opacity: 0; transform: translate3d(0, 7px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-reveal="pending"],
+  [data-scroll-reveal="visible"],
+  .new-hero-rebuilt .new-hero-image img,
+  .new-hero-rebuilt .new-float-card,
+  .faq-list details > p,
+  .faqList details > p {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    translate: none !important;
+    opacity: 1 !important;
+  }
+
+  html,
+  :root {
+    scroll-behavior: auto !important;
+  }
+}
