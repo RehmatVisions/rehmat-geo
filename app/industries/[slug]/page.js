@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { industryGuides, getIndustryGuide } from "@/lib/industry-guides";
+import { industryContent } from "@/lib/industry-content";
 import "../industries.css";
 
 const SITE = "https://ads.vezelai.online";
@@ -14,7 +15,8 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const guide = getIndustryGuide(params.slug);
   if (!guide) return {};
-  const title = guide.keyword + " | Setup & Strategy Guide";
+  const detail = industryContent[guide.slug];
+  const title = guide.keyword + " | Industry Setup & Strategy";
   const description = (guide.intro + " Learn what to prepare, how to plan campaigns and where Business Hub may fit.").slice(0, 158);
   const businessTerm = "ChatGPT Business Hub for " + guide.name.toLowerCase();
   return {
@@ -27,7 +29,8 @@ export function generateMetadata({ params }) {
       "ChatGPT advertising setup",
       "ChatGPT Ads campaign management",
       guide.name + " AI advertising strategy",
-      guide.name + " advertising campaign setup"
+      guide.name + " advertising campaign setup",
+      ...(detail ? detail.intent.split(", ").map((term) => term.trim()) : [])
     ],
     alternates: { canonical: SITE + "/industries/" + guide.slug },
     openGraph: {
@@ -65,6 +68,7 @@ export default function IndustryGuidePage({ params }) {
     .slice(0, 3);
 
   const pageUrl = SITE + "/industries/" + guide.slug;
+  const detail = industryContent[guide.slug] || { intent: guide.keyword, decisions: guide.prep, adAngle: guide.strategy, hubRole: "Keep official business information accurate and follow the current product claiming process.", outcome: "qualified enquiries and completed conversions" };
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -118,7 +122,7 @@ export default function IndustryGuidePage({ params }) {
             <p className="industry-kicker">01 / INDUSTRY & SEARCH INTENT</p>
             <h2>How customers in {guide.name.toLowerCase()} compare their options</h2>
             <p>{guide.intro}</p>
-            <p>Before a business invests in ChatGPT Ads or changes its online presence, it should understand the questions people ask while comparing providers. For {guide.name.toLowerCase()}, those questions usually relate to the offer, suitability, price or terms, trust signals and the next step. The answers should be visible on the business website—not invented in an advertisement.</p>
+            <p>Searchers looking for {detail.intent} are usually trying to solve a specific buying or discovery problem. For this industry, the important comparison points are: {detail.decisions}. Your website should answer these questions clearly before an ad asks someone to take action.</p>
             <div className="industry-example">
               <span>ILLUSTRATIVE INDUSTRY SCENARIO</span>
               <p>{guide.scenario}</p>
@@ -127,7 +131,7 @@ export default function IndustryGuidePage({ params }) {
 
           <section>
             <p className="industry-kicker">02 / WEBSITE & OFFER READINESS</p>
-            <h2>What to prepare before running ChatGPT Ads</h2>
+            <h2>Website and offer readiness for {guide.name.toLowerCase()} advertising</h2>
             <p>A campaign cannot fix unclear product information or a confusing website. First, make the offer understandable and ensure that the landing page answers the questions raised by the ad.</p>
             <ul>
               {prepItems.map((point) => <li key={point}>{point.charAt(0).toUpperCase() + point.slice(1).replace(/[.]$/, "")}.</li>)}
@@ -140,9 +144,9 @@ export default function IndustryGuidePage({ params }) {
 
           <section>
             <p className="industry-kicker">03 / CHATGPT ADS CAMPAIGN PLANNING</p>
-            <h2>How to plan an OpenAI Ads campaign for this industry</h2>
+            <h2>ChatGPT Ads strategy for {guide.name.toLowerCase()}</h2>
             <p>{guide.strategy}</p>
-            <p>Start with one primary outcome: a completed purchase, qualified enquiry, appointment request, booking or another action that matters to the business. Then align the campaign message, audience assumptions and landing page with that outcome. A strong campaign brief should explain who the offer is for, what makes it relevant, what the customer should do next and how success will be measured.</p>
+            <p>{detail.adAngle} Start with one primary business outcome and align the campaign message, destination page and measurement with that outcome. ChatGPT Ads can appear while people explore options and compare choices in a conversational experience; it is not simply another keyword-bidding copy of search ads.</p>
             <ul>
               <li><strong>Campaign objective:</strong> choose one measurable business outcome before launch.</li>
               <li><strong>Message angle:</strong> lead with a real product, service or customer benefit that the website can substantiate.</li>
@@ -154,16 +158,16 @@ export default function IndustryGuidePage({ params }) {
 
           <section>
             <p className="industry-kicker">04 / CHATGPT BUSINESS HUB</p>
-            <h2>Business Hub profile setup and business information</h2>
+            <h2>ChatGPT Business Hub for {guide.name.toLowerCase()}: profile accuracy and trust</h2>
             <p>ChatGPT Business Hub is separate from paid advertising. Eligible businesses may be able to claim or add a profile, provide accurate business details and use available profile features. The exact claiming and verification options depend on the business type, location and the methods shown in the product.</p>
-            <p>For {guide.name.toLowerCase()}, the business should prepare its official name, website, contact information, location or service area, and accurate descriptions of its products or services. Only an owner or authorised representative should complete ownership and identity checks.</p>
+            <p>For {guide.name.toLowerCase()}, the practical priority is: {detail.hubRole} Prepare the official business name, website, contact information, location or service area and accurate service or product descriptions. Only an owner or authorised representative should complete ownership and identity checks.</p>
             <p>Claiming a profile is not a paid ranking shortcut and does not guarantee higher visibility, recommendations, leads or sales in ChatGPT. Eligible businesses may also see Business Agent features; an agent should be reviewed and tested against real customer questions before it is published.</p>
           </section>
 
           <section>
             <p className="industry-kicker">05 / TRACKING & PERFORMANCE</p>
-            <h2>What should this business measure?</h2>
-            <p>Choose metrics that connect to the business outcome. For an ecommerce offer, that may include product views, add-to-cart actions and purchases. For a service business, it may be qualified enquiries, calls or completed bookings. Clicks and impressions can help diagnose delivery, but they are not proof of business results.</p>
+            <h2>What should {guide.name.toLowerCase()} measure from ChatGPT Ads?</h2>
+            <p>For this industry, useful outcome measures include {detail.outcome}. Choose the metric that reflects actual commercial value. Clicks and impressions can help diagnose delivery, but they are not proof of business results.</p>
             <p>Use UTM parameters where appropriate, check that analytics events fire correctly and document what each report can—and cannot—attribute to the campaign. Compare performance over a meaningful period and avoid promising a fixed return on ad spend, lead volume or ranking position.</p>
           </section>
 
