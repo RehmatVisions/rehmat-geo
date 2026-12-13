@@ -1,4 +1,4 @@
-# Dr-Geo image asset inventory
+# Rehmat Ads image asset inventory
 
 No external or stock imagery is required for the initial build. The homepage visual is composed with CSS and HTML mockup elements.
 
