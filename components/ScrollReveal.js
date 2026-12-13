@@ -33,6 +33,26 @@ const RULES = [
   ['.new-faq .faq-list details', 'fade-up', true],
   ['.new-final-cta .wrap > *', 'fade-up', false],
 
+  // About, service, portfolio and detail-page storytelling
+  ['.new-about-profile > *', 'fade-up', true],
+  ['.new-about-values .wrap > article', 'fade-up', true],
+  ['.new-services-page .new-offer-row', 'fade-up', true],
+  ['.new-offer-row > *', 'fade-up', false],
+  ['.new-portfolio-feature > *, .new-portfolio-secondary', 'fade-up', true],
+  ['.new-portfolio-grid article, .new-portfolio-card', 'fade-up', true],
+  ['.new-insight-article > *', 'fade-up', true],
+  ['.new-ad-package-grid > article, .new-deliverable-grid > article', 'fade-up', true],
+  ['.new-dark-panel > *, .new-eligibility-grid > *', 'fade-up', true],
+  ['.new-faq-block .faq-list details', 'fade-up', true],
+  ['.content-section > *', 'fade-up', true],
+  ['.contact-panel > *', 'fade-up', true],
+  ['.cta-band > *', 'fade-up', true],
+  ['.new-page-intro > *', 'fade-up', false],
+  ['.page-intro-visual, .page-visual-caption', 'scale-up', false],
+  ['.new-hub-grid > *, .new-feature-inner > *', 'fade-up', true],
+  ['.new-home-portfolio-card', 'scale-up', false],
+  ['.new-stat-band > p', 'fade-up-sm', false],
+
   // Hero — excluded (handled by CSS keyframes)
 
   // Feature band
