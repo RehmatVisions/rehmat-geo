@@ -21,7 +21,7 @@ export default function IndustriesPage() {
         <p className="industry-kicker">REHMAT ADS / INDUSTRY PLAYBOOKS</p>
         <h1>Practical ChatGPT Ads & Business Hub guides, built around your industry.</h1>
         <p className="industry-hero-copy">Explore what your business should know before investing in conversational advertising or preparing its business presence. Clear advice, realistic examples and no guaranteed-ranking promises.</p>
-        <div className="industry-hero-meta"><span>20 industry playbooks</span><span>Buyer-focused guidance</span><span>Updated as platform policies evolve</span></div>
+        <div className="industry-hero-meta"><span>23 industry playbooks</span><span>Buyer-focused guidance</span><span>Updated as platform policies evolve</span></div>
         <a className="industry-hero-link" href="#explore-industries">Explore industries <span>↓</span></a>
       </div>
       <div className="industry-orbit industry-orbit-one" /><div className="industry-orbit industry-orbit-two" />
