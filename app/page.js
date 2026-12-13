@@ -6,7 +6,7 @@ export const metadata = { alternates: { canonical: "/" } };
 const services = [
   { n: "01", title: "ChatGPT Ads Strategy & Setup", text: "Plan a campaign around your offer, audience, objective and budget. Prepare campaign structure, ad messaging and a practical pre-launch checklist.", href: "/chatgpt-ads", tag: "PRIMARY SERVICE" },
   { n: "02", title: "ChatGPT Business Hub Setup", text: "Research your existing business listing, assess eligibility, prepare accurate profile information and guide the claiming and verification process.", href: "/business-hub", tag: "BUSINESS PROFILE" },
-  { n: "03", title: "Business Agent Preparation", text: "Review your business information, intended customer tasks and agent boundaries before configuring an available Business Agent experience.", href: "/business-hub", tag: "EXTENDED SUPPORT" }
+  { n: "03", title: "Business Agent Setup", text: "Prepare your business knowledge and agent boundaries. Available as an early-bird add-on with Business Hub profile claims while the offer is active.", href: "/business-hub", tag: "EARLY-BIRD ADD-ON" }
 ];
 
 const insights = [
