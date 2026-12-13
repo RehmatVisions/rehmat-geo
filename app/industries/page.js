@@ -28,7 +28,7 @@ export default function IndustriesPage() {
     </section>
 
     <section className="industry-featured industry-shell">
-      <div className="industry-featured-label"><span>EDITOR'S PICK</span><span>01 / FEATURED GUIDE</span></div>
+      <div className="industry-featured-label"><span>EDITOR&apos;S PICK</span><span>01 / FEATURED GUIDE</span></div>
       <div className="industry-featured-content">
         <div><p className="industry-kicker">FASHION & RETAIL · FOOTWEAR</p><h2>Could ChatGPT Ads fit your shoe brand?</h2><p>From product details and customer intent to landing-page readiness and campaign measurement, understand the preparation behind a smarter footwear campaign.</p><Link href="/industries/footwear">Read the footwear playbook <span>↗</span></Link></div>
         <div className="industry-featured-art" aria-hidden="true"><div className="industry-art-ring" /><div className="industry-art-shoe">↗</div><span>THE<br/>BUYER<br/>JOURNEY</span></div>
@@ -47,7 +47,7 @@ export default function IndustriesPage() {
     </section>
 
     <section className="industry-method">
-      <div className="industry-shell industry-method-inner"><div><p className="industry-kicker">A CLEARER WAY TO GET STARTED</p><h2>Useful information first. A practical next step when you're ready.</h2></div><div><p>Every business is different. These guides help you understand the questions to ask, the information to prepare and the limitations to check before you launch.</p><Link href="/chatgpt-ads">Explore ChatGPT Ads support ↗</Link><Link href="/business-hub">Explore Business Hub support ↗</Link></div></div>
+      <div className="industry-shell industry-method-inner"><div><p className="industry-kicker">A CLEARER WAY TO GET STARTED</p><h2>Useful information first. A practical next step when you&apos;re ready.</h2></div><div><p>Every business is different. These guides help you understand the questions to ask, the information to prepare and the limitations to check before you launch.</p><Link href="/chatgpt-ads">Explore ChatGPT Ads support ↗</Link><Link href="/business-hub">Explore Business Hub support ↗</Link></div></div>
     </section>
     <section className="industry-disclaimer industry-shell"><p>Platform eligibility, available features and supported markets can change. A guide is educational, not confirmation that a particular business or product is approved to advertise. Always check the current <a href="https://openai.com/policies/ad-policies/" target="_blank" rel="noreferrer">OpenAI advertising policies</a> and <a href="https://help.openai.com/en/articles/20001047-ads-and-privacy-controls" target="_blank" rel="noreferrer">official availability information</a>.</p></section>
   </main>;
