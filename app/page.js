@@ -3,6 +3,10 @@ import Image from "next/image";
 
 export const metadata = { alternates: { canonical: "/" } };
 
+const heroImage = process.env.GITHUB_PAGES === "true"
+  ? "/rehmat-geo/assets/rehmat-hero.webp"
+  : "/assets/rehmat-hero.webp";
+
 const services = [
   { n: "01", title: "ChatGPT Ads Strategy & Setup", text: "Plan a campaign around your offer, audience, objective and budget. Prepare campaign structure, ad messaging and a practical pre-launch checklist.", href: "/chatgpt-ads", tag: "PRIMARY SERVICE" },
   { n: "02", title: "ChatGPT Business Hub Setup", text: "Research your existing business listing, assess eligibility, prepare accurate profile information and guide the claiming and verification process.", href: "/business-hub", tag: "BUSINESS PROFILE" },
@@ -34,7 +38,7 @@ export default function HomePage() {
       </div>
       <div className="new-hero-visual">
         <div className="hero-photo-backdrop"></div>
-        <div className="new-hero-image"><Image src="/assets/rehmat-hero.webp" alt="Rehmat Ali, independent ChatGPT Ads and Business Hub setup specialist" width={480} height={640} priority sizes="(max-width: 760px) 82vw, 38vw"/></div>
+        <div className="new-hero-image"><Image src={heroImage} alt="Rehmat Ali, independent ChatGPT Ads and Business Hub setup specialist" width={480} height={640} priority sizes="(max-width: 760px) 82vw, 38vw"/></div>
         <div className="hero-photo-label"><span>YOUR AI GROWTH PARTNER</span><b>Rehmat Ali</b><small>ChatGPT Ads · Business Hub</small></div>
         <div className="new-float-card new-float-top"><small>CAMPAIGN STRATEGY</small><b>Intent → Message → Action</b></div>
         <div className="new-float-card new-float-bottom"><small>BUSINESS HUB</small><b>Research · Claim · Verify</b></div>
