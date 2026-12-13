@@ -53,6 +53,23 @@ const RULES = [
   ['.new-home-portfolio-card', 'scale-up', false],
   ['.new-stat-band > p', 'fade-up-sm', false],
 
+  // Shared page sections and inner-page storytelling
+  ['.premium-page-intro > *, .new-page-intro > *', 'fade-up', true],
+  ['.new-about-profile > *, .new-about-values .wrap > *', 'fade-up', true],
+  ['.new-portfolio-feature > *, .new-portfolio-secondary > *', 'fade-up', true],
+  ['.new-portfolio-grid > *, .new-portfolio-card', 'fade-up', true],
+  ['.new-services-page > *, .new-services-page .wrap > *', 'fade-up', true],
+  ['.new-hub-eligibility > *, .new-dark-inner > *', 'fade-up', true],
+  ['.new-ad-package-grid > *, .new-deliverable-grid > *', 'fade-up', true],
+  ['.new-process-grid > article', 'fade-up', true],
+  ['.faq-layout > *, .faqInner > *', 'fade-up', false],
+  ['.skillsIntro, .skillsGrid > article', 'fade-up', true],
+  ['.testimonials .heading, .testimonials .grid > article', 'fade-up', true],
+  ['.contact-panel > *, .contact-form > *', 'fade-up', true],
+  ['.cta-band > *, .final-cta > *', 'fade-up', true],
+  ['.resource-grid > *, .article-grid > *', 'fade-up', true],
+  ['.case-study-section > *, .case-feature > *', 'fade-up', true],
+
   // Hero — excluded (handled by CSS keyframes)
 
   // Feature band
@@ -163,7 +180,7 @@ export default function ScrollReveal() {
           }
         });
       },
-      { rootMargin: '0px 0px -6% 0px', threshold: 0.08 }
+      { rootMargin: '0px 0px -7% 0px', threshold: 0.06 }
     );
 
     targets.forEach((el) => observer.observe(el));
