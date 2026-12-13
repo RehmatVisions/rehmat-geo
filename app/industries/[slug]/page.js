@@ -17,7 +17,7 @@ export function generateMetadata({ params }) {
   if (!guide) return {};
   const detail = industryContent[guide.slug];
   const title = guide.keyword + " | Rehmat Ads";
-  const description = ((detail?.opening || guide.intro) + " Explore practical ChatGPT Ads planning and Business Hub preparation for " + guide.name + ".").slice(0, 158);
+  const description = ("See how ChatGPT Ads, Business Hub and an available Business Agent can help " + guide.name.toLowerCase() + " improve AI-era discovery, trust and customer enquiries.").slice(0, 158);
   const businessTerm = "ChatGPT Business Hub for " + guide.name.toLowerCase();
   return {
     title,
@@ -108,7 +108,7 @@ export default function IndustryGuidePage({ params }) {
           </nav>
           <p className="industry-kicker">{guide.category.toUpperCase()} / INDUSTRY PLAYBOOK</p>
           <h1>{guide.keyword}</h1>
-          <p className="industry-article-lead">{detail.opening || guide.intro}</p>
+          <p className="industry-article-lead">Turn ChatGPT discovery into a clearer path to your business. See what changes when {guide.name.toLowerCase()} combines eligible ChatGPT Ads campaigns with an accurate Business Hub profile and, where available, a Business Agent.</p>
           <div className="industry-article-meta">
             <span>BY REHMAT ALI</span><span>CHATGPT ADS & BUSINESS HUB</span><span>INDUSTRY-SPECIFIC GUIDANCE</span>
           </div>
@@ -117,16 +117,32 @@ export default function IndustryGuidePage({ params }) {
 
       <div className="industry-shell industry-article-layout">
         <article className="industry-article-body">
-          <section className="industry-quick-view">
-            <p className="industry-kicker">THE INDUSTRY SNAPSHOT</p>
-            <h2>What matters when {guide.name.toLowerCase()} customers choose a business?</h2>
-            <p>{detail.decisions}</p>
-            <div className="industry-quick-grid">
-              <div><span>01 / CUSTOMER INTENT</span><p>{detail.intent}</p></div>
-              <div><span>02 / ADS OPPORTUNITY</span><p>{detail.adAngle}</p></div>
-              <div><span>03 / BUSINESS HUB</span><p>{detail.hubRole}</p></div>
+          <section className="industry-value-section">
+            <p className="industry-kicker">THE AI-ERA BUSINESS SHIFT</p>
+            <h2>What changes for your ${guide.name.toLowerCase()} business?</h2>
+            <div className="industry-before-after">
+              <div className="industry-value-card industry-before">
+                <span>BEFORE</span>
+                <h3>Customers have to find and figure you out.</h3>
+                <p>Your business depends on its existing discovery channels. Potential customers still need to search across pages to compare ${detail.decisions.toLowerCase()} and work out whether your business is the right fit.</p>
+              </div>
+              <div className="industry-value-card industry-after">
+                <span>AFTER — WITH CHATGPT ADS + BUSINESS HUB</span>
+                <h3>Your business is prepared for AI-led discovery.</h3>
+                <p><strong>ChatGPT Ads:</strong> Build eligible campaigns around ${detail.intent.split(", ").slice(0,3).join(", ")} and send interested people to the most relevant page.</p>
+                <p><strong>Business Hub:</strong> Set up your official business profile with accurate identity, website, category, location and contact details.</p>
+                <p><strong>Business Agent:</strong> Where available, configure approved business information to help answer common customer questions and guide the next step.</p>
+              </div>
             </div>
-            <div className="industry-example"><span>INDUSTRY EXAMPLE</span><p>{guide.scenario}</p></div>
+            <div className="industry-implementation">
+              <p className="industry-kicker">WHAT GETS IMPLEMENTED</p>
+              <div className="industry-implementation-grid">
+                <div><b>01 / Ads campaign</b><p>${detail.adAngle}</p></div>
+                <div><b>02 / Business profile</b><p>${detail.hubRole}</p></div>
+                <div><b>03 / Customer journey</b><p>${guide.scenario}</p></div>
+                <div><b>04 / Measurement</b><p>Track ${detail.outcome} with suitable landing pages, UTM links and available analytics. Results depend on eligibility, campaign approval, budget and market response.</p></div>
+              </div>
+            </div>
           </section>
 
           <section className="industry-expand-section">
