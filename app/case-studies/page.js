@@ -38,7 +38,7 @@ export default function CaseStudies() {
   <section className={s.section}>
    <p className={s.eyebrow}><span className={s.eyebrowDot}/> What the work covers</p>
    <h2 className={s.sectionTitle}>Practical support, <em>clearly scoped.</em></h2>
-   <p className={s.sectionLead}>Each project starts by checking the client's business, platform access, objective and requested deliverables. The work is then scoped to what can be verified and completed within the available account permissions.</p>
+   <p className={s.sectionLead}>Each project starts by checking the client&apos;s business, platform access, objective and requested deliverables. The work is then scoped to what can be verified and completed within the available account permissions.</p>
    <div className={s.challengeGrid}>{capabilities.map(([n,title,body])=><article className={s.challengeCard} key={n}><span className={s.challengeNum}>{n}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div>
   </section>
 
