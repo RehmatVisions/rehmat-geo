@@ -1,16 +1,24 @@
 import Link from "next/link";
+import PageIntro from "@/components/PageIntro";
 
 export const metadata = {
-  title: "Blog | Rehmat Ads",
-  description: "Explore practical guides about ChatGPT Ads, Business Hub and Business Agent preparation.",
+  title: "Industry Guides & Insights | Rehmat Ads",
+  description: "Explore practical industry-specific guides for ChatGPT Ads, OpenAI advertising preparation and ChatGPT Business Hub.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function Blog() {
-  return (
-    <section className="min-h-[60vh] flex flex-col items-center justify-center px-6 text-center">
-      <h1 className="text-3xl font-bold">Explore our insights</h1>
-      <p className="mt-4 max-w-xl">Our latest articles and practical guides are available in the Insights section.</p>
-      <Link className="mt-6 underline" href="/insights">Visit Insights</Link>
+  return <>
+    <PageIntro eyebrow="Rehmat Ads journal" title="Useful answers for businesses exploring AI-powered discovery." description="Read practical guides about ChatGPT Ads, Business Hub preparation, campaign planning and the questions that matter across different industries." />
+    <section className="wrap" style={{paddingTop: "28px", paddingBottom: "76px"}}>
+      <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:"18px"}}>
+        <Link href="/industries" style={{display:"block",padding:"30px",border:"1px solid #dce5dc",borderRadius:"14px",background:"#f0f4ef",color:"#17251d"}}>
+          <p style={{fontSize:"10px",letterSpacing:".16em",fontWeight:800,color:"#52765d"}}>INDUSTRY PLAYBOOKS</p><h2 style={{fontSize:"28px",lineHeight:1.15,margin:"12px 0"}}>Find the guide for your business.</h2><p style={{fontSize:"14px",lineHeight:1.7,color:"#657168"}}>Explore dedicated guides for footwear, fashion, home, travel, local services, education, software and more.</p><strong style={{fontSize:"12px"}}>Explore all industries ↗</strong>
+        </Link>
+        <Link href="/insights" style={{display:"block",padding:"30px",border:"1px solid #dce5dc",borderRadius:"14px",background:"#fff",color:"#17251d"}}>
+          <p style={{fontSize:"10px",letterSpacing:".16em",fontWeight:800,color:"#52765d"}}>PLATFORM INSIGHTS</p><h2 style={{fontSize:"28px",lineHeight:1.15,margin:"12px 0"}}>Understand the platform before you launch.</h2><p style={{fontSize:"14px",lineHeight:1.7,color:"#657168"}}>Read practical explainers about campaign preparation, Business Hub, eligibility, measurement and Business Agents.</p><strong style={{fontSize:"12px"}}>Read platform insights ↗</strong>
+        </Link>
+      </div>
     </section>
-  );
+  </>;
 }
