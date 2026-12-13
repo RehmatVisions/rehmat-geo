@@ -11,10 +11,11 @@ export default function RehmatAdsChatbot() {
  const [draft,setDraft]=useState("");
  const [typing,setTyping]=useState(false);
  const [lastIntent,setLastIntent]=useState(null);
- const endRef=useRef(null),inputRef=useRef(null),timerRef=useRef(null);
+ const endRef=useRef(null),inputRef=useRef(null),timerRef=useRef(null),launcherRef=useRef(null);
 
  useEffect(()=>{if(open){endRef.current?.scrollIntoView({behavior:"smooth",block:"end"});inputRef.current?.focus();}},[open,messages,typing]);
  useEffect(()=>()=>{if(timerRef.current)window.clearTimeout(timerRef.current);},[]);
+ useEffect(()=>{if(!open)return;const handleKey=e=>{if(e.key==="Escape"){setOpen(false);launcherRef.current?.focus();}};window.addEventListener("keydown",handleKey);return()=>window.removeEventListener("keydown",handleKey);},[open]);
 
  function sendMessage(value=draft){
   const text=value.trim();
@@ -33,13 +34,13 @@ export default function RehmatAdsChatbot() {
  }
 
  return <>
-  <button className="ra-chat-launcher" type="button" aria-label={open?"Close Rehmat Ads assistant":"Open Rehmat Ads assistant"} aria-expanded={open} onClick={()=>setOpen(value=>!value)}>
+  <button ref={launcherRef} className="ra-chat-launcher" type="button" aria-label={open?"Close Rehmat Ads assistant":"Open Rehmat Ads assistant"} aria-expanded={open} onClick={()=>setOpen(value=>!value)}>
    <span className="ra-launcher-icon" aria-hidden="true">{open?"×":"✦"}</span><span className="ra-launcher-label">{open?"Close assistant":"Ask Rehmat Ads"}</span>
   </button>
   <section className={"ra-chat-panel"+(open?" is-open":"")} aria-label="Rehmat Ads Assistant" aria-hidden={!open}>
    <header className="ra-chat-header">
     <div className="ra-chat-avatar" aria-hidden="true">RA</div>
-    <div className="ra-chat-heading"><strong>Rehmat Ads Assistant</strong><span><i/> Online · Knowledge-base assistant</span></div>
+    <div className="ra-chat-heading"><strong>Rehmat Ads Assistant</strong><span><i/> Knowledge-base assistant</span></div>
     <button type="button" className="ra-chat-clear" onClick={clearConversation} aria-label="Clear conversation" title="Clear conversation">↻</button>
     <button type="button" className="ra-chat-close" onClick={()=>setOpen(false)} aria-label="Close chat">×</button>
    </header>
