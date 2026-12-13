@@ -119,17 +119,17 @@ export default function IndustryGuidePage({ params }) {
         <article className="industry-article-body">
           <section className="industry-value-section">
             <p className="industry-kicker">THE AI-ERA BUSINESS SHIFT</p>
-            <h2>What changes for your ${guide.name.toLowerCase()} business?</h2>
+            <h2>What changes for your {guide.name.toLowerCase()} business?</h2>
             <div className="industry-before-after">
               <div className="industry-value-card industry-before">
                 <span>BEFORE</span>
                 <h3>Customers have to find and figure you out.</h3>
-                <p>Your business depends on its existing discovery channels. Potential customers still need to search across pages to compare ${detail.decisions.toLowerCase()} and work out whether your business is the right fit.</p>
+                <p>Your business depends on its existing discovery channels. Potential customers still need to search across pages to compare {detail.decisions.toLowerCase()} and work out whether your business is the right fit.</p>
               </div>
               <div className="industry-value-card industry-after">
                 <span>AFTER — WITH CHATGPT ADS + BUSINESS HUB</span>
                 <h3>Your business is prepared for AI-led discovery.</h3>
-                <p><strong>ChatGPT Ads:</strong> Build eligible campaigns around ${detail.intent.split(", ").slice(0,3).join(", ")} and send interested people to the most relevant page.</p>
+                <p><strong>ChatGPT Ads:</strong> Build eligible campaigns around {detail.intent.split(", ").slice(0,3).join(", ")} and send interested people to the most relevant page.</p>
                 <p><strong>Business Hub:</strong> Set up your official business profile with accurate identity, website, category, location and contact details.</p>
                 <p><strong>Business Agent:</strong> Where available, configure approved business information to help answer common customer questions and guide the next step.</p>
               </div>
@@ -137,10 +137,10 @@ export default function IndustryGuidePage({ params }) {
             <div className="industry-implementation">
               <p className="industry-kicker">WHAT GETS IMPLEMENTED</p>
               <div className="industry-implementation-grid">
-                <div><b>01 / Ads campaign</b><p>${detail.adAngle}</p></div>
-                <div><b>02 / Business profile</b><p>${detail.hubRole}</p></div>
-                <div><b>03 / Customer journey</b><p>${guide.scenario}</p></div>
-                <div><b>04 / Measurement</b><p>Track ${detail.outcome} with suitable landing pages, UTM links and available analytics. Results depend on eligibility, campaign approval, budget and market response.</p></div>
+                <div><b>01 / Ads campaign</b><p>{detail.adAngle}</p></div>
+                <div><b>02 / Business profile</b><p>{detail.hubRole}</p></div>
+                <div><b>03 / Customer journey</b><p>{guide.scenario}</p></div>
+                <div><b>04 / Measurement</b><p>Track {detail.outcome} with suitable landing pages, UTM links and available analytics. Results depend on eligibility, campaign approval, budget and market response.</p></div>
               </div>
             </div>
           </section>
