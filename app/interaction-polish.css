@@ -669,3 +669,136 @@
 .ra-fallback-suggestions{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
 .ra-fallback-suggestions button{border:1px solid #e7ded2;border-radius:999px;padding:6px 8px;background:#fff;color:#5c5349;font:500 9px 'DM Sans',sans-serif;cursor:pointer}
 .ra-fallback-suggestions button:hover{border-color:var(--orange);color:var(--orange)}
+
+
+/* ============================================================
+   PREMIUM MOTION PASS — refined interactions across all routes
+   ============================================================ */
+:root {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+main section {
+  scroll-margin-top: 104px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  main a.button,
+  main button,
+  .site-header a.button {
+    transition:
+      transform 260ms cubic-bezier(.2,.75,.25,1),
+      box-shadow 260ms ease,
+      background-color 260ms ease,
+      border-color 260ms ease,
+      color 260ms ease;
+  }
+
+  main a.button:active,
+  main button:active,
+  .site-header a.button:active {
+    transform: translateY(0) scale(.985);
+  }
+
+  .new-about-photo,
+  .new-portfolio-art,
+  .new-portfolio-feature img,
+  .new-portfolio-secondary img,
+  .page-intro-visual,
+  .new-hub-art,
+  .new-feature-panel {
+    overflow: hidden;
+  }
+
+  .new-about-photo img,
+  .new-portfolio-art img,
+  .new-portfolio-feature img,
+  .new-portfolio-secondary img,
+  .page-intro-visual img {
+    transition: transform 850ms cubic-bezier(.2,.75,.25,1);
+  }
+
+  .new-about-photo:hover img,
+  .new-portfolio-art:hover img,
+  .new-portfolio-feature:hover img,
+  .new-portfolio-secondary:hover img,
+  .page-intro-visual:hover img {
+    transform: scale(1.035);
+  }
+
+  .new-offer-row,
+  .new-about-values article,
+  .new-ad-package-grid article,
+  .new-deliverable-grid article,
+  .new-portfolio-secondary,
+  .resource-card,
+  .article-card,
+  .service-card,
+  .step-row,
+  .contact-panel {
+    transition:
+      transform 420ms cubic-bezier(.2,.75,.25,1),
+      box-shadow 420ms ease,
+      border-color 300ms ease;
+  }
+
+  .new-offer-row:hover,
+  .new-about-values article:hover,
+  .new-ad-package-grid article:hover,
+  .new-deliverable-grid article:hover,
+  .new-portfolio-secondary:hover,
+  .resource-card:hover,
+  .article-card:hover,
+  .service-card:hover {
+    transform: translateY(-4px);
+  }
+
+  .new-hero-rebuilt .hero-photo-backdrop {
+    animation: rehmat-backdrop-arrive 1100ms cubic-bezier(.16,1,.3,1) both;
+  }
+
+  .new-hero-rebuilt .hero-photo-label {
+    animation: rehmat-label-arrive 780ms 260ms cubic-bezier(.16,1,.3,1) both;
+  }
+}
+
+@keyframes rehmat-backdrop-arrive {
+  from { opacity: 0; transform: translate3d(0,18px,0) rotate(1deg) scale(.97); }
+  to { opacity: 1; transform: translate3d(0,0,0) rotate(3deg) scale(1); }
+}
+
+@keyframes rehmat-label-arrive {
+  from { opacity: 0; transform: translate3d(-10px,12px,0); }
+  to { opacity: 1; transform: translate3d(0,0,0); }
+}
+
+@media (max-width: 640px) {
+  :root { scroll-padding-top: 82px; }
+  main section { scroll-margin-top: 78px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  .new-hero-rebuilt .hero-photo-backdrop,
+  .new-hero-rebuilt .hero-photo-label {
+    animation: none !important;
+  }
+  .new-about-photo img,
+  .new-portfolio-art img,
+  .new-portfolio-feature img,
+  .new-portfolio-secondary img,
+  .page-intro-visual img,
+  .new-offer-row,
+  .new-about-values article,
+  .new-ad-package-grid article,
+  .new-deliverable-grid article,
+  .new-portfolio-secondary,
+  .resource-card,
+  .article-card,
+  .service-card,
+  .step-row,
+  .contact-panel {
+    transition: none !important;
+  }
+}
