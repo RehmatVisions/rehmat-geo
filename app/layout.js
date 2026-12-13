@@ -21,7 +21,7 @@ const structuredData = {
         {"@type":"Offer","name":"ChatGPT Ads and OpenAI Ads campaign setup","url":"https://www.fiverr.com/s/lr33KBb","itemOffered":{"@type":"Service","name":"ChatGPT Ads campaign strategy and setup"}},
         {"@type":"Offer","name":"ChatGPT Business Hub profile setup","url":"https://www.fiverr.com/s/lr33KWb","itemOffered":{"@type":"Service","name":"ChatGPT Business Hub listing and profile setup guidance"}}
       ],
-      knowsAbout: ["ChatGPT Ads", "AI advertising strategy", "Business Hub setup", "Campaign planning", "Audience research", "ChatGPT Ads", "OpenAI advertising", "Business Agent configuration"],
+      knowsAbout: ["ChatGPT Ads", "AI advertising strategy", "Business Hub setup", "Campaign planning", "Audience research", "OpenAI advertising", "Business Agent configuration"],
       address: {"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"}
     },
     {
