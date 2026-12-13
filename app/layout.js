@@ -41,8 +41,8 @@ export const metadata = {
   description:"Rehmat Ali is an independent ChatGPT Ads specialist and ChatGPT Business Hub setup provider. Campaign strategy, audience research, ad copy planning, business profile preparation and Business Agent configuration support. Contact Rehmat through Fiverr.",
   keywords:["ChatGPT Ads specialist","OpenAI Ads campaign setup","ChatGPT Business Hub setup","business claiming assistance","AI advertising strategy","Business Agent setup"],
   other: {"google-site-verification":"O8ep_k2HdbdWHR0ORg5Wq5IwwjT8SRD47aEED3CERao"},
-  openGraph:{type:"website",siteName:"Rehmat Ads",title:"Rehmat GEO | ChatGPT Ads & Business Hub Setup",description:"ChatGPT Ads campaign planning, Business Hub setup and Business Agent configuration support for businesses.",url:SITE_URL,images:[{url:"/assets/rehmat-hero.webp",width:600,height:800,alt:"Rehmat Ali — independent ChatGPT Ads and Business Hub setup specialist"}]},
-  twitter:{card:"summary_large_image",title:"Rehmat GEO | ChatGPT Ads & Business Hub Setup",description:"ChatGPT Ads campaign planning, Business Hub setup and Business Agent configuration support.",images:["/assets/rehmat-hero.webp"]},
+  openGraph:{type:"website",siteName:"Rehmat Ads",title:"Rehmat Ads | ChatGPT Ads & Business Hub Setup",description:"ChatGPT Ads campaign planning, Business Hub setup and Business Agent configuration support for businesses.",url:SITE_URL,images:[{url:"/assets/rehmat-hero.webp",width:600,height:800,alt:"Rehmat Ali — independent ChatGPT Ads and Business Hub setup specialist"}]},
+  twitter:{card:"summary_large_image",title:"Rehmat Ads | ChatGPT Ads & Business Hub Setup",description:"ChatGPT Ads campaign planning, Business Hub setup and Business Agent configuration support.",images:["/assets/rehmat-hero.webp"]},
   icons:{icon:[{url:"/favicon.ico",sizes:"32x32",type:"image/x-icon"},{url:"/assets/icon-192.webp",sizes:"192x192",type:"image/webp"}],apple:[{url:"/apple-icon.webp",sizes:"180x180",type:"image/webp"}]}
 };
 
