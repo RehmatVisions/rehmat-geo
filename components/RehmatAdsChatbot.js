@@ -48,7 +48,7 @@ export default function RehmatAdsChatbot() {
    <div className="ra-chat-messages" role="log" aria-live="polite" aria-relevant="additions text">
     {messages.map(message=><div key={message.id} className={"ra-message-row "+message.role}>
      {message.role==="assistant"&&<span className="ra-message-avatar" aria-hidden="true">RA</span>}
-     <div className="ra-message-bubble"><p>{message.text}</p>{message.link&&<a href={message.link} target="_blank" rel="noopener noreferrer">Message Rehmat on Fiverr ↗</a>}</div>
+     <div className="ra-message-bubble"><p>{message.text}</p>{message.link&&<a href={message.link} target="_blank" rel="noopener noreferrer">Message Rehmat on Fiverr ↗</a>}{message.suggestions&&<div className="ra-fallback-suggestions">{message.suggestions.map(question=><button type="button" key={question} onClick={()=>sendMessage(question)}>{question}</button>)}</div>}</div>
     </div>)}
     {typing&&<div className="ra-message-row assistant"><span className="ra-message-avatar" aria-hidden="true">RA</span><div className="ra-typing" aria-label="Assistant is typing"><i/><i/><i/></div></div>}
     <div ref={endRef}/>
