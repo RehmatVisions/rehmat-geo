@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+
 const SITE_URL = "https://ads.vezelai.online";
 
 export default function robots() {
