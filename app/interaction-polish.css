@@ -665,3 +665,7 @@
 .ra-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:600px){.ra-chat-launcher{right:14px;bottom:14px;padding:9px 13px 9px 9px}.ra-launcher-icon{width:30px;height:30px}.ra-chat-panel{right:8px;bottom:72px;width:calc(100vw - 16px);height:min(650px,calc(100dvh - 90px));border-radius:18px}.ra-chat-header{padding:14px}.ra-chat-messages{padding:13px 10px 6px}.ra-message-bubble p{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.ra-chat-launcher,.ra-chat-panel{transition:none}.ra-typing i{animation:none}}
+
+.ra-fallback-suggestions{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.ra-fallback-suggestions button{border:1px solid #e7ded2;border-radius:999px;padding:6px 8px;background:#fff;color:#5c5349;font:500 9px 'DM Sans',sans-serif;cursor:pointer}
+.ra-fallback-suggestions button:hover{border-color:var(--orange);color:var(--orange)}
