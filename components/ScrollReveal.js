@@ -168,9 +168,29 @@ export default function ScrollReveal() {
       });
     });
 
-    // Safety net: animate any top-level content section not covered by a specific rule.
-    main.querySelectorAll(':scope > section, :scope > div > section').forEach((el) => {
-      if (seen.has(el) || el.closest('.hero-responsive')) return;
+    // Site-wide safety net: cover every section on every route, including
+    // inner-page layouts that do not use one of the named component classes.
+    main.querySelectorAll('section').forEach((section) => {
+      const directChildren = Array.from(section.children);
+      const wrapper = directChildren.length === 1 &&
+        directChildren[0].matches('.wrap, .container, .inner, .content-inner')
+        ? directChildren[0]
+        : section;
+      Array.from(wrapper.children).forEach((el, localIdx) => {
+        if (seen.has(el) || el.closest('.hero-responsive')) return;
+        // Avoid revealing structural/script-only nodes.
+        if (el.matches('script, style, noscript')) return;
+        seen.add(el);
+        el.dataset.aos = 'fade-up';
+        el.dataset.scrollReveal = 'pending';
+        el.style.setProperty('--scroll-reveal-delay', `${Math.min(localIdx, 5) * 70}ms`);
+        targets.push(el);
+      });
+    });
+
+    // Also cover page-level content blocks outside semantic section wrappers.
+    main.querySelectorAll(':scope > article, :scope > .content-section, :scope > .prose').forEach((el) => {
+      if (seen.has(el)) return;
       seen.add(el);
       el.dataset.aos = 'fade-up';
       el.dataset.scrollReveal = 'pending';
