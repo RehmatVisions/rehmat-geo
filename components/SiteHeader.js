@@ -41,7 +41,7 @@ export default function SiteHeader(){
   const active=href=>pathname===href||pathname.startsWith(href+'/');
   return <header ref={headerRef} className={`site-header new-site-header${isScrolled?' site-header-scrolled':''}`}>
     <div className="site-header-inner">
-      <Link href="/" className="new-wordmark" aria-label="Rehmat GEO home"><span>REHMAT</span><b>GEO.</b><small>ADS · BUSINESS · DISCOVERY</small></Link>
+      <Link href="/" className="new-wordmark" aria-label="Rehmat Ads home"><span>REHMAT</span><b>ADS.</b><small>ADS · BUSINESS · DISCOVERY</small></Link>
       <nav className="desktop-nav" aria-label="Primary navigation">{links.map(([name,href])=><Link key={href} href={href} aria-current={active(href)?'page':undefined}>{name}</Link>)}</nav>
       <a className="button button-orange header-cta" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">ChatGPT Ads on Fiverr ↗</a>
       <div className="mobile-nav" ref={mobileMenuRef}>
