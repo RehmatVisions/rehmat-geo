@@ -9,7 +9,8 @@ const links=[
   ['Business Hub','/business-hub'],
   ['Services','/services'],
   ['Portfolio','/portfolio'],
-  ['Industries','/industries'],\n  ['Insights','/insights'],
+  ['Industries','/industries'],
+  ['Insights','/insights'],
   ['About','/about']
 ];
 
