@@ -78,7 +78,7 @@ export default function IndustryGuidePage({ params }) {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: guide.keyword,
-    description: guide.intro,
+    description: detail.opening || guide.intro,
     author: { "@type": "Person", name: "Rehmat Ali", url: SITE + "/about" },
     publisher: { "@type": "Organization", name: "Rehmat Ads", url: SITE },
     mainEntityOfPage: pageUrl,
@@ -108,7 +108,7 @@ export default function IndustryGuidePage({ params }) {
           </nav>
           <p className="industry-kicker">{guide.category.toUpperCase()} / INDUSTRY PLAYBOOK</p>
           <h1>{guide.keyword}</h1>
-          <p className="industry-article-lead">{guide.intro}</p>
+          <p className="industry-article-lead">{detail.opening || guide.intro}</p>
           <div className="industry-article-meta">
             <span>BY REHMAT ALI</span><span>CHATGPT ADS & BUSINESS HUB</span><span>INDUSTRY-SPECIFIC GUIDANCE</span>
           </div>
