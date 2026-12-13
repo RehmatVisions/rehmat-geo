@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { industryGuides, getIndustryGuide } from "@/lib/industry-guides";
-import "./industries.css";
+import "../industries.css";
 
 const SITE = "https://ads.vezelai.online";
 export function generateStaticParams() { return industryGuides.map((guide) => ({ slug: guide.slug })); }
