@@ -23,3 +23,22 @@
 .industry-faq-section h2{margin-bottom:18px!important}
 .industry-faq-section details p{margin:12px 0 0!important}
 @media(max-width:700px){.industry-quick-grid{grid-template-columns:1fr;gap:9px}.industry-quick-grid>div{padding:15px}.industry-quick-view{margin-bottom:32px!important}.industry-expand-section{margin-bottom:36px!important}}
+
+/* AI-era industry value: concise before/after business outcomes, using the existing site palette. */
+.industry-value-section{margin-bottom:48px!important}
+.industry-value-section>h2{max-width:680px;margin-bottom:22px!important}
+.industry-before-after{display:grid;grid-template-columns:1fr 1.15fr;gap:12px}
+.industry-value-card{border-radius:10px;padding:24px;border:1px solid #e8e1d8;background:#fff}
+.industry-value-card>span,.industry-implementation-grid b{display:block;font-size:9px;letter-spacing:.13em;font-weight:850;color:#f36b35;margin-bottom:13px}
+.industry-value-card h3{font-size:21px;line-height:1.2;letter-spacing:-.035em;margin:0 0 12px}
+.industry-value-card p{font-size:12px!important;line-height:1.75!important;margin:0 0 10px!important}
+.industry-value-card p:last-child{margin-bottom:0!important}
+.industry-after{background:#efebe3;border-color:#e4d9ca}
+.industry-after h3{max-width:440px}
+.industry-implementation{margin-top:26px;padding:22px 24px;background:#fff;border:1px solid #e8e1d8;border-radius:10px}
+.industry-implementation>.industry-kicker{margin-bottom:16px!important}
+.industry-implementation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+.industry-implementation-grid>div{min-width:0}
+.industry-implementation-grid b{margin-bottom:7px}
+.industry-implementation-grid p{font-size:12px!important;line-height:1.7!important;margin:0!important}
+@media(max-width:700px){.industry-before-after{grid-template-columns:1fr}.industry-value-card{padding:20px}.industry-implementation{padding:19px}.industry-implementation-grid{grid-template-columns:1fr;gap:15px}}
