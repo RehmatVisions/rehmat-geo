@@ -17,7 +17,7 @@ export function generateMetadata({ params }) {
   if (!guide) return {};
   const detail = industryContent[guide.slug];
   const title = guide.keyword + " | Rehmat Ads";
-  const description = (guide.intro + " Explore practical ChatGPT Ads planning and Business Hub preparation for " + guide.name + ".").slice(0, 158);
+  const description = ((detail?.opening || guide.intro) + " Explore practical ChatGPT Ads planning and Business Hub preparation for " + guide.name + ".").slice(0, 158);
   const businessTerm = "ChatGPT Business Hub for " + guide.name.toLowerCase();
   return {
     title,
