@@ -21,7 +21,6 @@ const structuredData = {
       ],
       knowsAbout: ["ChatGPT Ads", "OpenAI Ads", "ChatGPT Business Hub", "Business Agents", "Advertising campaign strategy", "Business profile setup"],
       address: {"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},
-      sameAs: ["https://www.fiverr.com/s/lr33KBb","https://www.fiverr.com/s/Dm5WZma","https://www.fiverr.com/s/lr33KWb"]
     },
     {
       "@type": "WebSite",
