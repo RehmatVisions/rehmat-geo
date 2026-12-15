@@ -426,6 +426,7 @@ body{background:#f4f0e8;color:#201e1a}
   width:100%;
   min-width:0;
   overflow:hidden;
+  aspect-ratio:1632 / 1080;
   border-radius:3px;
   background:#e7d2bf;
   cursor:pointer;
@@ -434,8 +435,9 @@ body{background:#f4f0e8;color:#201e1a}
 .hero-demo-video{
   display:block;
   width:100%;
-  height:auto;
+  height:100%;
   max-height:none;
+  aspect-ratio:1632 / 1080;
   object-fit:contain;
   background:#e7d2bf;
 }
