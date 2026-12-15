@@ -55,6 +55,7 @@ export default function HomePage() {
               <h3>Rehmat Ali</h3>
               <p className="founder-role">ChatGPT Ads & Business Hub Specialist</p>
               <p className="founder-bio">Campaign strategy, audience and intent research, ad messaging, Business Hub profile preparation and practical AI business workflows.</p>
+              <a className="button button-orange founder-fiverr-link" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">View Rehmat’s Fiverr gig ↗</a>
               <div className="founder-card-foot"><span>STRATEGY · SETUP · REVIEW</span><span>01</span></div>
             </div>
           </article>
@@ -67,6 +68,7 @@ export default function HomePage() {
               <h3>Quinn</h3>
               <p className="founder-role">ChatGPT Ads & Business Hub Specialist</p>
               <p className="founder-bio">ChatGPT Ads planning and setup, Business Hub claiming guidance, Business Agent preparation and AI search visibility.</p>
+              <a className="button button-dark founder-fiverr-link" href="https://www.fiverr.com/s/Dm5WZma" target="_blank" rel="noopener noreferrer">View Quinn’s Fiverr gig ↗</a>
               <div className="founder-card-foot"><span>STRATEGY · SETUP · REVIEW</span><span>02</span></div>
             </div>
           </article>
