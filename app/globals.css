@@ -251,44 +251,77 @@ body{background:#f4f0e8;color:#201e1a}
 @media(max-width:640px){.hero-agent-visual{width:100%;height:355px;min-height:355px;margin-top:0}.agent-orbit-one{width:300px;height:300px;right:4%;top:7%}.agent-orbit-two{width:330px;height:220px;right:0;top:20%}.agent-hub-card{width:76%;left:0;top:9%;padding:15px 15px 13px}.agent-brand-mark{width:30px;height:30px;margin:14px 0 8px;font-size:17px}.agent-hub-card h3{font-size:18px}.agent-hub-card>p{font-size:8px;margin-bottom:11px}.agent-profile-row{font-size:7px;padding:7px 0}.agent-chat-card{width:73%;right:0;bottom:5%;padding:12px;border-width:4px}.agent-chat-head{padding-bottom:9px}.agent-message{font-size:8px;padding:8px 9px;margin-top:9px}.agent-chat-input{margin-top:10px;font-size:7px;padding:6px 8px}.agent-float-label{padding:9px 10px}.agent-float-label b{font-size:8px}.agent-label-top{right:-1%;top:0}.agent-label-bottom{left:0;bottom:0}}
 
 
-/* VezelAI two-founder agency introduction */
-.vezelai-team-section{background:#f0e8de;padding:100px 0 92px;border-top:1px solid #e4d8ca;border-bottom:1px solid #e4d8ca}
-.team-intro-heading{max-width:760px;margin:0 auto 42px;text-align:center}
-.team-intro-heading .eyebrow{color:#a06b4d;margin-bottom:17px}
-.team-intro-heading h2{font:600 clamp(40px,5vw,64px)/1.04 Manrope;letter-spacing:-3px;margin:0 0 18px;color:#25221e}
+/* VezelAI founder section — editorial profile layout */
+.vezelai-team-section{position:relative;overflow:hidden;background:#eee5da;padding:104px 0 92px;border-top:1px solid #e3d7c9;border-bottom:1px solid #e3d7c9}
+.vezelai-team-section:before{content:"";position:absolute;width:520px;height:520px;border:1px solid #ddcbbb;border-radius:50%;right:-250px;top:80px;pointer-events:none}
+.vezelai-team-section>.wrap{position:relative;z-index:1}
+.team-section-topline{display:flex;justify-content:space-between;padding-bottom:17px;border-bottom:1px solid #d8c9b9;color:#897563;font-size:9px;font-weight:800;letter-spacing:1.7px}
+.team-intro-heading{max-width:790px;margin:58px 0 42px;text-align:left}
+.team-intro-heading .eyebrow{color:#a36e50;margin-bottom:18px;font-size:9px;letter-spacing:1.8px}
+.team-intro-heading h2{font:600 clamp(46px,5.5vw,72px)/.99 Manrope;letter-spacing:-3.8px;margin:0 0 21px;color:#25221e}
 .team-intro-heading h2 em{font-style:normal;color:#b96e47}
-.team-intro-heading>p:last-child{max-width:650px;margin:0 auto;color:#71685e;font-size:14px;line-height:1.9}
-.founder-pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:930px;margin:0 auto}
-.founder-card{position:relative;min-height:320px;padding:34px;background:#fffdf9;border:1px solid #e3d8cc}
-.founder-card-dark{background:#29251f;color:#fff;border-color:#29251f}
-.founder-number{font-size:9px;letter-spacing:1.6px;font-weight:800;color:#ad7656}
-.founder-monogram{width:54px;height:54px;display:grid;place-items:center;margin:28px 0 17px;border-radius:50%;background:#eee0d2;color:#5a4030;font:700 18px Manrope}
-.founder-card-dark .founder-monogram{background:#b87550;color:#fff}
-.founder-card h3{font:700 29px Manrope;letter-spacing:-1px;margin:0 0 7px}
-.founder-role{font-size:10px!important;line-height:1.6!important;color:#b27654!important;font-weight:800;letter-spacing:.2px}
-.founder-card>p:last-child{font-size:12px;line-height:1.85;color:#756d64;margin:14px 0 0;max-width:430px}
-.founder-card-dark>p:last-child{color:#d0c5b9}
-.team-shared-note{max-width:930px;margin:16px auto 0;padding:24px 28px;background:#e6d7c8;border-left:3px solid #b96e47}
-.team-shared-note b{font:700 16px Manrope}
-.team-shared-note p{font-size:11px;line-height:1.8;color:#6f6256;margin:7px 0 0}
-.team-specialties{max-width:930px;margin:26px auto 0;display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
-.team-specialties span{padding:10px 13px;border:1px solid #d7c6b6;color:#68594d;font-size:8px;letter-spacing:1px;font-weight:800}
-.team-contact-row{max-width:930px;margin:32px auto 0;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.team-contact-row p{margin:0 auto 0 0;color:#6f665d;font-size:12px}
-.team-contact-row .button{font-size:11px;padding:13px 18px}
-.team-contact-row .text-link{font-size:11px;font-weight:800}
+.team-intro-heading>p:last-child{max-width:650px;margin:0;color:#6e655c;font-size:14px;line-height:1.9}
+.founder-pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1120px;margin:0 auto}
+.founder-card{overflow:hidden;display:grid;grid-template-columns: minmax(155px,.78fr) minmax(0,1.22fr);min-height:345px;background:#fffdf9;border:1px solid #e0d4c7;box-shadow:0 18px 48px #4933220c}
+.founder-card-quinn{background:#29251f;color:#fff;border-color:#29251f}
+.founder-photo{position:relative;min-height:345px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 36%,#f7e9da 0,#dfc4ad 47%,#b98b6d 100%)}
+.founder-photo:before,.founder-photo:after{content:"";position:absolute;border:1px solid #fff8;border-radius:50%;width:220px;height:220px}
+.founder-photo:after{width:285px;height:285px}
+.founder-photo-quinn{background:radial-gradient(circle at 50% 36%,#9b7962 0,#55473c 52%,#29251f 100%)}
+.founder-photo-quinn:before,.founder-photo-quinn:after{border-color:#ffffff35}
+.photo-corner-label,.photo-index{position:absolute;z-index:1;font-size:7px;font-weight:800;letter-spacing:1.4px;color:#72543e}
+.photo-corner-label{top:17px;left:16px}
+.photo-index{bottom:16px;left:16px;color:#fff}
+.founder-photo-quinn .photo-corner-label{color:#f0d4bd}
+.photo-initials{position:relative;z-index:1;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:#fff9f0b8;border:1px solid #fff;color:#614631;font:700 39px Manrope;box-shadow:0 15px 40px #3c281b20}
+.founder-photo-quinn .photo-initials{background:#ffffff20;border-color:#ffffff65;color:#fff}
+.founder-card-content{padding:32px 27px 22px;display:flex;flex-direction:column;align-items:flex-start}
+.founder-kicker{margin:0 0 24px;color:#a97857;font-size:8px;font-weight:800;letter-spacing:1.5px}
+.founder-card h3{font:700 clamp(25px,2.4vw,34px)/1.1 Manrope;letter-spacing:-1.3px;margin:0 0 10px;color:#27231f}
+.founder-card-quinn h3{color:#fff}
+.founder-role{font-size:10px!important;line-height:1.65!important;color:#a96f4e!important;font-weight:800;margin:0 0 13px!important}
+.founder-bio{font-size:11px;line-height:1.85;color:#756d64;margin:0}
+.founder-card-quinn .founder-bio{color:#d0c5b9}
+.founder-card-foot{width:100%;display:flex;justify-content:space-between;gap:8px;margin-top:auto;padding-top:20px;color:#a38c78;font-size:7px;font-weight:800;letter-spacing:1.2px}
+.founder-card-quinn .founder-card-foot{border-top:1px solid #ffffff25;color:#c69a7b}
+.founder-card:not(.founder-card-quinn) .founder-card-foot{border-top:1px solid #e9dfd5}
+.team-collaboration{max-width:1120px;margin:22px auto 0;padding:25px 29px;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:18px;background:#e3d2c1;border:1px solid #d8c4b1}
+.collab-mark{width:42px;height:42px;display:grid;place-items:center;background:#29251f;color:#e9c5a9;border-radius:50%;font-size:21px}
+.team-collaboration b{font:700 16px Manrope;color:#2c2722}
+.team-collaboration p{margin:5px 0 0;color:#6c5e51;font-size:10px;line-height:1.8}
+.team-collaboration>a{font-size:8px;font-weight:800;letter-spacing:1px;color:#8e583a;white-space:nowrap}
+.team-specialties{max-width:1120px;margin:25px auto 0;display:flex;gap:8px;flex-wrap:wrap}
+.team-specialties span{padding:10px 12px;border:1px solid #d5c3b1;color:#68594d;font-size:8px;letter-spacing:1px;font-weight:800;background:#f6f0e8}
+@media(max-width:900px){
+ .founder-pair-grid{grid-template-columns:1fr;max-width:720px}
+ .founder-card{grid-template-columns:minmax(190px,.7fr) minmax(0,1.3fr);min-height:310px}
+ .founder-photo{min-height:310px}
+ .team-collaboration{max-width:720px}
+}
 @media(max-width:640px){
  .vezelai-team-section{padding:68px 0 65px}
- .team-intro-heading{text-align:left;margin-bottom:27px}
- .team-intro-heading h2{font-size:40px;letter-spacing:-2px}
+ .team-section-topline{font-size:7px;letter-spacing:1px}
+ .team-intro-heading{margin:39px 0 28px}
+ .team-intro-heading h2{font-size:clamp(42px,11vw,54px);letter-spacing:-2.7px}
  .team-intro-heading>p:last-child{font-size:12px;line-height:1.8}
- .founder-pair-grid{grid-template-columns:1fr;gap:10px}
- .founder-card{min-height:0;padding:25px}
- .founder-monogram{margin:21px 0 13px}
- .founder-card h3{font-size:25px}
- .team-shared-note{padding:20px;margin-top:10px}
- .team-specialties{justify-content:flex-start;gap:7px}
- .team-specialties span{font-size:7px;padding:9px}
- .team-contact-row{align-items:flex-start;flex-direction:column;gap:12px;margin-top:25px}
- .team-contact-row p{margin:0}
+ .founder-pair-grid{grid-template-columns:1fr;gap:13px}
+ .founder-card{grid-template-columns: minmax(112px,.72fr) minmax(0,1.28fr);min-height:255px}
+ .founder-photo{min-height:255px}
+ .founder-photo:before{width:145px;height:145px}.founder-photo:after{width:190px;height:190px}
+ .photo-corner-label{top:11px;left:9px;font-size:6px;letter-spacing:.8px}
+ .photo-index{bottom:10px;left:9px;font-size:6px}
+ .photo-initials{width:76px;height:76px;font-size:27px}
+ .founder-card-content{padding:20px 15px 15px}
+ .founder-kicker{font-size:6px;letter-spacing:.9px;margin-bottom:18px}
+ .founder-card h3{font-size:23px;letter-spacing:-.8px}
+ .founder-role{font-size:8px!important;margin-bottom:9px!important}
+ .founder-bio{font-size:9px;line-height:1.65}
+ .founder-card-foot{font-size:6px;padding-top:12px;letter-spacing:.5px}
+ .team-collaboration{grid-template-columns:34px 1fr;gap:12px;padding:17px;margin-top:14px}
+ .collab-mark{width:34px;height:34px;font-size:17px}
+ .team-collaboration b{font-size:13px}
+ .team-collaboration p{font-size:9px}
+ .team-collaboration>a{grid-column:2;white-space:normal;font-size:7px}
+ .team-specialties{gap:6px;margin-top:18px}
+ .team-specialties span{font-size:6px;padding:8px}
 }
