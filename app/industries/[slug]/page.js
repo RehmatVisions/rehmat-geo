@@ -110,7 +110,7 @@ export default function IndustryGuidePage({ params }) {
           <h1>{guide.keyword}</h1>
           <p className="industry-article-lead">Turn ChatGPT discovery into a clearer path to your business. See what changes when {guide.name.toLowerCase()} combines eligible ChatGPT Ads campaigns with an accurate Business Hub profile and, where available, a Business Agent.</p>
           <div className="industry-article-meta">
-            <span>BY REHMAT ALI</span><span>CHATGPT ADS & BUSINESS HUB</span><span>INDUSTRY-SPECIFIC GUIDANCE</span>
+            <span>BY VEZELAI TEAM</span><span>CHATGPT ADS & BUSINESS HUB</span><span>INDUSTRY-SPECIFIC GUIDANCE</span>
           </div>
         </div>
       </header>
