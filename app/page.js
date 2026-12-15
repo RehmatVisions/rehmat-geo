@@ -42,7 +42,7 @@ export default function HomePage() {
         <div className="team-intro-heading">
           <p className="eyebrow">A FOUNDER-LED SPECIALIST AGENCY</p>
           <h2>Two founders.<br/><em>One shared mission.</em></h2>
-          <p>We’re Rehmat Ali and Quinn, co-founders of VezelAI. We work together on ChatGPT Ads, Business Hub and AI-powered business solutions—from the first strategy conversation to the final review.</p>
+          <p>We’re Rehmat Ali and Quinn, co-founders of VezelAI. We work together on ChatGPT Ads, Business Hub and ChatGPT Ads and Business Hub services—from the first strategy conversation to the final review.</p>
         </div>
         <div className="founder-pair-grid">
           <article className="founder-card">
@@ -62,7 +62,7 @@ export default function HomePage() {
               <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
               <h3>Quinn</h3>
               <p className="founder-role">ChatGPT Ads & Business Hub Specialist</p>
-              <p className="founder-bio">ChatGPT Ads planning and setup, Business Hub claiming guidance, Business Agent preparation and AI search visibility.</p>
+              <p className="founder-bio">ChatGPT Ads planning and setup, Business Hub claiming guidance, Business Agent preparation and customer-facing business knowledge.</p>
               <a className="button button-dark founder-fiverr-link" href="https://www.fiverr.com/s/Dm5WZma" target="_blank" rel="noopener noreferrer">View Quinn’s Fiverr gig ↗</a>
               <div className="founder-card-foot"><span>STRATEGY · SETUP · REVIEW</span><span>02</span></div>
             </div>
@@ -73,7 +73,7 @@ export default function HomePage() {
           <div><b>One team, working side by side.</b><p>Both founders collaborate on every project. You get shared expertise, direct communication and a consistent review process—not a hand-off between departments.</p></div>
           <a href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">LET’S TALK ABOUT YOUR PROJECT ↗</a>
         </div>
-        <div className="team-specialties"><span>CHATGPT ADS</span><span>OPENAI ADS</span><span>BUSINESS HUB</span><span>BUSINESS AGENTS</span><span>SEO · AEO · GEO</span><span>AI SEARCH VISIBILITY</span></div>
+        <div className="team-specialties"><span>CHATGPT ADS</span><span>OPENAI ADS</span><span>BUSINESS HUB</span><span>BUSINESS AGENTS</span><span>BUSINESS AGENTS</span><span>BUSINESS PROFILE SETUP</span></div>
       </div>
     </section>
 
@@ -133,7 +133,7 @@ export default function HomePage() {
 
     <section className="new-insights section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">Insights & practical guides</p><h2>Useful answers for<br/><em>what comes next.</em></h2></div><Link className="text-link" href="/insights">Explore all insights ↗</Link></div><div className="new-insight-grid">{insights.slice(0,3).map(([cat,title,desc],i)=><article key={title}><span>{cat} · 0{i+1}</span><h3>{title}</h3><p>{desc}</p><Link href="/insights">Read the guide ↗</Link></article>)}</div></div></section>
 
-    <section className="new-about-strip"><div className="wrap"><div><p className="eyebrow">THE VezelAI APPROACH</p><h2>Practical AI services, <em>built around your business.</em></h2></div><p>VezelAI brings together ChatGPT advertising, Business Hub support, Business Agent preparation, and AI search visibility. We also work across SEO, AEO and GEO to help businesses make their information clearer and easier to discover across search experiences. Every project starts with understanding your goals and the platform options available—then we agree on a realistic scope and work through it together. We focus on clear communication, careful setup and honest expectations, never guaranteed rankings or campaign results.</p><Link className="text-link" href="/about">More about VezelAI ↗</Link></div></section>
+    <section className="new-about-strip"><div className="wrap"><div><p className="eyebrow">THE VezelAI APPROACH</p><h2>Specialist platform support, <em>built around your business.</em></h2></div><p>VezelAI brings together two specialist services: ChatGPT Ads campaign support and ChatGPT Business Hub setup. We also help prepare Business Agents where the feature is available and included in the agreed scope. Founded by Rehmat Ali and Quinn, we work as one team with clear communication, careful preparation and honest expectations—not guaranteed approvals or campaign results.</p><Link className="text-link" href="/about">More about VezelAI ↗</Link></div></section>
 
     <section className="new-faq section-pad"><div className="wrap faq-layout"><div><p className="eyebrow">Before you get started</p><h2>Questions worth<br/>asking first.</h2></div><div className="faq-list">
       <details><summary><h2>Can you guarantee ChatGPT Ads approval or campaign results?</h2></summary><p>No. Platform access, ad review, delivery, performance and business verification are controlled by the relevant platform. I can help with preparation, strategy and setup within the access available, but cannot guarantee approval, reach, clicks, leads or sales.</p></details>
