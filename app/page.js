@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HoverVideo from "@/components/HoverVideo";
 export const metadata = { alternates: { canonical: "/" } };
 
 const services = [
@@ -30,12 +31,8 @@ export default function HomePage() {
         <div className="hero-specialty-row"><span>01&nbsp; CHATGPT ADS</span><span>02&nbsp; BUSINESS HUB</span><span>03&nbsp; BUSINESS AGENTS</span></div>
         <p className="hero-location-note">Working remotely with businesses worldwide · Based in Lahore, Pakistan</p>
       </div>
-      <div className="new-hero-visual hero-agent-visual" aria-label="VezelAI Business Hub and Business Agent demonstration video">
-        <video className="hero-demo-video" autoPlay muted loop playsInline controls preload="metadata" aria-label="VezelAI Business Hub and Business Agent walkthrough">
-          <source src="/assets/vezelai-hero.mp4" type="video/mp4" />
-          <source src="/assets/1797340813762.mp4" type="video/mp4" />
-          Your browser cannot play this video. <a href="/assets/1797340813762.mp4" target="_blank" rel="noopener noreferrer">Open the video directly</a>.
-        </video>
+      <div className="new-hero-visual hero-agent-visual" aria-label="VezelAI Business Hub and Business Agent demonstration">
+        <HoverVideo />
       </div>
     </section>
 
