@@ -223,3 +223,29 @@ body{background:#f4f0e8;color:#201e1a}
  .new-hero-rebuilt .new-float-card{padding:10px 11px}
  .new-hero-rebuilt .new-float-card b{font-size:9px}
 }
+
+
+/* VezelAI homepage hero: Business Hub + Business Agent visual, no founder portrait */
+.hero-agent-visual{min-height:540px;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;overflow:visible}
+.agent-orbit{position:absolute;border:1px solid #d9c4b1;border-radius:50%;z-index:-2}
+.agent-orbit-one{width:470px;height:470px;background:radial-gradient(circle at 55% 45%,#f0d9c4 0,#ead2bd 52%,#e5c9b0 100%);right:1%;top:5%}
+.agent-orbit-two{width:530px;height:330px;right:-5%;top:18%;transform:rotate(-24deg);border-style:dashed;opacity:.8}
+.agent-hub-card{position:absolute;left:1%;top:12%;width:min(78%,360px);padding:23px 24px 20px;background:#fffdf9;border:1px solid #e4d8ca;box-shadow:0 25px 65px #46301f20;transform:rotate(-5deg);z-index:1}
+.agent-card-top{font-size:8px;letter-spacing:1.5px;font-weight:800;color:#9a7258;display:flex;align-items:center;gap:8px}
+.agent-status-dot{width:7px;height:7px;background:#bc805b;border-radius:50%}.agent-card-menu{margin-left:auto;letter-spacing:2px;color:#9c9288}
+.agent-brand-mark{width:39px;height:39px;display:grid;place-items:center;margin:23px 0 12px;background:#29251f;color:#f5e9dc;font:800 23px Manrope;border-radius:12px}
+.agent-hub-card h3{font:700 23px Manrope;margin:0 0 5px;letter-spacing:-.8px}.agent-hub-card>p{font-size:10px;color:#83796e;margin:0 0 18px}
+.agent-profile-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #eee6dc;font-size:9px;color:#82796f}.agent-profile-row b{color:#4b443d;font-weight:700}
+.agent-chat-card{position:absolute;right:0;bottom:8%;width:min(78%,340px);padding:17px;background:#29251f;color:#fff;border:5px solid #fffaf4;box-shadow:0 25px 60px #3d2b1e30;border-radius:5px;z-index:2;transform:rotate(3deg)}
+.agent-chat-head{display:flex;align-items:center;gap:10px;padding-bottom:13px;border-bottom:1px solid #ffffff24}
+.agent-chat-icon{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#c17b53;color:white;font-size:19px}
+.agent-chat-head b,.agent-chat-head small{display:block}.agent-chat-head b{font:700 12px Manrope}.agent-chat-head small{font-size:8px;color:#c7b9aa;margin-top:3px}.agent-chat-head i{margin-left:auto;width:7px;height:7px;border-radius:50%;background:#9dc7a4}
+.agent-message{font-size:9px;line-height:1.6;padding:11px 12px;border-radius:10px;margin-top:13px;max-width:90%}
+.agent-customer{background:#51463c;margin-left:auto;color:#f8eee4}.agent-reply{background:#f4eee6;color:#342c25}
+.agent-chat-input{margin-top:15px;border:1px solid #65594e;border-radius:30px;padding:9px 11px;font-size:8px;color:#cfc3b6;display:flex;justify-content:space-between;align-items:center}.agent-chat-input span{background:#c17b53;color:#fff;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;font-size:12px}
+.agent-float-label{position:absolute;background:#fffdf9;border:1px solid #e4d8ca;padding:12px 15px;box-shadow:0 12px 28px #38271918;z-index:3}
+.agent-float-label small,.agent-float-label b{display:block}.agent-float-label small{font-size:7px;letter-spacing:1.4px;color:#a36c4d;font-weight:800;margin-bottom:5px}.agent-float-label b{font-size:10px;color:#29251f}
+.agent-label-top{right:-2%;top:7%}.agent-label-bottom{left:-3%;bottom:5%}
+.agent-asterisk{position:absolute;right:9%;top:28%;font-size:42px;color:#bf7951;opacity:.8;z-index:-1}
+@media(max-width:900px){.hero-agent-visual{min-height:450px}.agent-orbit-one{width:390px;height:390px}.agent-hub-card{width:76%;left:0}.agent-chat-card{width:75%;right:0}}
+@media(max-width:640px){.hero-agent-visual{width:100%;height:355px;min-height:355px;margin-top:0}.agent-orbit-one{width:300px;height:300px;right:4%;top:7%}.agent-orbit-two{width:330px;height:220px;right:0;top:20%}.agent-hub-card{width:76%;left:0;top:9%;padding:15px 15px 13px}.agent-brand-mark{width:30px;height:30px;margin:14px 0 8px;font-size:17px}.agent-hub-card h3{font-size:18px}.agent-hub-card>p{font-size:8px;margin-bottom:11px}.agent-profile-row{font-size:7px;padding:7px 0}.agent-chat-card{width:73%;right:0;bottom:5%;padding:12px;border-width:4px}.agent-chat-head{padding-bottom:9px}.agent-message{font-size:8px;padding:8px 9px;margin-top:9px}.agent-chat-input{margin-top:10px;font-size:7px;padding:6px 8px}.agent-float-label{padding:9px 10px}.agent-float-label b{font-size:8px}.agent-label-top{right:-1%;top:0}.agent-label-bottom{left:0;bottom:0}}
