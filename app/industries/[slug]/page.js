@@ -4,7 +4,7 @@ import { industryGuides, getIndustryGuide } from "@/lib/industry-guides";
 import { industryContent } from "@/lib/industry-content";
 import "../industries.css";
 
-const SITE = "https://ads.vezelai.online";
+const SITE = "https://vezelai.online";
 const ADS_POLICY = "https://openai.com/policies/ad-policies/";
 const BUSINESS_HUB_GUIDE = "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt";
 
@@ -16,7 +16,7 @@ export function generateMetadata({ params }) {
   const guide = getIndustryGuide(params.slug);
   if (!guide) return {};
   const detail = industryContent[guide.slug];
-  const title = guide.keyword + " | Rehmat Ads";
+  const title = guide.keyword + " | VezelAI";
   const description = ("See how ChatGPT Ads, Business Hub and an available Business Agent can help " + guide.name.toLowerCase() + " improve AI-era discovery, trust and customer enquiries.").slice(0, 158);
   const businessTerm = "ChatGPT Business Hub for " + guide.name.toLowerCase();
   return {
@@ -33,7 +33,7 @@ export function generateMetadata({ params }) {
       ...(detail ? detail.intent.split(", ").map((term) => term.trim()) : [])
     ],
     alternates: { canonical: SITE + "/industries/" + guide.slug },
-    openGraph: { title, description, url: SITE + "/industries/" + guide.slug, type: "article", siteName: "Rehmat Ads" },
+    openGraph: { title, description, url: SITE + "/industries/" + guide.slug, type: "article", siteName: "VezelAI" },
     twitter: { card: "summary", title, description }
   };
 }
@@ -79,8 +79,8 @@ export default function IndustryGuidePage({ params }) {
     "@type": "Article",
     headline: guide.keyword,
     description: "How " + guide.name + " can use eligible ChatGPT Ads, Business Hub profile setup and an available Business Agent to support AI-era discovery and customer enquiries.",
-    author: { "@type": "Person", name: "Rehmat Ali", url: SITE + "/about" },
-    publisher: { "@type": "Organization", name: "Rehmat Ads", url: SITE },
+    author: { "@type": "Organization", name: "VezelAI", url: SITE + "/about" },
+    publisher: { "@type": "Organization", name: "VezelAI", url: SITE },
     mainEntityOfPage: pageUrl,
     about: [guide.name, "ChatGPT Ads", "OpenAI advertising", "ChatGPT Business Hub"]
   };
