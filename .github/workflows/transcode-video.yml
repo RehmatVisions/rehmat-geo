@@ -14,22 +14,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Convert to web-compatible MP4
+      - name: Convert video and create poster
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
-            sudo apt-get install -y ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
           fi
-          ffmpeg -version
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,duration -show_entries format=duration,size -of json public/assets/1797340813762.mp4 | tee public/assets/vezelai-video-metadata.json
+          ffmpeg -y -ss 1 -i public/assets/1797340813762.mp4 -frames:v 1 -vf "scale='trunc(min(1280,iw)/2)*2':-2" -q:v 5 public/assets/vezelai-hero-poster.jpg
           ffmpeg -y -i public/assets/1797340813762.mp4 \
             -vf "scale='trunc(min(1280,iw)/2)*2':-2,format=yuv420p" \
             -c:v libx264 -preset fast -crf 27 -profile:v main -level 3.1 \
             -c:a aac -b:a 96k -movflags +faststart \
             -max_muxing_queue_size 1024 public/assets/vezelai-hero.mp4
-          ls -lh public/assets/1797340813762.mp4 public/assets/vezelai-hero.mp4
-      - name: Commit optimized video
+          ls -lh public/assets/1797340813762.mp4 public/assets/vezelai-hero.mp4 public/assets/vezelai-hero-poster.jpg
+      - name: Commit optimized assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/assets/vezelai-hero.mp4
-          git commit -m "Optimize hero video for web playback" || echo "No changes to commit"
+          git add public/assets/vezelai-hero.mp4 public/assets/vezelai-hero-poster.jpg public/assets/vezelai-video-metadata.json
+          git commit -m "Add optimized hero video and preview poster" || echo "No changes to commit"
           git push
