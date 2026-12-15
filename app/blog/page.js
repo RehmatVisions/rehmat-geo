@@ -2,14 +2,14 @@ import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 
 export const metadata = {
-  title: "Industry Guides & Insights | Rehmat Ads",
+  title: "Industry Guides & Insights | VezelAI",
   description: "Explore practical industry-specific guides for ChatGPT Ads, OpenAI advertising preparation and ChatGPT Business Hub.",
   alternates: { canonical: "/blog" },
 };
 
 export default function Blog() {
   return <>
-    <PageIntro eyebrow="Rehmat Ads journal" title="Useful answers for businesses exploring AI-powered discovery." description="Read practical guides about ChatGPT Ads, Business Hub preparation, campaign planning and the questions that matter across different industries." />
+    <PageIntro eyebrow="VezelAI journal" title="Useful answers for businesses exploring AI-powered discovery." description="Read practical guides about ChatGPT Ads, Business Hub preparation, campaign planning and the questions that matter across different industries." />
     <section className="wrap" style={{paddingTop: "28px", paddingBottom: "76px"}}>
       <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:"18px"}}>
         <Link href="/industries" style={{display:"block",padding:"30px",border:"1px solid #dce5dc",borderRadius:"14px",background:"#f0f4ef",color:"#17251d"}}>
