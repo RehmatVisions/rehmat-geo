@@ -5,7 +5,7 @@ import { findKnowledgeAnswer, suggestedQuestions, welcomeMessage } from "@/lib/r
 
 const initialMessages = [{ id:"welcome", role:"assistant", text:welcomeMessage }];
 
-export default function RehmatAdsChatbot() {
+export default function VezelAIAdsChatbot() {
  const [open,setOpen]=useState(false);
  const [messages,setMessages]=useState(initialMessages);
  const [draft,setDraft]=useState("");
@@ -34,23 +34,23 @@ export default function RehmatAdsChatbot() {
  }
 
  return <>
-  <button ref={launcherRef} className="ra-chat-launcher" type="button" aria-label={open?"Close Rehmat Ads assistant":"Open Rehmat Ads assistant"} aria-expanded={open} onClick={()=>setOpen(value=>!value)}>
-   <span className="ra-launcher-icon" aria-hidden="true">{open?"×":"✦"}</span><span className="ra-launcher-label">{open?"Close assistant":"Ask Rehmat Ads"}</span>
+  <button ref={launcherRef} className="ra-chat-launcher" type="button" aria-label={open?"Close VezelAI assistant":"Open VezelAI assistant"} aria-expanded={open} onClick={()=>setOpen(value=>!value)}>
+   <span className="ra-launcher-icon" aria-hidden="true">{open?"×":"✦"}</span><span className="ra-launcher-label">{open?"Close assistant":"Ask VezelAI"}</span>
   </button>
-  <section className={"ra-chat-panel"+(open?" is-open":"")} aria-label="Rehmat Ads Assistant" aria-hidden={!open}>
+  <section className={"ra-chat-panel"+(open?" is-open":"")} aria-label="VezelAI Assistant" aria-hidden={!open}>
    <header className="ra-chat-header">
-    <div className="ra-chat-avatar" aria-hidden="true">RA</div>
-    <div className="ra-chat-heading"><strong>Rehmat Ads Assistant</strong><span><i/> Knowledge-base assistant</span></div>
+    <div className="ra-chat-avatar" aria-hidden="true">VAI</div>
+    <div className="ra-chat-heading"><strong>VezelAI Assistant</strong><span><i/> Knowledge-base assistant</span></div>
     <button type="button" className="ra-chat-clear" onClick={clearConversation} aria-label="Clear conversation" title="Clear conversation">↻</button>
     <button type="button" className="ra-chat-close" onClick={()=>setOpen(false)} aria-label="Close chat">×</button>
    </header>
    <div className="ra-chat-disclaimer">Static knowledge assistant · Not a live OpenAI chatbot</div>
    <div className="ra-chat-messages" role="log" aria-live="polite" aria-relevant="additions text">
     {messages.map(message=><div key={message.id} className={"ra-message-row "+message.role}>
-     {message.role==="assistant"&&<span className="ra-message-avatar" aria-hidden="true">RA</span>}
-     <div className="ra-message-bubble"><p>{message.text}</p>{message.link&&<a href={message.link} target="_blank" rel="noopener noreferrer">Message Rehmat on Fiverr ↗</a>}{message.suggestions&&<div className="ra-fallback-suggestions">{message.suggestions.map(question=><button type="button" key={question} onClick={()=>sendMessage(question)}>{question}</button>)}</div>}</div>
+     {message.role==="assistant"&&<span className="ra-message-avatar" aria-hidden="true">VAI</span>}
+     <div className="ra-message-bubble"><p>{message.text}</p>{message.link&&<a href={message.link} target="_blank" rel="noopener noreferrer">Message VezelAI on Fiverr ↗</a>}{message.suggestions&&<div className="ra-fallback-suggestions">{message.suggestions.map(question=><button type="button" key={question} onClick={()=>sendMessage(question)}>{question}</button>)}</div>}</div>
     </div>)}
-    {typing&&<div className="ra-message-row assistant"><span className="ra-message-avatar" aria-hidden="true">RA</span><div className="ra-typing" aria-label="Assistant is typing"><i/><i/><i/></div></div>}
+    {typing&&<div className="ra-message-row assistant"><span className="ra-message-avatar" aria-hidden="true">VAI</span><div className="ra-typing" aria-label="Assistant is typing"><i/><i/><i/></div></div>}
     <div ref={endRef}/>
    </div>
    {messages.length===1&&<div className="ra-chat-suggestions"><span>POPULAR QUESTIONS</span><div>{suggestedQuestions.map(question=><button type="button" key={question} onClick={()=>sendMessage(question)}>{question}</button>)}</div></div>}
@@ -59,7 +59,7 @@ export default function RehmatAdsChatbot() {
     <input ref={inputRef} id="ra-chat-input" value={draft} onChange={event=>setDraft(event.target.value)} placeholder="Ask about ads, Business Hub..." autoComplete="off" disabled={typing}/>
     <button type="submit" aria-label="Send message" disabled={!draft.trim()||typing}>↑</button>
    </form>
-   <p className="ra-chat-footnote">For account-specific help, contact Rehmat directly through Fiverr.</p>
+   <p className="ra-chat-footnote">For account-specific help, contact VezelAI directly through Fiverr.</p>
   </section>
  </>;
 }
