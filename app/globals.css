@@ -249,3 +249,46 @@ body{background:#f4f0e8;color:#201e1a}
 .agent-asterisk{position:absolute;right:9%;top:28%;font-size:42px;color:#bf7951;opacity:.8;z-index:-1}
 @media(max-width:900px){.hero-agent-visual{min-height:450px}.agent-orbit-one{width:390px;height:390px}.agent-hub-card{width:76%;left:0}.agent-chat-card{width:75%;right:0}}
 @media(max-width:640px){.hero-agent-visual{width:100%;height:355px;min-height:355px;margin-top:0}.agent-orbit-one{width:300px;height:300px;right:4%;top:7%}.agent-orbit-two{width:330px;height:220px;right:0;top:20%}.agent-hub-card{width:76%;left:0;top:9%;padding:15px 15px 13px}.agent-brand-mark{width:30px;height:30px;margin:14px 0 8px;font-size:17px}.agent-hub-card h3{font-size:18px}.agent-hub-card>p{font-size:8px;margin-bottom:11px}.agent-profile-row{font-size:7px;padding:7px 0}.agent-chat-card{width:73%;right:0;bottom:5%;padding:12px;border-width:4px}.agent-chat-head{padding-bottom:9px}.agent-message{font-size:8px;padding:8px 9px;margin-top:9px}.agent-chat-input{margin-top:10px;font-size:7px;padding:6px 8px}.agent-float-label{padding:9px 10px}.agent-float-label b{font-size:8px}.agent-label-top{right:-1%;top:0}.agent-label-bottom{left:0;bottom:0}}
+
+
+/* VezelAI two-founder agency introduction */
+.vezelai-team-section{background:#f0e8de;padding:100px 0 92px;border-top:1px solid #e4d8ca;border-bottom:1px solid #e4d8ca}
+.team-intro-heading{max-width:760px;margin:0 auto 42px;text-align:center}
+.team-intro-heading .eyebrow{color:#a06b4d;margin-bottom:17px}
+.team-intro-heading h2{font:600 clamp(40px,5vw,64px)/1.04 Manrope;letter-spacing:-3px;margin:0 0 18px;color:#25221e}
+.team-intro-heading h2 em{font-style:normal;color:#b96e47}
+.team-intro-heading>p:last-child{max-width:650px;margin:0 auto;color:#71685e;font-size:14px;line-height:1.9}
+.founder-pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:930px;margin:0 auto}
+.founder-card{position:relative;min-height:320px;padding:34px;background:#fffdf9;border:1px solid #e3d8cc}
+.founder-card-dark{background:#29251f;color:#fff;border-color:#29251f}
+.founder-number{font-size:9px;letter-spacing:1.6px;font-weight:800;color:#ad7656}
+.founder-monogram{width:54px;height:54px;display:grid;place-items:center;margin:28px 0 17px;border-radius:50%;background:#eee0d2;color:#5a4030;font:700 18px Manrope}
+.founder-card-dark .founder-monogram{background:#b87550;color:#fff}
+.founder-card h3{font:700 29px Manrope;letter-spacing:-1px;margin:0 0 7px}
+.founder-role{font-size:10px!important;line-height:1.6!important;color:#b27654!important;font-weight:800;letter-spacing:.2px}
+.founder-card>p:last-child{font-size:12px;line-height:1.85;color:#756d64;margin:14px 0 0;max-width:430px}
+.founder-card-dark>p:last-child{color:#d0c5b9}
+.team-shared-note{max-width:930px;margin:16px auto 0;padding:24px 28px;background:#e6d7c8;border-left:3px solid #b96e47}
+.team-shared-note b{font:700 16px Manrope}
+.team-shared-note p{font-size:11px;line-height:1.8;color:#6f6256;margin:7px 0 0}
+.team-specialties{max-width:930px;margin:26px auto 0;display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
+.team-specialties span{padding:10px 13px;border:1px solid #d7c6b6;color:#68594d;font-size:8px;letter-spacing:1px;font-weight:800}
+.team-contact-row{max-width:930px;margin:32px auto 0;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.team-contact-row p{margin:0 auto 0 0;color:#6f665d;font-size:12px}
+.team-contact-row .button{font-size:11px;padding:13px 18px}
+.team-contact-row .text-link{font-size:11px;font-weight:800}
+@media(max-width:640px){
+ .vezelai-team-section{padding:68px 0 65px}
+ .team-intro-heading{text-align:left;margin-bottom:27px}
+ .team-intro-heading h2{font-size:40px;letter-spacing:-2px}
+ .team-intro-heading>p:last-child{font-size:12px;line-height:1.8}
+ .founder-pair-grid{grid-template-columns:1fr;gap:10px}
+ .founder-card{min-height:0;padding:25px}
+ .founder-monogram{margin:21px 0 13px}
+ .founder-card h3{font-size:25px}
+ .team-shared-note{padding:20px;margin-top:10px}
+ .team-specialties{justify-content:flex-start;gap:7px}
+ .team-specialties span{font-size:7px;padding:9px}
+ .team-contact-row{align-items:flex-start;flex-direction:column;gap:12px;margin-top:25px}
+ .team-contact-row p{margin:0}
+}
