@@ -623,7 +623,7 @@
 }
 
 
-/* Rehmat Ads assistant — isolated styles; existing site system remains untouched. */
+/* VezelAI assistant — isolated styles; existing site system remains untouched. */
 .ra-chat-launcher{position:fixed;right:24px;bottom:24px;z-index:80;display:flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:12px 17px 12px 12px;background:var(--ink,#191815);color:#fff;box-shadow:0 12px 36px rgba(25,24,21,.22);font:700 12px 'DM Sans',sans-serif;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
 .ra-chat-launcher:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(25,24,21,.28)}
 .ra-launcher-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--orange,#f36b35);font-size:21px;line-height:1}
