@@ -21,7 +21,7 @@ Open http://localhost:3000.
 
 ## Website assistant
 
-The VezelAI website assistant uses a local static knowledge base in `lib/rehmat-ads-knowledge.js`. It does not call OpenAI or an external AI API and requires no backend or API key. Keep its business information aligned with verified VezelAI services and published customer feedback.
+The VezelAI website assistant uses a local static knowledge base in `lib/vezelai-knowledge.js`. It does not call OpenAI or an external AI API and requires no backend or API key. Keep its business information aligned with verified VezelAI services and published customer feedback.
 
 ## Brand and production URL
 
