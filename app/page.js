@@ -95,6 +95,24 @@ export default function HomePage() {
 
     <section className="new-fiverr-gigs section-pad"><div className="wrap"><div className="section-heading"><div><p className="eyebrow">Work with VezelAI on Fiverr</p><h2>Choose the service<br/>your business <em>needs.</em></h2></div><p className="fiverr-intro">Need help with ChatGPT Ads or a ChatGPT Business Hub profile? Explore the relevant service, review the scope, and message our team directly on Fiverr before placing an order.</p></div><div className="fiverr-gig-grid"><article><span className="gig-index">01 / PAID AI ADVERTISING</span><p className="eyebrow">ChatGPT Ads · OpenAI Ads</p><h3>Set up ChatGPT Ads and OpenAI Ads campaigns for your business</h3><p>Campaign strategy, audience and intent research, ad copy planning, campaign structure, budget recommendations, conversion tracking assistance and performance reporting.</p><ul><li>Campaign goals and audience research</li><li>Ad messaging and creative planning</li><li>Structure, budget and measurement guidance</li></ul><a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">View ChatGPT Ads gig ↗</a></article><article><span className="gig-index">02 / BUSINESS DISCOVERY</span><p className="eyebrow">OpenAI · ChatGPT Business Hub</p><h3>Claim and set up your ChatGPT Business Hub profile</h3><p>Existing listing research, eligibility assessment, claiming assistance, business description, category review, website and contact checks, verification guidance and a final checklist.</p><ul><li>Business listing and eligibility research</li><li>Profile details and description preparation</li><li>Verification guidance and setup checklist</li></ul><a className="button button-dark" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">View Business Hub gig ↗</a></article></div><p className="fiverr-note">Platform access, eligibility, verification and ad approval are controlled by OpenAI. Ad spend is separate from the service fee.</p></div></section>
 
+    <section className="vezelai-review-section section-pad">
+      <div className="wrap">
+        <div className="section-heading">
+          <div><p className="eyebrow">CLIENT FEEDBACK · FIVERR</p><h2>Good work speaks<br/><em>through our clients.</em></h2></div>
+          <div className="review-overall"><strong>★★★★★</strong><span>5/5 client rating</span></div>
+        </div>
+        <article className="vezelai-review-card">
+          <div className="review-card-top"><span className="review-platform">FIVERR CLIENT REVIEW</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <blockquote>“Outstanding ChatGPT Ads management! Excellent campaign results, smart strategy, and flawless execution. Highly professional with great communication. Truly exceeded my expectations. Highly recommended! I'll definitely work together again!”</blockquote>
+          <div className="review-card-footer">
+            <div className="review-client"><span className="review-client-avatar">R</span><div><b>Rosie</b><span>Client · Pakistan</span></div></div>
+            <div className="review-project-meta"><span>PROJECT DURATION</span><b>3 days</b></div>
+          </div>
+          <p className="review-source-note">Shared from a Fiverr client review. Published with the client’s displayed first name and country.</p>
+        </article>
+      </div>
+    </section>
+
     <section className="new-feature">
       <div className="wrap new-feature-inner">
         <div><p className="eyebrow">01 / ChatGPT advertising</p><h2>Reach people while they’re <em>exploring decisions.</em></h2><p>From campaign objectives and audience research to ad copy, structure and measurement preparation, get a considered plan for your ChatGPT Ads activity.</p><a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Discuss your Ads campaign with us ↗</a></div>
