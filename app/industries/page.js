@@ -19,7 +19,7 @@ export default function IndustriesPage() {
   return <main className="industry-library">
     <section className="industry-hero">
       <div className="industry-shell">
-        <p className="industry-kicker">REHMAT ADS / INDUSTRY PLAYBOOKS</p>
+        <p className="industry-kicker">VEZELAI / INDUSTRY PLAYBOOKS</p>
         <h1>ChatGPT Ads & Business Hub guides for your industry.</h1>
         <p className="industry-hero-copy">Explore industry-specific guidance for ChatGPT Ads campaign setup, OpenAI advertising strategy and ChatGPT Business Hub profile preparation. Learn what to prepare, what to measure and which platform rules to check before launch.</p>
         <div className="industry-hero-meta"><span>{industryGuides.length} industry playbooks</span><span>Buyer-focused guidance</span><span>Updated as platform policies evolve</span></div>
