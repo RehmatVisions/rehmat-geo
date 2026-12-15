@@ -2,13 +2,13 @@ import Link from "next/link";
 import s from "./case.module.css";
 
 export const metadata = {
- title: "ChatGPT Ads & Business Hub Workflow | Rehmat Ads",
- description: "A practical demonstration of Rehmat Ads campaign planning and ChatGPT Business Hub preparation workflows.",
+ title: "ChatGPT Ads & Business Hub Workflow | VezelAI",
+ description: "A practical demonstration of VezelAI campaign planning and ChatGPT Business Hub preparation workflows.",
  alternates: { canonical: "/case-studies" },
 };
 
 const overview = [
- ["Project", "Rehmat Ads Portfolio", "Personal service demonstration"],
+ ["Project", "VezelAI Portfolio", "Agency service demonstration"],
  ["Focus", "ChatGPT Ads", "Campaign strategy and setup preparation"],
  ["Second focus", "Business Hub", "Listing research and verification guidance"],
  ["Additional support", "Business Agents", "Preparation and configuration where available"],
@@ -28,9 +28,9 @@ const capabilities = [
 export default function CaseStudies() {
  return <>
   <div className={s.hero}>
-   <div className={s.label}><span className={s.labelDot}/> Rehmat Ads · Service workflow</div>
+   <div className={s.label}><span className={s.labelDot}/> VezelAI · Service workflow</div>
    <h1 className={s.heroTitle}>A clearer path from <em>platform research</em> to business-ready setup.</h1>
-   <p className={s.heroSub}>This portfolio demonstration explains how Rehmat Ads approaches ChatGPT Ads campaign preparation and ChatGPT Business Hub setup. It describes the service workflow—not a client result or a promise of platform approval.</p>
+   <p className={s.heroSub}>This portfolio demonstration explains how VezelAI approaches ChatGPT Ads campaign preparation and ChatGPT Business Hub setup. It describes the service workflow—not a client result or a promise of platform approval.</p>
    <div className={s.heroDivider}/>
    <div className={s.metaGrid}>{overview.map(([label,value,sub])=><div className={s.metaCell} key={label}><span className={s.metaLabel}>{label}</span><strong className={s.metaValue}>{value}</strong><span className={s.metaValueSmall}>{sub}</span></div>)}</div>
   </div>
@@ -55,8 +55,8 @@ export default function CaseStudies() {
   </div></section>
 
   <section className={s.section}>
-   <div className={s.disclaimerBox}><strong>Important:</strong> Rehmat Ads is an independent service brand and is not affiliated with or endorsed by OpenAI. Platform access, advertising approval, Business Hub eligibility, verification options and product features are controlled by OpenAI. Campaign performance is not guaranteed. Clients retain control of passwords, OTPs and sensitive account verification.</div>
-   <div className={s.resultsBox}><div className={s.resultsIcon}>↗</div><h3>Have a project in mind?</h3><p>Share your business website, target market and goal. Rehmat Ads can review the requirements and confirm a suitable service scope before you order.</p><div className={s.resultsMeta}><Link className={s.queryTag} href="/chatgpt-ads">ChatGPT Ads service ↗</Link><Link className={s.queryTag} href="/business-hub">Business Hub service ↗</Link></div></div>
+   <div className={s.disclaimerBox}><strong>Important:</strong> VezelAI is an independent service brand and is not affiliated with or endorsed by OpenAI. Platform access, advertising approval, Business Hub eligibility, verification options and product features are controlled by OpenAI. Campaign performance is not guaranteed. Clients retain control of passwords, OTPs and sensitive account verification.</div>
+   <div className={s.resultsBox}><div className={s.resultsIcon}>↗</div><h3>Have a project in mind?</h3><p>Share your business website, target market and goal. VezelAI can review the requirements and confirm a suitable service scope before you order.</p><div className={s.resultsMeta}><Link className={s.queryTag} href="/chatgpt-ads">ChatGPT Ads service ↗</Link><Link className={s.queryTag} href="/business-hub">Business Hub service ↗</Link></div></div>
   </section>
  </>;
 }
