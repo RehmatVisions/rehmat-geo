@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 
-const RehmatAdsChatbot = dynamic(() => import("@/components/RehmatAdsChatbot"), { ssr: false });
+const VezelAIChatbot = dynamic(() => import("@/components/VezelAIChatbot"), { ssr: false });
 
 export default function DeferredChatbot() {
   const [ready, setReady] = useState(false);
@@ -18,5 +18,5 @@ export default function DeferredChatbot() {
     return () => window.clearTimeout(timer);
   }, []);
 
-  return ready ? <RehmatAdsChatbot /> : null;
+  return ready ? <VezelAIChatbot /> : null;
 }
