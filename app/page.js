@@ -42,39 +42,44 @@ export default function HomePage() {
 
     <section className="vezelai-team-section">
       <div className="wrap">
+        <div className="team-section-topline"><span>THE PEOPLE BEHIND VEZELAI</span><span>01 — 02 / FOUNDERS</span></div>
         <div className="team-intro-heading">
-          <p className="eyebrow">MEET THE FOUNDERS · TWO MINDS, ONE SHARED SPECIALTY</p>
-          <h2>Meet the team behind <em>VezelAI.</em></h2>
-          <p>We’re Rehmat Ali and Quinn, co-founders of VezelAI. We work side by side as ChatGPT Ads and Business Hub specialists, helping businesses understand and make practical use of the growing ChatGPT ecosystem.</p>
+          <p className="eyebrow">A FOUNDER-LED SPECIALIST AGENCY</p>
+          <h2>Two founders.<br/><em>One shared mission.</em></h2>
+          <p>We’re Rehmat Ali and Quinn, co-founders of VezelAI. We work together on ChatGPT Ads, Business Hub and AI-powered business solutions—from the first strategy conversation to the final review.</p>
         </div>
         <div className="founder-pair-grid">
           <article className="founder-card">
-            <span className="founder-number">CO-FOUNDER / 01</span>
-            <div className="founder-monogram">RA</div>
-            <h3>Rehmat Ali</h3>
-            <p className="founder-role">Co-Founder · ChatGPT Ads & Business Hub Specialist</p>
-            <p>Works across campaign planning, audience and intent research, ad messaging, Business Hub profile preparation, and practical AI business workflows.</p>
+            <div className="founder-photo founder-photo-rehmat" role="img" aria-label="Profile photo placeholder for Rehmat Ali">
+              <span className="photo-corner-label">ADD PROFILE PHOTO</span><span className="photo-initials">RA</span><span className="photo-index">FOUNDER / 01</span>
+            </div>
+            <div className="founder-card-content">
+              <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
+              <h3>Rehmat Ali</h3>
+              <p className="founder-role">ChatGPT Ads & Business Hub Specialist</p>
+              <p className="founder-bio">Campaign strategy, audience and intent research, ad messaging, Business Hub profile preparation and practical AI business workflows.</p>
+              <div className="founder-card-foot"><span>STRATEGY · SETUP · REVIEW</span><span>01</span></div>
+            </div>
           </article>
-          <article className="founder-card founder-card-dark">
-            <span className="founder-number">CO-FOUNDER / 02</span>
-            <div className="founder-monogram">Q</div>
-            <h3>Quinn</h3>
-            <p className="founder-role">Co-Founder · ChatGPT Ads & Business Hub Specialist</p>
-            <p>Works across the same core services—from ChatGPT Ads strategy and setup to Business Hub claiming guidance, Business Agent preparation, and AI search visibility.</p>
+          <article className="founder-card founder-card-quinn">
+            <div className="founder-photo founder-photo-quinn" role="img" aria-label="Profile photo placeholder for Quinn">
+              <span className="photo-corner-label">ADD PROFILE PHOTO</span><span className="photo-initials">Q</span><span className="photo-index">FOUNDER / 02</span>
+            </div>
+            <div className="founder-card-content">
+              <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
+              <h3>Quinn</h3>
+              <p className="founder-role">ChatGPT Ads & Business Hub Specialist</p>
+              <p className="founder-bio">ChatGPT Ads planning and setup, Business Hub claiming guidance, Business Agent preparation and AI search visibility.</p>
+              <div className="founder-card-foot"><span>STRATEGY · SETUP · REVIEW</span><span>02</span></div>
+            </div>
           </article>
         </div>
-        <div className="team-shared-note">
-          <b>One team. Shared expertise.</b>
-          <p>We collaborate on every project. You’re not handed from one department to another—both founders work together to understand the brief, plan the work, and review the agreed deliverables.</p>
+        <div className="team-collaboration">
+          <span className="collab-mark">✳</span>
+          <div><b>One team, working side by side.</b><p>Both founders collaborate on every project. You get shared expertise, direct communication and a consistent review process—not a hand-off between departments.</p></div>
+          <a href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">LET’S TALK ABOUT YOUR PROJECT ↗</a>
         </div>
-        <div className="team-specialties">
-          <span>CHATGPT ADS & OPENAI ADS</span><span>BUSINESS HUB SETUP</span><span>BUSINESS AGENTS</span><span>SEO · AEO · GEO</span><span>AI SEARCH VISIBILITY</span>
-        </div>
-        <div className="team-contact-row">
-          <p>Have a project in mind? Message us directly on Fiverr before ordering.</p>
-          <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Message us on Fiverr ↗</a>
-          <a className="text-link" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Business Hub enquiries ↗</a>
-        </div>
+        <div className="team-specialties"><span>CHATGPT ADS</span><span>OPENAI ADS</span><span>BUSINESS HUB</span><span>BUSINESS AGENTS</span><span>SEO · AEO · GEO</span><span>AI SEARCH VISIBILITY</span></div>
       </div>
     </section>
 
