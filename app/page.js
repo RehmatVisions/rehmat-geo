@@ -46,9 +46,7 @@ export default function HomePage() {
         </div>
         <div className="founder-pair-grid">
           <article className="founder-card">
-            <div className="founder-photo founder-photo-rehmat" role="img" aria-label="Profile photo placeholder for Rehmat Ali">
-              <span className="photo-corner-label">ADD PROFILE PHOTO</span><span className="photo-initials">RA</span><span className="photo-index">FOUNDER / 01</span>
-            </div>
+            <div className="founder-photo founder-photo-rehmat"><img className="founder-avatar-image" src="/assets/avatar-rehmat.svg" alt="Dummy profile portrait for Rehmat Ali" width="160" height="160" loading="lazy" decoding="async"/></div>
             <div className="founder-card-content">
               <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
               <h3>Rehmat Ali</h3>
@@ -59,9 +57,7 @@ export default function HomePage() {
             </div>
           </article>
           <article className="founder-card founder-card-quinn">
-            <div className="founder-photo founder-photo-quinn" role="img" aria-label="Profile photo placeholder for Quinn">
-              <span className="photo-corner-label">ADD PROFILE PHOTO</span><span className="photo-initials">Q</span><span className="photo-index">FOUNDER / 02</span>
-            </div>
+            <div className="founder-photo founder-photo-quinn"><img className="founder-avatar-image" src="/assets/avatar-quinn.svg" alt="Dummy profile portrait for Quinn" width="160" height="160" loading="lazy" decoding="async"/></div>
             <div className="founder-card-content">
               <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
               <h3>Quinn</h3>
