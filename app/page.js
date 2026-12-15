@@ -40,13 +40,6 @@ export default function HomePage() {
       </div>
     </section>
 
-    <section className="new-stat-band">
-      <div><strong>$1B</strong><span>ChatGPT Ads annualized revenue run rate reported by OpenAI in August 2026</span></div>
-      <div><strong>1.2B+</strong><span>People using ChatGPT each week, according to OpenAI in October 2026</span></div>
-      <div><strong>89</strong><span>Countries included in OpenAI&apos;s October 2026 Ads expansion announcement</span></div>
-      <p>Figures are attributed to OpenAI announcements: <a href="https://openai.com/index/a-milestone-in-expanding-access-to-ai-with-chatgpt-ads/" target="_blank" rel="noopener noreferrer">Ads revenue update ↗</a> · <a href="https://openai.com/index/chatgpt-ads-expands-26-new-countries/" target="_blank" rel="noopener noreferrer">Ads availability update ↗</a>. These are platform figures, not campaign performance promises.</p>
-    </section>
-
     <section className="vezelai-team-section">
       <div className="wrap">
         <div className="team-intro-heading">
@@ -84,6 +77,15 @@ export default function HomePage() {
         </div>
       </div>
     </section>
+
+    <section className="new-stat-band">
+      <div><strong>$1B</strong><span>ChatGPT Ads annualized revenue run rate reported by OpenAI in August 2026</span></div>
+      <div><strong>1.2B+</strong><span>People using ChatGPT each week, according to OpenAI in October 2026</span></div>
+      <div><strong>89</strong><span>Countries included in OpenAI&apos;s October 2026 Ads expansion announcement</span></div>
+      <p>Figures are attributed to OpenAI announcements: <a href="https://openai.com/index/a-milestone-in-expanding-access-to-ai-with-chatgpt-ads/" target="_blank" rel="noopener noreferrer">Ads revenue update ↗</a> · <a href="https://openai.com/index/chatgpt-ads-expands-26-new-countries/" target="_blank" rel="noopener noreferrer">Ads availability update ↗</a>. These are platform figures, not campaign performance promises.</p>
+    </section>
+
+
 
     <section className="new-services section-pad">
       <div className="wrap">
