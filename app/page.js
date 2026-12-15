@@ -1,11 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
-
 export const metadata = { alternates: { canonical: "/" } };
-
-const heroImage = process.env.GITHUB_PAGES === "true"
-  ? "/rehmat-geo/assets/rehmat-hero.webp"
-  : "/assets/rehmat-hero.webp";
 
 const services = [
   { n: "01", title: "ChatGPT Ads Strategy & Setup", text: "Plan a campaign around your offer, audience, objective and budget. Prepare campaign structure, ad messaging and a practical pre-launch checklist.", href: "/chatgpt-ads", tag: "PRIMARY SERVICE" },
@@ -26,9 +20,9 @@ export default function HomePage() {
   return <div className="new-home">
     <section className="new-hero new-hero-rebuilt">
       <div className="new-hero-copy">
-        <p className="eyebrow"><span className="eyebrow-dot"/> INDEPENDENT CHATGPT ADS & BUSINESS HUB SPECIALIST</p>
-        <h1>Turn ChatGPT into your <em>next growth channel.</em></h1>
-        <p className="new-hero-lead">I help businesses prepare for the next era of customer discovery — with ChatGPT Ads campaign strategy and ChatGPT Business Hub setup support. From audience intent and ad messaging to business profile research and verification guidance, get a clear, practical plan before you launch.</p>
+        <p className="eyebrow"><span className="eyebrow-dot"/> CHATGPT ADS · BUSINESS HUB · BUSINESS AGENTS</p>
+        <h1>Make your business <em>ready for ChatGPT.</em></h1>
+        <p className="new-hero-lead">Prepare your ChatGPT Ads campaigns, claim and manage your Business Hub profile, and shape a Business Agent that helps customers understand what you offer and where to go next.</p>
         <div className="new-hero-actions">
           <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Plan my ChatGPT Ads ↗</a>
           <a className="button button-outline" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Set up my Business Hub ↗</a>
@@ -36,12 +30,13 @@ export default function HomePage() {
         <div className="hero-specialty-row"><span>01&nbsp; CHATGPT ADS</span><span>02&nbsp; BUSINESS HUB</span><span>03&nbsp; BUSINESS AGENTS</span></div>
         <p className="hero-location-note">Working remotely with businesses worldwide · Based in Lahore, Pakistan</p>
       </div>
-      <div className="new-hero-visual">
-        <div className="hero-photo-backdrop"></div>
-        <div className="new-hero-image"><Image src={heroImage} alt="Rehmat Ali, independent ChatGPT Ads and Business Hub setup specialist" width={480} height={640} priority sizes="(max-width: 760px) 82vw, 38vw"/></div>
-        <div className="hero-photo-label"><span>YOUR AI GROWTH PARTNER</span><b>Rehmat Ali</b><small>ChatGPT Ads · Business Hub</small></div>
-        <div className="new-float-card new-float-top"><small>CAMPAIGN STRATEGY</small><b>Intent → Message → Action</b></div>
-        <div className="new-float-card new-float-bottom"><small>BUSINESS HUB</small><b>Research · Claim · Verify</b></div>
+      <div className="new-hero-visual hero-agent-visual" aria-label="Illustration of a ChatGPT Business Hub profile and Business Agent conversation">
+        <div className="agent-orbit agent-orbit-one"></div><div className="agent-orbit agent-orbit-two"></div>
+        <div className="agent-hub-card"><div className="agent-card-top"><span className="agent-status-dot"></span> BUSINESS HUB <span className="agent-card-menu">•••</span></div><div className="agent-brand-mark">V</div><h3>Your business</h3><p>Products · Services · Business information</p><div className="agent-profile-row"><span>Business profile</span><b>Ready to review</b></div><div className="agent-profile-row"><span>Product information</span><b>Organized</b></div><div className="agent-profile-row"><span>Customer insights</span><b>Aggregated</b></div></div>
+        <div className="agent-chat-card"><div className="agent-chat-head"><span className="agent-chat-icon">✳</span><div><b>Business Agent</b><small>Customer assistant preview</small></div><i></i></div><div className="agent-message agent-customer">What services do you offer?</div><div className="agent-message agent-reply">We can help you explore our services and find the right next step.</div><div className="agent-chat-input">Ask about this business… <span>↑</span></div></div>
+        <div className="agent-float-label agent-label-top"><small>BUSINESS PROFILE</small><b>Research · Claim · Manage</b></div>
+        <div className="agent-float-label agent-label-bottom"><small>BUSINESS AGENT</small><b>Answer · Assist · Guide</b></div>
+        <div className="agent-asterisk">✳</div>
       </div>
     </section>
 
