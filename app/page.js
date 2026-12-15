@@ -46,7 +46,7 @@ export default function HomePage() {
         </div>
         <div className="founder-pair-grid">
           <article className="founder-card">
-            <div className="founder-photo founder-photo-rehmat"><img className="founder-avatar-image" src="/assets/avatar-rehmat.svg" alt="Dummy profile portrait for Rehmat Ali" width="160" height="160" loading="lazy" decoding="async"/></div>
+            <div className="founder-photo founder-photo-rehmat"><img className="founder-avatar-image" src="/assets/avatar-rehmat.svg" alt="Illustrated avatar representing Rehmat Ali" width="160" height="160" loading="lazy" decoding="async"/></div>
             <div className="founder-card-content">
               <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
               <h3>Rehmat Ali</h3>
@@ -57,7 +57,7 @@ export default function HomePage() {
             </div>
           </article>
           <article className="founder-card founder-card-quinn">
-            <div className="founder-photo founder-photo-quinn"><img className="founder-avatar-image" src="/assets/avatar-quinn.svg" alt="Dummy profile portrait for Quinn" width="160" height="160" loading="lazy" decoding="async"/></div>
+            <div className="founder-photo founder-photo-quinn"><img className="founder-avatar-image" src="/assets/avatar-quinn.svg" alt="Illustrated avatar representing Quinn" width="160" height="160" loading="lazy" decoding="async"/></div>
             <div className="founder-card-content">
               <p className="founder-kicker">CO-FOUNDER · VEZELAI</p>
               <h3>Quinn</h3>
