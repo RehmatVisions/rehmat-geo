@@ -480,3 +480,23 @@ body{background:#f4f0e8;color:#201e1a}
   .hero-demo-video{width:100%;height:auto}
   .hero-video-hint{right:8px;bottom:8px;padding:7px 9px;font-size:9px}
 }
+
+/* Founder dummy portraits: circular images only, no square photo panels */
+.founder-card{grid-template-columns:160px minmax(0,1fr);align-items:center;min-height:300px}
+.founder-photo{min-height:0;height:auto;aspect-ratio:auto;display:flex;align-items:center;justify-content:center;background:transparent;overflow:visible}
+.founder-photo:before,.founder-photo:after{display:none}
+.founder-avatar-image{display:block;width:132px;height:132px;max-width:calc(100% - 24px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid #fffaf4;box-shadow:0 10px 28px #3c281b22}
+.founder-card-quinn .founder-avatar-image{border-color:#51483f}
+@media(max-width:900px){
+ .founder-card{grid-template-columns:150px minmax(0,1fr);min-height:285px}
+ .founder-photo{min-height:0}
+ .founder-avatar-image{width:124px;height:124px}
+}
+@media(max-width:640px){
+ .founder-card{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:0;align-items:center}
+ .founder-photo{width:auto;height:auto;min-height:0;aspect-ratio:auto;padding:18px 0 18px 12px}
+ .founder-avatar-image{width:88px;height:88px;max-width:88px;border-width:3px}
+ .founder-card-content{padding:20px 15px 17px}
+ .founder-kicker{margin-bottom:12px}
+ .founder-fiverr-link{width:auto;font-size:9px;padding:11px 13px}
+}
