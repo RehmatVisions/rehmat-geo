@@ -15,12 +15,9 @@ jobs:
     steps:
       - name: Check out main
         uses: actions/checkout@v4
-      - name: Install FFmpeg
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
       - name: Convert hero video for browser compatibility and faster loading
         run: |
+          ffmpeg -version
           mkdir -p public/assets
           ffmpeg -y -i public/assets/1797340813762.mp4 \
             -vf "scale='trunc(min(1280,iw)/2)*2':-2,format=yuv420p" \
