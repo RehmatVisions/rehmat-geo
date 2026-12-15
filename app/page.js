@@ -31,8 +31,9 @@ export default function HomePage() {
         <p className="hero-location-note">Working remotely with businesses worldwide · Based in Lahore, Pakistan</p>
       </div>
       <div className="new-hero-visual hero-agent-visual" aria-label="VezelAI Business Hub and Business Agent demonstration video">
-        <video className="hero-demo-video" autoPlay muted loop playsInline preload="metadata" aria-label="VezelAI Business Hub and Business Agent walkthrough">
+        <video className="hero-demo-video" autoPlay muted loop playsInline controls preload="auto" aria-label="VezelAI Business Hub and Business Agent walkthrough">
           <source src="/assets/1797340813762.mp4" type="video/mp4" />
+          Your browser cannot play this video. <a href="/assets/1797340813762.mp4" target="_blank" rel="noopener noreferrer">Open the video directly</a>.
         </video>
       </div>
     </section>
