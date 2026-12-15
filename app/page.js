@@ -99,7 +99,7 @@ export default function HomePage() {
       <div className="wrap">
         <div className="section-heading">
           <div><p className="eyebrow">CLIENT FEEDBACK · FIVERR</p><h2>Good work speaks<br/><em>through our clients.</em></h2></div>
-          <div className="review-overall"><strong>★★★★★</strong><span>5/5 client rating</span></div>
+          <div className="review-overall"><strong>★★★★★</strong><span>Rosie’s Fiverr rating · 5/5</span></div>
         </div>
         <article className="vezelai-review-card">
           <div className="review-card-top"><span className="review-platform">FIVERR CLIENT REVIEW</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
