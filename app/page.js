@@ -30,13 +30,10 @@ export default function HomePage() {
         <div className="hero-specialty-row"><span>01&nbsp; CHATGPT ADS</span><span>02&nbsp; BUSINESS HUB</span><span>03&nbsp; BUSINESS AGENTS</span></div>
         <p className="hero-location-note">Working remotely with businesses worldwide · Based in Lahore, Pakistan</p>
       </div>
-      <div className="new-hero-visual hero-agent-visual" aria-label="Illustration of a ChatGPT Business Hub profile and Business Agent conversation">
-        <div className="agent-orbit agent-orbit-one"></div><div className="agent-orbit agent-orbit-two"></div>
-        <div className="agent-hub-card"><div className="agent-card-top"><span className="agent-status-dot"></span> BUSINESS HUB <span className="agent-card-menu">•••</span></div><div className="agent-brand-mark">V</div><h3>Your business</h3><p>Products · Services · Business information</p><div className="agent-profile-row"><span>Business profile</span><b>Ready to review</b></div><div className="agent-profile-row"><span>Product information</span><b>Organized</b></div><div className="agent-profile-row"><span>Customer insights</span><b>Aggregated</b></div></div>
-        <div className="agent-chat-card"><div className="agent-chat-head"><span className="agent-chat-icon">✳</span><div><b>Business Agent</b><small>Customer assistant preview</small></div><i></i></div><div className="agent-message agent-customer">What services do you offer?</div><div className="agent-message agent-reply">We can help you explore our services and find the right next step.</div><div className="agent-chat-input">Ask about this business… <span>↑</span></div></div>
-        <div className="agent-float-label agent-label-top"><small>BUSINESS PROFILE</small><b>Research · Claim · Manage</b></div>
-        <div className="agent-float-label agent-label-bottom"><small>BUSINESS AGENT</small><b>Answer · Assist · Guide</b></div>
-        <div className="agent-asterisk">✳</div>
+      <div className="new-hero-visual hero-agent-visual" aria-label="VezelAI Business Hub and Business Agent demonstration video">
+        <video className="hero-demo-video" autoPlay muted loop playsInline preload="metadata" aria-label="VezelAI Business Hub and Business Agent walkthrough">
+          <source src="/assets/1797340813762.mp4" type="video/mp4" />
+        </video>
       </div>
     </section>
 
