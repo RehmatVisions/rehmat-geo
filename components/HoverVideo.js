@@ -55,8 +55,9 @@ export default function HoverVideo() {
       video.muted = false;
       setSoundReady(false);
     } else {
-      video.muted = true;
-      setSoundReady(true);
+      video.pause();
+      video.currentTime = 0;
+      setPlaying(false);
     }
   };
 
