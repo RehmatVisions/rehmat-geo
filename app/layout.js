@@ -4,7 +4,7 @@ import "./interaction-polish.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import ScrollReveal from "@/components/ScrollReveal";
-import RehmatAdsChatbot from "@/components/RehmatAdsChatbot";
+import DeferredChatbot from "@/components/DeferredChatbot";
 
 const SITE_URL = "https://ads.vezelai.online";
 const structuredData = {
@@ -50,9 +50,10 @@ export default function RootLayout({children}){
   return <html lang="en"><head>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap"/>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap" media="print" onLoad={(event)=>{event.currentTarget.media="all";}}/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta httpEquiv="x-dns-prefetch-control" content="on"/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structuredData).replace(/</g,"\\u003c")}}/>
-  </head><body><SiteHeader/><main>{children}</main><ScrollReveal/><SiteFooter/><RehmatAdsChatbot/></body></html>;
+  </head><body><SiteHeader/><main>{children}</main><ScrollReveal/><SiteFooter/><DeferredChatbot/></body></html>;
 }
