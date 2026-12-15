@@ -16,6 +16,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Convert to web-compatible MP4
         run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get install -y ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          fi
           ffmpeg -version
           ffmpeg -y -i public/assets/1797340813762.mp4 \
             -vf "scale='trunc(min(1280,iw)/2)*2':-2,format=yuv420p" \
