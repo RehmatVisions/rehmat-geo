@@ -8,7 +8,7 @@ import { usePathname } from 'next/navigation';
    Each entry: [cssSelector, aosVariant, staggered?]
    ---------------------------------------------------------------- */
 const RULES = [
-  // Rebuilt Rehmat Ads homepage
+  // Rebuilt VezelAI homepage
   ['.new-hero-copy .eyebrow', 'fade-right', false],
   ['.new-hero-copy h1', 'fade-up', false],
   ['.new-hero-copy .new-hero-lead', 'fade-up', false],
