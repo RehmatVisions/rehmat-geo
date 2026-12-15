@@ -1,11 +1,7 @@
-# Rehmat Ads image asset inventory
+# VezelAI image asset inventory
 
-No external or stock imagery is required for the initial build. The homepage visual is composed with CSS and HTML mockup elements.
+The website uses VezelAI brand assets and original demonstration visuals.
 
-Optional future assets:
-- hero-editorial.webp — abstract editorial hero artwork.
-- laptop-site-mockup.webp — branded laptop scene for the homepage.
-- about-rehmat.webp — approved professional portrait.
-- case-study-project.webp — genuine project visuals only, with permission.
-
-Do not add client logos, testimonials, certifications, performance charts or screenshots unless verified and authorized.
+- `/assets/vezelai-logo.svg` — primary VezelAI wordmark used in the header and footer.
+- `/icon.svg` — VezelAI symbol used as the browser favicon.
+- Founder avatar illustrations are temporary placeholders and should be replaced only with founder-approved portraits.
