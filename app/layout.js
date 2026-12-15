@@ -55,5 +55,5 @@ export default function RootLayout({children}){
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta httpEquiv="x-dns-prefetch-control" content="on"/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structuredData).replace(/</g,"\\u003c")}}/>
-  </head><body><SiteHeader/><main>{children}</main><ScrollReveal/><SiteFooter/><DeferredChatbot/></body></html>;
+  </head><body><SiteHeader/><main>{children}</main><SiteFooter/><DeferredChatbot/></body></html>;
 }
