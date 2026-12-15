@@ -75,6 +75,8 @@ export default function HoverVideo() {
       <video
         ref={videoRef}
         className="hero-demo-video"
+        width="1632"
+        height="1080"
         playsInline
         preload="none"
         poster="/assets/vezelai-hero-poster.jpg"
