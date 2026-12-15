@@ -27,11 +27,13 @@ jobs:
             -c:v libx264 -preset fast -crf 27 -profile:v main -level 3.1 \
             -c:a aac -b:a 96k -movflags +faststart \
             -max_muxing_queue_size 1024 public/assets/vezelai-hero.mp4
-          ls -lh public/assets/1797340813762.mp4 public/assets/vezelai-hero.mp4 public/assets/vezelai-hero-poster.jpg
+          ffprobe -v error -show_entries stream=width,height -show_entries format=duration,size -of json public/assets/vezelai-hero.mp4 | tee public/assets/vezelai-optimized-metadata.json
+          stat -c '%n %s bytes' public/assets/1797340813762.mp4 public/assets/vezelai-hero.mp4 public/assets/vezelai-hero-poster.jpg
       - name: Commit optimized assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/assets/vezelai-hero.mp4 public/assets/vezelai-hero-poster.jpg public/assets/vezelai-video-metadata.json
+          git add public/assets/vezelai-hero.mp4 public/assets/vezelai-hero-poster.jpg public/assets/vezelai-video-metadata.json public/assets/vezelai-optimized-metadata.json
           git commit -m "Add optimized hero video and preview poster" || echo "No changes to commit"
+          git pull --rebase origin main
           git push
