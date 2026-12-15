@@ -1,6 +1,6 @@
-# Rehmat Ads — Rehmat Ali
+# VezelAI — ChatGPT Ads & Business Hub
 
-A Next.js App Router website for ChatGPT Ads campaign strategy, ChatGPT Business Hub setup support and Business Agent preparation.
+The official VezelAI website, built with Next.js App Router. VezelAI is an independent agency founded by Rehmat Ali and Quinn, focused on ChatGPT Ads campaign services and ChatGPT Business Hub setup support.
 
 ## Getting started
 
@@ -19,11 +19,14 @@ Open http://localhost:3000.
 - Tailwind CSS
 - Lucide React
 
-## Local assistant
+## Website assistant
 
-The Rehmat Ads Assistant uses a local static knowledge base in `lib/rehmat-ads-knowledge.js`. It does not call OpenAI or any external AI API and requires no backend or API key. Update the intent entries and answer text in that file when service details change.
+The VezelAI website assistant uses a local static knowledge base in `lib/rehmat-ads-knowledge.js`. It does not call OpenAI or an external AI API and requires no backend or API key. Keep its business information aligned with verified VezelAI services and published customer feedback.
 
 ## Brand and production URL
 
-- Brand: Rehmat Ads
-- Canonical site URL: https://ads.vezelai.online
+- Brand: VezelAI
+- Founders: Rehmat Ali and Quinn
+- Canonical site URL: https://vezelai.online
+- Primary services: ChatGPT Ads and ChatGPT Business Hub
+- Additional service: ChatGPT Business Agent preparation where available and agreed
