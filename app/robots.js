@@ -1,13 +1,13 @@
 export const dynamic = "force-static";
 
-const SITE_URL = "https://vezelai.online";
+const SITE_URL = "https://www.vezelai.online";
 
 export default function robots() {
   return {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
+        allow: "/"
       },
       {
         userAgent: [
@@ -32,11 +32,11 @@ export default function robots() {
           "Meta-WebIndexer",
           "Bytespider",
           "cohere-ai",
-          "YouBot",
+          "YouBot"
         ],
-        allow: "/",
-      },
+        allow: "/"
+      }
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    sitemap: `${SITE_URL}/sitemap.xml`
   };
 }
