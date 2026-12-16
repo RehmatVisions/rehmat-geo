@@ -222,7 +222,7 @@ export default function IndustryGuidePage({ params }) {
             <p>Get support with campaign research, ChatGPT Ads preparation or Business Hub profile setup. The business owner keeps control of account access and verification.</p>
             <Link href="/chatgpt-ads">ChatGPT Ads support ↗</Link>
             <Link href="/business-hub">Business Hub support ↗</Link>
-            <a href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noreferrer">Discuss your project on Fiverr ↗</a>
+            <a href="https://www.fiverr.com/s/Dm5WZma" target="_blank" rel="noreferrer">Discuss your project on Fiverr ↗</a>
           </div>
           <div className="industry-aside-card industry-related">
             <span>RELATED INDUSTRY GUIDES</span><h3>Keep exploring</h3>
