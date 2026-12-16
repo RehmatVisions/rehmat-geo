@@ -65,7 +65,7 @@ const structuredData = {
         "ChatGPT, Gemini, Claude and Perplexity business information discovery",
         "International digital advertising and business setup support",
         "ChatGPT Ads and Business Hub services for businesses in Pakistan and worldwide"
-      ]
+      ],
       areaServed: "Worldwide",
       address: {
         "@type": "PostalAddress",
