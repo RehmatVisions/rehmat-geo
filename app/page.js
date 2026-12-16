@@ -103,7 +103,7 @@ export default function HomePage() {
         </div>
         <article className="vezelai-review-card">
           <div className="review-card-top"><span className="review-platform">FIVERR CLIENT REVIEW</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
-          <blockquote>“Outstanding ChatGPT Ads management! Excellent campaign results, smart strategy, and flawless execution. Highly professional with great communication. Truly exceeded my expectations. Highly recommended! I'll definitely work together again!”</blockquote>
+          <blockquote>“Outstanding ChatGPT Ads management! Excellent campaign results, smart strategy, and flawless execution. Highly professional with great communication. Truly exceeded my expectations. Highly recommended! I&apos;ll definitely work together again!”</blockquote>
           <div className="review-card-footer">
             <div className="review-client"><span className="review-client-avatar">R</span><div><b>Rosie</b><span>Client · Pakistan</span></div></div>
             <div className="review-project-meta"><span>PROJECT DURATION</span><b>3 days</b></div>
