@@ -14,7 +14,17 @@ const faqs=[
 ["Do I need to share my password or OTP with you?","No. Keep passwords, OTPs and identity documents private. You complete sign-in and sensitive verification steps yourself. we can guide you through the process and review non-sensitive information."],
 ["Does claiming guarantee that ChatGPT recommends my business?","No. Claiming lets an eligible business manage information and access available insights after approval. It does not guarantee recommendations, rankings, traffic or sales."]
 ];
-export default function BusinessHub(){return <>
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map(([question, answer]) => ({
+    "@type": "Question",
+    name: question,
+    acceptedAnswer: { "@type": "Answer", text: answer }
+  }))
+};
+
+export default function BusinessHub(){return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema).replace(/</g,"\\u003c")}}/>
 <PageIntro eyebrow="Second core service · Business profile" title="Claim and set up your ChatGPT Business Hub profile." description="Get practical help researching your listing, checking eligibility, preparing business information and understanding the claim and verification process. You remain in control of your account and sensitive verification steps."/>
 <section className="content-section"><div className="new-page-intro"><p className="eyebrow">What the service includes</p><h2>Get your business information <em>ready for review.</em></h2><p>Business Hub gives eligible businesses a way to claim and manage their presence in ChatGPT. After approval and the required verification, businesses can update key information, share product details and access aggregated insights such as mentions and website clicks.</p></div><div className="new-deliverable-grid">{steps.map(([t,d],i)=><article key={t}><span>0{i+1}</span><h3>{t}</h3><p>{d}</p></article>)}</div></section>
 <section className="new-hub-eligibility"><div className="wrap"><p className="eyebrow">Important eligibility notes</p><h2>Different business types can have <em>different claim routes.</em></h2><div className="new-eligibility-grid"><article><h3>Ecommerce & online services</h3><p>OpenAI’s November 19, 2026 update extended eligibility to ecommerce and online service businesses outside the U.S. Claiming and agent features remain subject to availability and verification.</p></article><article><h3>Local stores & restaurants</h3><p>Search for an existing listing first. Some listings outside the U.S. may offer phone or website-domain verification. Creating a new local listing is generally unavailable.</p></article><article><h3>Authorized representatives</h3><p>You must own the business or be authorized to represent it. The business owner or authorized representative completes the identity and authority verification.</p></article></div></div></section>
