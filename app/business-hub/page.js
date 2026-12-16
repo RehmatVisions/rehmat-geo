@@ -1,5 +1,5 @@
 import PageIntro from "@/components/PageIntro";
-export const metadata={title:"ChatGPT Business Hub Claiming & Setup Assistance",description:"Business Hub eligibility assessment, existing listing research, profile preparation, business information review and verification guidance.",alternates:{canonical:"/business-hub"}};
+export const metadata={title:"ChatGPT Business Hub Setup & Claiming",description:"ChatGPT Business Hub profile setup and claiming assistance for eligible businesses. VezelAI helps research existing listings, prepare accurate company information, review profile details and guide owners through available website or phone verification steps.",alternates:{canonical:"/business-hub"}};
 const steps=[
 ["Eligibility assessment","Review business type, country, website and the available claim route against OpenAI’s current requirements."],
 ["Existing listing research","Search for the business profile and check whether the name, website, address and other details match."],
