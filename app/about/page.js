@@ -24,6 +24,7 @@ export default function About() {
         <div className="about-founder-portrait">
           <img src="/assets/rehmat.jpg" alt="Rehmat Ali, co-founder of VezelAI" width="480" height="480" />
           <span>Rehmat Ali · Co-founder</span>
+          <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">View Rehmat’s Fiverr gig ↗</a>
         </div>
         <div className="about-founder-portrait">
           <img src="/assets/quinn.jpg" alt="Quinn, co-founder of VezelAI" width="480" height="480" />
@@ -71,8 +72,8 @@ export default function About() {
         <h2>Need help with ChatGPT Ads or Business Hub?</h2>
         <p>Tell us what your business does, what you want to achieve and where you are in the setup process. Rehmat and Quinn will review the requirements and help you identify a sensible next step.</p>
         <div className="new-final-actions">
-          <a className="button button-dark" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">ChatGPT Ads support ↗</a>
-          <a className="button button-outline" href="https://www.fiverr.com/s/lr33KWb" target="_blank" rel="noopener noreferrer">Business Hub support ↗</a>
+          <a className="button button-dark" href="https://www.fiverr.com/s/Dm5WZma" target="_blank" rel="noopener noreferrer">ChatGPT Ads support ↗</a>
+          <a className="button button-outline" href="https://www.fiverr.com/s/Dm5WZma" target="_blank" rel="noopener noreferrer">Business Hub support ↗</a>
         </div>
       </div>
     </section>
