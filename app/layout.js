@@ -88,7 +88,7 @@ const structuredData = {
     },
     {
       "@type": "Service",
-      "@id": `${SITE_URL}/business-agent-setup#service`,
+      "@id": `${SITE_URL}/business-hub#business-agent-service`,
       name: "ChatGPT Business Agent Preparation",
       serviceType: ["ChatGPT Business Agent configuration", "Business knowledge preparation", "AI business assistant setup"],
       provider: { "@id": `${SITE_URL}/#organization` },
