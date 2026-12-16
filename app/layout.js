@@ -40,12 +40,17 @@ const structuredData = {
         }
       ],
       knowsAbout: [
-        "ChatGPT Ads campaign strategy and setup",
-        "OpenAI Ads campaign planning",
+        "ChatGPT Ads setup and campaign management",
+        "OpenAI Ads campaign planning and account setup assistance",
+        "ChatGPT advertising strategy and campaign launch support",
         "ChatGPT Business Hub profile claiming and setup",
-        "ChatGPT Business Agent preparation",
+        "OpenAI business profile setup and verification guidance",
+        "ChatGPT Business Agent configuration and business knowledge preparation",
         "Audience and customer intent research",
-        "Advertising conversion measurement"
+        "Competitor analysis and advertising campaign planning",
+        "Conversion tracking, UTM planning and campaign reporting",
+        "Business information preparation for ChatGPT",
+        "AI business assistant configuration"
       ],
       areaServed: "Worldwide",
       address: {
@@ -62,6 +67,33 @@ const structuredData = {
       alternateName: "Vezel AI",
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: "en"
+    },
+    {
+      "@type": "Service",
+      "@id": `${SITE_URL}/chatgpt-ads#service`,
+      name: "ChatGPT Ads Strategy and Campaign Setup",
+      serviceType: ["ChatGPT Ads setup", "ChatGPT advertising campaign planning", "OpenAI Ads campaign management"],
+      provider: { "@id": `${SITE_URL}/#organization` },
+      url: `${SITE_URL}/chatgpt-ads`,
+      areaServed: "Worldwide"
+    },
+    {
+      "@type": "Service",
+      "@id": `${SITE_URL}/business-hub#service`,
+      name: "ChatGPT Business Hub Claiming and Setup",
+      serviceType: ["ChatGPT Business Hub setup", "Business profile claiming assistance", "Business profile verification guidance"],
+      provider: { "@id": `${SITE_URL}/#organization` },
+      url: `${SITE_URL}/business-hub`,
+      areaServed: "Worldwide"
+    },
+    {
+      "@type": "Service",
+      "@id": `${SITE_URL}/business-agent-setup#service`,
+      name: "ChatGPT Business Agent Preparation",
+      serviceType: ["ChatGPT Business Agent configuration", "Business knowledge preparation", "AI business assistant setup"],
+      provider: { "@id": `${SITE_URL}/#organization` },
+      url: `${SITE_URL}/business-hub`,
+      areaServed: "Worldwide"
     }
   ]
 };
