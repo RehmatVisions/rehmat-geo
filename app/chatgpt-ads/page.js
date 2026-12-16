@@ -1,5 +1,5 @@
 import PageIntro from "@/components/PageIntro";
-export const metadata={title:"ChatGPT Ads Strategy & Campaign Setup",description:"ChatGPT Ads campaign planning, audience and intent research, ad copy, campaign structure, budget recommendations and measurement preparation.",alternates:{canonical:"/chatgpt-ads"}};
+export const metadata={title:"ChatGPT Ads Setup & Campaign Management",description:"ChatGPT Ads setup and campaign planning for businesses: audience and intent research, competitor analysis, ad messaging, campaign structure, budget guidance and conversion measurement. OpenAI Ads support is subject to account availability.",alternates:{canonical:"/chatgpt-ads"}};
 const deliverables=[
 ["Campaign objective & brief","Clarify whether the campaign is designed for reach, clicks or conversions, then align the plan with the business goal."],
 ["Audience & intent research","Map customer needs, category questions, buying signals and the audience segments most relevant to the offer."],
