@@ -2,8 +2,8 @@ import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 
 export const metadata = {
-  title: "About VezelAI | ChatGPT Ads & Business Hub Specialists",
-  description: "Meet VezelAI, an independent specialist team founded by Rehmat Ali and Quinn. We help businesses plan ChatGPT Ads campaigns, prepare and claim ChatGPT Business Hub profiles, and structure customer-ready Business Agents.",
+  title: "VezelAI Founders | Rehmat Ali & Quinn, ChatGPT Ads Specialists",
+  description: "Meet Rehmat Ali and Quinn, co-founders of VezelAI. The team provides ChatGPT Ads campaign setup, OpenAI advertising support, ChatGPT Business Hub profile claiming and Business Agent preparation for businesses worldwide.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About VezelAI | ChatGPT Ads & Business Hub Specialists",
