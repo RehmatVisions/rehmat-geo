@@ -1,7 +1,16 @@
 import Link from "next/link";
 import HoverVideo from "@/components/HoverVideo";
 import AnimatedStat from "@/components/AnimatedStat";
-export const metadata = { alternates: { canonical: "/" } };
+export const metadata = {
+  title: "VezelAI | ChatGPT Ads Agency & Business Hub Specialists",
+  description: "VezelAI is a founder-led specialist agency by Rehmat Ali and Quinn, helping businesses with ChatGPT Ads setup, OpenAI advertising campaigns, ChatGPT Business Hub claiming and Business Agent preparation.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "VezelAI | ChatGPT Ads Agency & Business Hub Specialists",
+    description: "ChatGPT Ads campaign setup, Business Hub profile claiming and Business Agent preparation from VezelAI founders Rehmat Ali and Quinn.",
+    url: "/"
+  }
+};
 
 const services = [
   { n: "01", title: "ChatGPT Ads Strategy & Setup", text: "Plan a campaign around your offer, audience, objective and budget. Prepare campaign structure, ad messaging and a practical pre-launch checklist.", href: "/chatgpt-ads", tag: "PRIMARY SERVICE" },
