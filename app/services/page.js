@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
-export const metadata={title:"Our Services | VezelAI",description:"Explore VezelAI services: ChatGPT Ads campaign strategy, ChatGPT Business Hub profile setup, and Business Agent preparation where available.",alternates:{canonical:"/services"}};
+export const metadata={title:"ChatGPT Ads, Business Hub & Agent Setup Services",description:"Explore VezelAI services for businesses: ChatGPT Ads setup and campaign management, OpenAI advertising planning, ChatGPT Business Hub profile claiming, and Business Agent configuration preparation where available.",alternates:{canonical:"/services"}};
 const offers=[
 {n:"01",title:"ChatGPT Ads Strategy & Setup",desc:"Campaign objectives, audience and intent research, competitor review, ad copy, campaign structure, budget recommendations and launch checklist.",href:"/chatgpt-ads",items:["Campaign brief and objectives","Audience & competitor research","Ad copy and creative direction","Campaign structure and measurement plan"]},
 {n:"02",title:"ChatGPT Business Hub Claiming & Setup",desc:"Existing listing research, eligibility assessment, business information preparation, category review and verification guidance.",href:"/business-hub",items:["Listing and eligibility research","Business description preparation","Website and contact review","Verification and handover checklist"]},
