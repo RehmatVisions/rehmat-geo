@@ -4,7 +4,7 @@ import { industryGuides, getIndustryGuide } from "@/lib/industry-guides";
 import { industryContent } from "@/lib/industry-content";
 import "../industries.css";
 
-const SITE = "https://vezelai.online";
+const SITE = "https://www.vezelai.online";
 const ADS_POLICY = "https://openai.com/policies/ad-policies/";
 const BUSINESS_HUB_GUIDE = "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt";
 
