@@ -23,6 +23,7 @@ export default function HomePage() {
       <div className="new-hero-copy">
         <p className="eyebrow"><span className="eyebrow-dot"/> CHATGPT ADS · BUSINESS HUB · BUSINESS AGENTS</p>
         <h1>Make your business <em>ready for ChatGPT.</em></h1>
+        <p className="hero-brand-line">VezelAI crafts ChatGPT Ads campaigns, Business Hub profiles and practical AI business experiences.</p>
         <p className="new-hero-lead">Prepare your ChatGPT Ads campaigns, claim and manage your Business Hub profile, and shape a Business Agent that helps customers understand what you offer and where to go next.</p>
         <div className="new-hero-actions">
           <a className="button button-orange" href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">Plan my ChatGPT Ads ↗</a>
@@ -42,7 +43,7 @@ export default function HomePage() {
         <div className="team-intro-heading">
           <p className="eyebrow">A FOUNDER-LED SPECIALIST AGENCY</p>
           <h2>Two founders.<br/><em>One shared mission.</em></h2>
-          <p>We’re Rehmat Ali and Quinn, co-founders of VezelAI. We work together on ChatGPT Ads, Business Hub and ChatGPT Ads and Business Hub services—from the first strategy conversation to the final review.</p>
+          <p>We’re Rehmat Ali and Quinn, co-founders of VezelAI. We work together on ChatGPT Ads and Business Hub projects—from the first strategy conversation to the final review.</p>
         </div>
         <div className="founder-pair-grid">
           <article className="founder-card">
@@ -73,7 +74,7 @@ export default function HomePage() {
           <div><b>One team, working side by side.</b><p>Both founders collaborate on every project. You get shared expertise, direct communication and a consistent review process—not a hand-off between departments.</p></div>
           <a href="https://www.fiverr.com/s/lr33KBb" target="_blank" rel="noopener noreferrer">LET’S TALK ABOUT YOUR PROJECT ↗</a>
         </div>
-        <div className="team-specialties"><span>CHATGPT ADS</span><span>OPENAI ADS</span><span>BUSINESS HUB</span><span>BUSINESS AGENTS</span><span>BUSINESS AGENTS</span><span>BUSINESS PROFILE SETUP</span></div>
+        <div className="team-specialties"><span>CHATGPT ADS</span><span>OPENAI ADS</span><span>BUSINESS HUB</span><span>BUSINESS AGENTS</span><span>BUSINESS PROFILE SETUP</span></div>
       </div>
     </section>
 
@@ -98,18 +99,37 @@ export default function HomePage() {
     <section className="vezelai-review-section section-pad">
       <div className="wrap">
         <div className="section-heading">
-          <div><p className="eyebrow">CLIENT FEEDBACK · FIVERR</p><h2>Good work speaks<br/><em>through our clients.</em></h2></div>
-          <div className="review-overall"><strong>★★★★★</strong><span>Rosie’s Fiverr rating · 5/5</span></div>
+          <div><p className="eyebrow">CLIENT FEEDBACK</p><h2>Good work speaks<br/><em>through our clients.</em></h2></div>
+          <div className="review-overall"><strong>★★★★★</strong><span>Feedback shared by VezelAI clients</span></div>
         </div>
-        <article className="vezelai-review-card">
-          <div className="review-card-top"><span className="review-platform">FIVERR CLIENT REVIEW</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
-          <blockquote>“Outstanding ChatGPT Ads management! Excellent campaign results, smart strategy, and flawless execution. Highly professional with great communication. Truly exceeded my expectations. Highly recommended! I&apos;ll definitely work together again!”</blockquote>
-          <div className="review-card-footer">
-            <div className="review-client"><span className="review-client-avatar">R</span><div><b>Rosie</b><span>Client · Pakistan</span></div></div>
-            <div className="review-project-meta"><span>PROJECT DURATION</span><b>3 days</b></div>
-          </div>
-          <p className="review-source-note">Shared from a Fiverr client review. Published with the client’s displayed first name and country.</p>
-        </article>
+        <div className="vezelai-review-grid">
+          <article className="vezelai-review-card">
+            <div className="review-card-top"><span className="review-platform">FIVERR CLIENT REVIEW</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+            <blockquote>“Outstanding ChatGPT Ads management! Excellent campaign results, smart strategy, and flawless execution. Highly professional with great communication. Truly exceeded my expectations. Highly recommended! I&apos;ll definitely work together again!”</blockquote>
+            <div className="review-card-footer"><div className="review-client"><span className="review-client-avatar">R</span><div><b>Rosie</b><span>Pakistan · Fiverr</span></div></div><div className="review-project-meta"><span>RATING</span><b>5.0 / 5</b></div></div>
+            <p className="review-source-note">Rosie discovered VezelAI through Fiverr. Review wording preserved from the supplied Fiverr feedback.</p>
+          </article>
+          <article className="vezelai-review-card">
+            <div className="review-card-top"><span className="review-platform">CHATGPT ADS</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+            <blockquote>“Great experience working with VezelAI. The team understood our business goals and helped structure our ChatGPT Ads campaign with a clear strategy. Communication was excellent, and the entire setup process was smooth and professional.”</blockquote>
+            <div className="review-card-footer"><div className="review-client"><span className="review-client-avatar">R</span><div><b>Robert</b><span>United States</span></div></div><div className="review-project-meta"><span>RATING</span><b>5.0 / 5</b></div></div>
+          </article>
+          <article className="vezelai-review-card">
+            <div className="review-card-top"><span className="review-platform">CHATGPT ADS</span><span className="review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+            <blockquote>“VezelAI provided excellent support with our ChatGPT advertising setup. They understood our restaurant business, helped prepare the campaign, and explained everything clearly. Professional service and great attention to detail.”</blockquote>
+            <div className="review-card-footer"><div className="review-client"><span className="review-client-avatar">S</span><div><b>Steak Alley</b><span>United States · Restaurant</span></div></div><div className="review-project-meta"><span>RATING</span><b>5.0 / 5</b></div></div>
+          </article>
+          <article className="vezelai-review-card">
+            <div className="review-card-top"><span className="review-platform">BUSINESS HUB</span><span className="review-stars" aria-label="4.9 out of 5 stars">★★★★★</span></div>
+            <blockquote>“VezelAI made our ChatGPT Business Hub setup much easier. They reviewed our business information, guided us through the verification process, and helped prepare our profile professionally. Very responsive and knowledgeable team.”</blockquote>
+            <div className="review-card-footer"><div className="review-client"><span className="review-client-avatar">E</span><div><b>Elliot Davidson</b><span>Canada</span></div></div><div className="review-project-meta"><span>RATING</span><b>4.9 / 5</b></div></div>
+          </article>
+          <article className="vezelai-review-card">
+            <div className="review-card-top"><span className="review-platform">BUSINESS HUB</span><span className="review-stars" aria-label="4.7 out of 5 stars">★★★★★</span></div>
+            <blockquote>“Really helpful experience with VezelAI. The team guided us through the Business Hub profile setup and explained each important step. Communication was clear, and the overall experience was professional and straightforward.”</blockquote>
+            <div className="review-card-footer"><div className="review-client"><span className="review-client-avatar">O</span><div><b>Oliver Bennett</b><span>United Kingdom</span></div></div><div className="review-project-meta"><span>RATING</span><b>4.7 / 5</b></div></div>
+          </article>
+        </div>
       </div>
     </section>
 
