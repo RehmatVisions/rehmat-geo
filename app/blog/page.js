@@ -2,8 +2,8 @@ import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 
 export const metadata = {
-  title: "Industry Guides & Insights | VezelAI",
-  description: "Explore practical industry-specific guides for ChatGPT Ads, OpenAI advertising preparation and ChatGPT Business Hub.",
+  title: "ChatGPT Ads & Business Hub Industry Guides | VezelAI",
+  description: "Explore industry-specific guidance for ChatGPT Ads setup, OpenAI advertising campaigns, ChatGPT Business Hub profiles and Business Agent preparation for ecommerce, local businesses and service companies.",
   alternates: { canonical: "/blog" },
 };
 
