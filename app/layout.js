@@ -121,7 +121,8 @@ export const metadata = {
   description: "VezelAI is an independent agency founded by Rehmat Ali and Quinn. We help businesses with ChatGPT Ads campaign strategy, OpenAI Ads planning and ChatGPT Business Hub profile setup.",
   alternates: { canonical: SITE_URL },
   other: {
-    "google-site-verification": "yQIo1O36bOTwe3kQCtFdO3A94Z-IO01rBPw36aemnfQ"
+    "google-site-verification": "yQIo1O36bOTwe3kQCtFdO3A94Z-IO01rBPw36aemnfQ",
+    "airankmeter-site-verification": "628a2c0f9893ac2904f317a13df9a7bc"
   },
   openGraph: {
     type: "website",
