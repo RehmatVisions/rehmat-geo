@@ -1,0 +1,21 @@
+{
+  "name": "VezelAI",
+  "url": "https://www.vezelai.online/",
+  "description": "Independent specialist agency helping businesses plan ChatGPT Ads campaigns, prepare ChatGPT Business Hub profiles, and configure Business Agent experiences where available.",
+  "founders": [
+    "Rehmat Ali",
+    "Quinn"
+  ],
+  "location": "Lahore, Pakistan",
+  "serviceArea": "Worldwide",
+  "services": [
+    "ChatGPT Ads strategy and campaign planning",
+    "OpenAI Ads campaign planning",
+    "ChatGPT Business Hub setup assistance",
+    "Business profile claiming and verification guidance",
+    "Business Agent preparation"
+  ],
+  "sitemap": "https://www.vezelai.online/sitemap.xml",
+  "llmsTxt": "https://www.vezelai.online/llms.txt",
+  "affiliation": "Independent service provider; not affiliated with OpenAI."
+}
