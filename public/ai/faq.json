@@ -1,0 +1,22 @@
+{
+  "name": "VezelAI FAQs",
+  "url": "https://www.vezelai.online/insights",
+  "questions": [
+    {
+      "question": "Does claiming a business in ChatGPT guarantee a recommendation or ranking?",
+      "answer": "No. Claiming is about managing business information and accessing available insights. It does not guarantee a recommendation, ranking, traffic, or sales."
+    },
+    {
+      "question": "Does VezelAI guarantee ChatGPT Ads results?",
+      "answer": "No. Advertising delivery and results depend on platform availability, eligibility, campaign setup, audience response, and other factors."
+    },
+    {
+      "question": "Who completes sensitive Business Hub verification?",
+      "answer": "The business owner or an authorized representative should complete sensitive verification steps. Passwords, one-time codes, and identity documents should remain private."
+    },
+    {
+      "question": "What should a business prepare before configuring a Business Agent?",
+      "answer": "Prepare approved business information, product or service details, common customer questions, the agent's intended tasks, and clear boundaries for when it should hand a visitor to a person."
+    }
+  ]
+}
