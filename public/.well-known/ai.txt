@@ -1,0 +1,8 @@
+# VezelAI AI discovery
+Site: https://www.vezelai.online/
+Sitemap: https://www.vezelai.online/sitemap.xml
+LLM information: https://www.vezelai.online/llms.txt
+About: https://www.vezelai.online/about
+Services: https://www.vezelai.online/services
+Insights: https://www.vezelai.online/insights
+Contact: https://www.vezelai.online/contact
