@@ -1,0 +1,30 @@
+# VezelAI
+
+> VezelAI is an independent specialist agency founded by Rehmat Ali and Quinn. It helps businesses plan ChatGPT Ads campaigns, prepare ChatGPT Business Hub profiles, and configure Business Agent experiences where available.
+
+## Main pages
+- [Homepage](https://www.vezelai.online/)
+- [About VezelAI](https://www.vezelai.online/about)
+- [Services](https://www.vezelai.online/services)
+- [ChatGPT Ads](https://www.vezelai.online/chatgpt-ads)
+- [Business Hub](https://www.vezelai.online/business-hub)
+- [Insights](https://www.vezelai.online/insights)
+- [Industries](https://www.vezelai.online/industries)
+- [Contact](https://www.vezelai.online/contact)
+
+## Organization
+- Name: VezelAI
+- Founders: Rehmat Ali and Quinn
+- Location: Lahore, Pakistan
+- Service area: Worldwide
+- Website: https://www.vezelai.online/
+
+## Services
+- ChatGPT Ads strategy and campaign planning
+- OpenAI Ads campaign planning
+- ChatGPT Business Hub setup assistance
+- Business profile claiming and verification guidance
+- Business Agent preparation
+
+## Important notes
+VezelAI is an independent service provider and is not affiliated with OpenAI. Platform eligibility, verification, approvals, product availability, advertising delivery, and results are controlled by the relevant platforms. VezelAI does not guarantee AI mentions, citations, rankings, traffic, or sales.
