@@ -1,0 +1,23 @@
+{
+  "provider": {
+    "@type": "Organization",
+    "name": "VezelAI",
+    "url": "https://www.vezelai.online/"
+  },
+  "services": [
+    {
+      "name": "ChatGPT Ads Strategy and Campaign Planning",
+      "url": "https://www.vezelai.online/chatgpt-ads"
+    },
+    {
+      "name": "ChatGPT Business Hub Setup Assistance",
+      "url": "https://www.vezelai.online/business-hub"
+    },
+    {
+      "name": "Business Agent Preparation",
+      "url": "https://www.vezelai.online/business-hub"
+    }
+  ],
+  "serviceArea": "Worldwide",
+  "availabilityNote": "Service scope and platform capabilities depend on current product availability and client eligibility."
+}
