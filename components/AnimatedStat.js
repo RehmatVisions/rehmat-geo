@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 export default function AnimatedStat({ value, prefix = "", suffix = "", decimals = 0 }) {
   const ref = useRef(null);
-  const [display, setDisplay] = useState(0);
+  const [display, setDisplay] = useState(value);
 
   useEffect(() => {
     const node = ref.current;
@@ -14,6 +14,7 @@ export default function AnimatedStat({ value, prefix = "", suffix = "", decimals
     }
     let frame = 0;
     let started = false;
+    setDisplay(0);
     let startTime = 0;
     const duration = 1050;
     const observer = new IntersectionObserver(([entry]) => {
